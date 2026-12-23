@@ -1,0 +1,84 @@
+/* Colours, type and motion. Nothing else in the site defines a colour or a duration. */
+@font-face {
+  font-family: Anybody;
+  src: url("./fonts/anybody.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 50% 150%;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Commit Mono";
+  src: url("./fonts/commit-mono.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  --sky: oklch(0.9 0.055 214);
+  --sky-low: oklch(0.965 0.035 185);
+  --hill: oklch(0.86 0.075 178);
+  --ink: oklch(0.31 0.085 232);
+  --ink-soft: oklch(0.44 0.075 230);
+
+  /* Each block colour has a darker edge of the same hue and a shadow of that hue. */
+  --file: oklch(0.985 0.012 190);
+  --file-edge: oklch(0.8 0.045 212);
+  --file-shadow: oklch(0.55 0.09 220 / 0.55);
+  --lime: oklch(0.875 0.15 95);
+  --lime-edge: oklch(0.68 0.135 78);
+  --lime-shadow: oklch(0.55 0.11 80 / 0.5);
+  --shale: oklch(0.71 0.105 196);
+  --shale-edge: oklch(0.5 0.09 205);
+  --shale-shadow: oklch(0.42 0.09 205 / 0.55);
+  --deep: oklch(0.45 0.1 245);
+  --deep-edge: oklch(0.3 0.085 250);
+  --deep-shadow: oklch(0.3 0.08 230 / 0.6);
+  --turf: oklch(0.79 0.15 128);
+  --turf-edge: oklch(0.57 0.125 135);
+  --turf-light: oklch(0.86 0.14 124);
+
+  /* What changed, and the main button. Nothing else is this red. */
+  --rupture: oklch(0.62 0.235 31);
+  --rupture-edge: oklch(0.45 0.185 29);
+  --rupture-shadow: oklch(0.46 0.17 28 / 0.55);
+  --rupture-text: oklch(0.5 0.205 31);
+  --fallen: oklch(0.86 0.085 38);
+
+  --on-file: oklch(0.27 0.08 235);
+  --on-lime: oklch(0.27 0.08 235);
+  --on-shale: oklch(0.2 0.06 235);
+  --on-deep: oklch(0.97 0.02 210);
+  --on-rupture: oklch(0.99 0.02 70);
+
+  /* Seven stops along an ease-in-out curve, mixed in OKLCH. */
+  --sky-fill: linear-gradient(
+    in oklch,
+    var(--sky),
+    oklch(0.904 0.0537 212.2) 12%,
+    oklch(0.915 0.0504 207.3) 28%,
+    oklch(0.9325 0.045 199.5) 50%,
+    oklch(0.95 0.0396 191.7) 72%,
+    oklch(0.961 0.0363 186.8) 88%,
+    var(--sky-low)
+  );
+
+  --text: Anybody, system-ui, sans-serif;
+  --code: "Commit Mono", ui-monospace, monospace;
+  --size-body: 1.0625rem;
+  --size-small: 0.9375rem;
+  --size-least: 0.875rem;
+  --size-lead: 1.25rem;
+  --size-result: clamp(1.5rem, 1.1rem + 1.2vw, 2rem);
+  --size-title: clamp(2.5rem, 1.6rem + 2.9vw, 4.25rem);
+
+  --spring: linear(0, 0.22 6%, 0.86 18%, 1.09 28%, 1.12 34%, 1.03 48%, 0.985 60%, 1);
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --quick: 160ms;
+  --short: 320ms;
+  --medium: 520ms;
+  --long: 900ms;
+
+  --corner: 9px;
+  --edge: 10px;
+  --gap: clamp(1.375rem, 3.4vw, 2.875rem);
+}

@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "package": "lodash",
+  "from": "4.18.0",
+  "to": "4.18.1",
+  "kind": "no_path",
+  "reason": null,
+  "detail": null,
+  "changed": [
+    {
+      "package": "lodash@4.18.1",
+      "id": "lodash.js#VERSION",
+      "label": "VERSION",
+      "kind": "binding",
+      "changes": [
+        "body"
+      ],
+      "names": [],
+      "before": {
+        "file": "lodash.js",
+        "line": 15
+      },
+      "after": {
+        "file": "lodash.js",
+        "line": 15
+      }
+    }
+  ],
+  "callSites": [
+    {
+      "file": "src/search.ts",
+      "line": 33,
+      "column": 0,
+      "name": "debounce",
+      "use": "call",
+      "reach": "none",
+      "changed": null,
+      "reached": 0,
+      "path": [
+        {
+          "package": "lodash@4.18.1",
+          "id": "lodash.js#debounce",
+          "label": "debounce()",
+          "kind": "function",
+          "file": "lodash.js",
+          "line": 10372,
+          "grade": "exact"
+        },
+        {
+          "package": "lodash@4.18.1",
+          "id": "lodash.js#toNumber",
+          "label": "toNumber()",
+          "kind": "function",
+          "file": "lodash.js",
+          "line": 12478,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "src/report.ts",
+      "line": 17,
+      "column": 0,
+      "name": "groupBy",
+      "use": "call",
+      "reach": "none",
+      "changed": null,
+      "reached": 0,
+      "path": [
+        {
+          "package": "lodash@4.18.1",
+          "id": "lodash.js#groupBy",
+          "label": "groupBy()",
+          "kind": "binding",
+          "file": "lodash.js",
+          "line": 9389,
+          "grade": "exact"
+        },
+        {
+          "package": "lodash@4.18.1",
+          "id": "lodash.js#createAggregator",
+          "label": "createAggregator()",
+          "kind": "function",
+          "file": "lodash.js",
+          "line": 4931,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    }
+  ],
+  "foundation": [
+    {
+      "package": "lodash@4.18.1",
+      "id": "lodash.js#isObject",
+      "label": "isObject()",
+      "kind": "function",
+      "file": "lodash.js",
+      "line": 11738,
+      "grade": "exact"
+    }
+  ],
+  "surface": [],
+  "dependencies": [],
+  "powers": [],
+  "read": {
+    "files": 1,
+    "functions": 731,
+    "unreadable": [],
+    "unparsed": [],
+    "notFollowed": []
+  }
+}

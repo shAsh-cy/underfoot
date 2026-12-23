@@ -1,0 +1,39 @@
+{
+  "name": "underfoot",
+  "version": "0.1.0",
+  "description": "Shows which lines of a dependency changed in an upgrade, and whether your code can reach them.",
+  "license": "MIT",
+  "author": "shAsh-cy",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "underfoot": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "action.yml",
+    "LICENSE",
+    "README.md"
+  ],
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@babel/parser": "8.1.9",
+    "@biomejs/biome": "2.6.12",
+    "@playwright/test": "1.66.1",
+    "@types/matter-js": "0.20.2",
+    "@types/node": "26.6.12",
+    "@vitest/coverage-v8": "5.1.2",
+    "esbuild": "0.28.2",
+    "fast-check": "5.0.1",
+    "jscpd": "5.4.4",
+    "matter-js": "0.20.0",
+    "rollup": "5.2.1",
+    "typescript": "7.1.2",
+    "vite": "8.4.5",
+    "vitest": "5.1.2",
+    "yaml": "2.9.1"
+  }
+}

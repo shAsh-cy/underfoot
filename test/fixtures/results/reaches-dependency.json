@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "package": "jsonwebtoken",
+  "from": "9.0.2",
+  "to": "9.0.3",
+  "kind": "reaches",
+  "reason": null,
+  "detail": null,
+  "changed": [
+    {
+      "package": "jws@4.0.1",
+      "id": "lib/sign-stream.js#SignStream",
+      "label": "SignStream()",
+      "kind": "function",
+      "changes": [
+        "body"
+      ],
+      "names": [],
+      "before": {
+        "file": "lib/sign-stream.js",
+        "line": 37
+      },
+      "after": {
+        "file": "lib/sign-stream.js",
+        "line": 37
+      }
+    },
+    {
+      "package": "jws@4.0.1",
+      "id": "lib/verify-stream.js#VerifyStream",
+      "label": "VerifyStream()",
+      "kind": "function",
+      "changes": [
+        "body"
+      ],
+      "names": [],
+      "before": {
+        "file": "lib/verify-stream.js",
+        "line": 82
+      },
+      "after": {
+        "file": "lib/verify-stream.js",
+        "line": 82
+      }
+    }
+  ],
+  "callSites": [
+    {
+      "file": "src/login.ts",
+      "line": 21,
+      "column": 0,
+      "name": "jwt.sign",
+      "use": "call",
+      "reach": "exact",
+      "changed": 0,
+      "reached": 1,
+      "path": [
+        {
+          "package": "jsonwebtoken@9.0.3",
+          "id": "sign.js#exports",
+          "label": "exports()",
+          "kind": "function",
+          "file": "sign.js",
+          "line": 79,
+          "grade": "exact"
+        },
+        {
+          "package": "jws@4.0.1",
+          "id": "index.js#exports.createSign",
+          "label": "createSign()",
+          "kind": "function",
+          "file": "index.js",
+          "line": 17,
+          "grade": "exact"
+        },
+        {
+          "package": "jws@4.0.1",
+          "id": "lib/sign-stream.js#SignStream",
+          "label": "SignStream()",
+          "kind": "function",
+          "file": "lib/sign-stream.js",
+          "line": 36,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "src/session.ts",
+      "line": 8,
+      "column": 0,
+      "name": "jwt.decode",
+      "use": "call",
+      "reach": "none",
+      "changed": null,
+      "reached": 0,
+      "path": [
+        {
+          "package": "jsonwebtoken@9.0.3",
+          "id": "decode.js#exports",
+          "label": "exports()",
+          "kind": "function",
+          "file": "decode.js",
+          "line": 3,
+          "grade": "exact"
+        },
+        {
+          "package": "jws@4.0.1",
+          "id": "lib/verify-stream.js#jwsDecode",
+          "label": "jwsDecode()",
+          "kind": "function",
+          "file": "lib/verify-stream.js",
+          "line": 55,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    }
+  ],
+  "foundation": [],
+  "surface": [],
+  "dependencies": [
+    {
+      "name": "jws",
+      "fromRange": "^3.2.2",
+      "toRange": "^4.0.1",
+      "fromVersion": "3.2.2",
+      "toVersion": "4.0.1",
+      "followed": true,
+      "note": null
+    }
+  ],
+  "powers": [],
+  "read": {
+    "files": 14,
+    "functions": 38,
+    "unreadable": [],
+    "unparsed": [],
+    "notFollowed": [
+      "jwa",
+      "lodash.includes",
+      "ms",
+      "safe-buffer",
+      "semver"
+    ]
+  }
+}

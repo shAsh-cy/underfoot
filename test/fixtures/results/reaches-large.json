@@ -1,0 +1,2546 @@
+{
+  "version": 1,
+  "package": "demo-kit",
+  "from": "2.4.0",
+  "to": "2.4.1",
+  "kind": "reaches",
+  "reason": null,
+  "detail": null,
+  "changed": [
+    {
+      "package": "demo-kit@2.4.1",
+      "id": "src/internal/compiler/transform-0.js#normalizeDeclarationList0",
+      "label": "normalizeDeclarationList0()",
+      "kind": "function",
+      "changes": [
+        "body"
+      ],
+      "names": [],
+      "before": {
+        "file": "src/internal/compiler/transform-0.js",
+        "line": 10
+      },
+      "after": {
+        "file": "src/internal/compiler/transform-0.js",
+        "line": 12
+      }
+    },
+    {
+      "package": "demo-kit@2.4.1",
+      "id": "src/internal/compiler/transform-1.js#normalizeDeclarationList1",
+      "label": "normalizeDeclarationList1()",
+      "kind": "function",
+      "changes": [
+        "body"
+      ],
+      "names": [],
+      "before": {
+        "file": "src/internal/compiler/transform-1.js",
+        "line": 11
+      },
+      "after": {
+        "file": "src/internal/compiler/transform-1.js",
+        "line": 13
+      }
+    },
+    {
+      "package": "demo-kit@2.4.1",
+      "id": "src/internal/compiler/transform-2.js#normalizeDeclarationList2",
+      "label": "normalizeDeclarationList2()",
+      "kind": "function",
+      "changes": [
+        "body"
+      ],
+      "names": [],
+      "before": {
+        "file": "src/internal/compiler/transform-2.js",
+        "line": 12
+      },
+      "after": {
+        "file": "src/internal/compiler/transform-2.js",
+        "line": 14
+      }
+    },
+    {
+      "package": "demo-kit@2.4.1",
+      "id": "src/internal/compiler/transform-3.js#normalizeDeclarationList3",
+      "label": "normalizeDeclarationList3()",
+      "kind": "function",
+      "changes": [
+        "body"
+      ],
+      "names": [],
+      "before": {
+        "file": "src/internal/compiler/transform-3.js",
+        "line": 13
+      },
+      "after": {
+        "file": "src/internal/compiler/transform-3.js",
+        "line": 15
+      }
+    }
+  ],
+  "callSites": [
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector0.tsx",
+      "line": 100,
+      "column": 0,
+      "name": "kit.transform0",
+      "use": "call",
+      "reach": "exact",
+      "changed": 0,
+      "reached": 1,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-0.js#createTransformerWithOptions0",
+          "label": "createTransformerWithOptions0()",
+          "kind": "function",
+          "file": "src/api/entry-0.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-1.js#applyIntermediateStep1",
+          "label": "applyIntermediateStep1()",
+          "kind": "function",
+          "file": "src/internal/step-1.js",
+          "line": 21,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-2.js#applyIntermediateStep2",
+          "label": "applyIntermediateStep2()",
+          "kind": "function",
+          "file": "src/internal/step-2.js",
+          "line": 22,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/compiler/transform-0.js#normalizeDeclarationList0",
+          "label": "normalizeDeclarationList0()",
+          "kind": "function",
+          "file": "src/internal/compiler/transform-0.js",
+          "line": 10,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector1.tsx",
+      "line": 101,
+      "column": 0,
+      "name": "kit.transform1",
+      "use": "call",
+      "reach": "name",
+      "changed": 1,
+      "reached": 1,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-1.js#createTransformerWithOptions1",
+          "label": "createTransformerWithOptions1()",
+          "kind": "function",
+          "file": "src/api/entry-1.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-1.js#applyIntermediateStep1",
+          "label": "applyIntermediateStep1()",
+          "kind": "function",
+          "file": "src/internal/step-1.js",
+          "line": 21,
+          "grade": "name"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-2.js#applyIntermediateStep2",
+          "label": "applyIntermediateStep2()",
+          "kind": "function",
+          "file": "src/internal/step-2.js",
+          "line": 22,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-3.js#applyIntermediateStep3",
+          "label": "applyIntermediateStep3()",
+          "kind": "function",
+          "file": "src/internal/step-3.js",
+          "line": 23,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/compiler/transform-1.js#normalizeDeclarationList1",
+          "label": "normalizeDeclarationList1()",
+          "kind": "function",
+          "file": "src/internal/compiler/transform-1.js",
+          "line": 10,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector2.tsx",
+      "line": 102,
+      "column": 0,
+      "name": "kit.transform2",
+      "use": "call",
+      "reach": "exact",
+      "changed": 2,
+      "reached": 1,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-2.js#createTransformerWithOptions2",
+          "label": "createTransformerWithOptions2()",
+          "kind": "function",
+          "file": "src/api/entry-2.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-1.js#applyIntermediateStep1",
+          "label": "applyIntermediateStep1()",
+          "kind": "function",
+          "file": "src/internal/step-1.js",
+          "line": 21,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-2.js#applyIntermediateStep2",
+          "label": "applyIntermediateStep2()",
+          "kind": "function",
+          "file": "src/internal/step-2.js",
+          "line": 22,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-3.js#applyIntermediateStep3",
+          "label": "applyIntermediateStep3()",
+          "kind": "function",
+          "file": "src/internal/step-3.js",
+          "line": 23,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-4.js#applyIntermediateStep4",
+          "label": "applyIntermediateStep4()",
+          "kind": "function",
+          "file": "src/internal/step-4.js",
+          "line": 24,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/compiler/transform-2.js#normalizeDeclarationList2",
+          "label": "normalizeDeclarationList2()",
+          "kind": "function",
+          "file": "src/internal/compiler/transform-2.js",
+          "line": 10,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector3.tsx",
+      "line": 103,
+      "column": 0,
+      "name": "kit.transform3",
+      "use": "call",
+      "reach": "none",
+      "changed": null,
+      "reached": 0,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-3.js#createTransformerWithOptions3",
+          "label": "createTransformerWithOptions3()",
+          "kind": "function",
+          "file": "src/api/entry-3.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector4.tsx",
+      "line": 104,
+      "column": 0,
+      "name": "kit.transform4",
+      "use": "call",
+      "reach": "exact",
+      "changed": 0,
+      "reached": 1,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-4.js#createTransformerWithOptions4",
+          "label": "createTransformerWithOptions4()",
+          "kind": "function",
+          "file": "src/api/entry-4.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-1.js#applyIntermediateStep1",
+          "label": "applyIntermediateStep1()",
+          "kind": "function",
+          "file": "src/internal/step-1.js",
+          "line": 21,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-2.js#applyIntermediateStep2",
+          "label": "applyIntermediateStep2()",
+          "kind": "function",
+          "file": "src/internal/step-2.js",
+          "line": 22,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-3.js#applyIntermediateStep3",
+          "label": "applyIntermediateStep3()",
+          "kind": "function",
+          "file": "src/internal/step-3.js",
+          "line": 23,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-4.js#applyIntermediateStep4",
+          "label": "applyIntermediateStep4()",
+          "kind": "function",
+          "file": "src/internal/step-4.js",
+          "line": 24,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-5.js#applyIntermediateStep5",
+          "label": "applyIntermediateStep5()",
+          "kind": "function",
+          "file": "src/internal/step-5.js",
+          "line": 25,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-6.js#applyIntermediateStep6",
+          "label": "applyIntermediateStep6()",
+          "kind": "function",
+          "file": "src/internal/step-6.js",
+          "line": 26,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/compiler/transform-0.js#normalizeDeclarationList0",
+          "label": "normalizeDeclarationList0()",
+          "kind": "function",
+          "file": "src/internal/compiler/transform-0.js",
+          "line": 10,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector5.tsx",
+      "line": 105,
+      "column": 0,
+      "name": "kit.transform5",
+      "use": "call",
+      "reach": "exact",
+      "changed": 1,
+      "reached": 1,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-5.js#createTransformerWithOptions5",
+          "label": "createTransformerWithOptions5()",
+          "kind": "function",
+          "file": "src/api/entry-5.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-1.js#applyIntermediateStep1",
+          "label": "applyIntermediateStep1()",
+          "kind": "function",
+          "file": "src/internal/step-1.js",
+          "line": 21,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-2.js#applyIntermediateStep2",
+          "label": "applyIntermediateStep2()",
+          "kind": "function",
+          "file": "src/internal/step-2.js",
+          "line": 22,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-3.js#applyIntermediateStep3",
+          "label": "applyIntermediateStep3()",
+          "kind": "function",
+          "file": "src/internal/step-3.js",
+          "line": 23,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-4.js#applyIntermediateStep4",
+          "label": "applyIntermediateStep4()",
+          "kind": "function",
+          "file": "src/internal/step-4.js",
+          "line": 24,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-5.js#applyIntermediateStep5",
+          "label": "applyIntermediateStep5()",
+          "kind": "function",
+          "file": "src/internal/step-5.js",
+          "line": 25,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-6.js#applyIntermediateStep6",
+          "label": "applyIntermediateStep6()",
+          "kind": "function",
+          "file": "src/internal/step-6.js",
+          "line": 26,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-7.js#applyIntermediateStep7",
+          "label": "applyIntermediateStep7()",
+          "kind": "function",
+          "file": "src/internal/step-7.js",
+          "line": 27,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/compiler/transform-1.js#normalizeDeclarationList1",
+          "label": "normalizeDeclarationList1()",
+          "kind": "function",
+          "file": "src/internal/compiler/transform-1.js",
+          "line": 10,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector6.tsx",
+      "line": 106,
+      "column": 0,
+      "name": "kit.transform0",
+      "use": "call",
+      "reach": "name",
+      "changed": 2,
+      "reached": 1,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-0.js#createTransformerWithOptions0",
+          "label": "createTransformerWithOptions0()",
+          "kind": "function",
+          "file": "src/api/entry-0.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-1.js#applyIntermediateStep1",
+          "label": "applyIntermediateStep1()",
+          "kind": "function",
+          "file": "src/internal/step-1.js",
+          "line": 21,
+          "grade": "name"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-2.js#applyIntermediateStep2",
+          "label": "applyIntermediateStep2()",
+          "kind": "function",
+          "file": "src/internal/step-2.js",
+          "line": 22,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-3.js#applyIntermediateStep3",
+          "label": "applyIntermediateStep3()",
+          "kind": "function",
+          "file": "src/internal/step-3.js",
+          "line": 23,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-4.js#applyIntermediateStep4",
+          "label": "applyIntermediateStep4()",
+          "kind": "function",
+          "file": "src/internal/step-4.js",
+          "line": 24,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-5.js#applyIntermediateStep5",
+          "label": "applyIntermediateStep5()",
+          "kind": "function",
+          "file": "src/internal/step-5.js",
+          "line": 25,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-6.js#applyIntermediateStep6",
+          "label": "applyIntermediateStep6()",
+          "kind": "function",
+          "file": "src/internal/step-6.js",
+          "line": 26,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-7.js#applyIntermediateStep7",
+          "label": "applyIntermediateStep7()",
+          "kind": "function",
+          "file": "src/internal/step-7.js",
+          "line": 27,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-8.js#applyIntermediateStep8",
+          "label": "applyIntermediateStep8()",
+          "kind": "function",
+          "file": "src/internal/step-8.js",
+          "line": 28,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/compiler/transform-2.js#normalizeDeclarationList2",
+          "label": "normalizeDeclarationList2()",
+          "kind": "function",
+          "file": "src/internal/compiler/transform-2.js",
+          "line": 10,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector7.tsx",
+      "line": 107,
+      "column": 0,
+      "name": "kit.transform1",
+      "use": "call",
+      "reach": "none",
+      "changed": null,
+      "reached": 0,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-1.js#createTransformerWithOptions1",
+          "label": "createTransformerWithOptions1()",
+          "kind": "function",
+          "file": "src/api/entry-1.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector8.tsx",
+      "line": 108,
+      "column": 0,
+      "name": "kit.transform2",
+      "use": "call",
+      "reach": "exact",
+      "changed": 0,
+      "reached": 1,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-2.js#createTransformerWithOptions2",
+          "label": "createTransformerWithOptions2()",
+          "kind": "function",
+          "file": "src/api/entry-2.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-1.js#applyIntermediateStep1",
+          "label": "applyIntermediateStep1()",
+          "kind": "function",
+          "file": "src/internal/step-1.js",
+          "line": 21,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-2.js#applyIntermediateStep2",
+          "label": "applyIntermediateStep2()",
+          "kind": "function",
+          "file": "src/internal/step-2.js",
+          "line": 22,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-3.js#applyIntermediateStep3",
+          "label": "applyIntermediateStep3()",
+          "kind": "function",
+          "file": "src/internal/step-3.js",
+          "line": 23,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/compiler/transform-0.js#normalizeDeclarationList0",
+          "label": "normalizeDeclarationList0()",
+          "kind": "function",
+          "file": "src/internal/compiler/transform-0.js",
+          "line": 10,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector9.tsx",
+      "line": 109,
+      "column": 0,
+      "name": "kit.transform3",
+      "use": "call",
+      "reach": "exact",
+      "changed": 1,
+      "reached": 1,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-3.js#createTransformerWithOptions3",
+          "label": "createTransformerWithOptions3()",
+          "kind": "function",
+          "file": "src/api/entry-3.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-1.js#applyIntermediateStep1",
+          "label": "applyIntermediateStep1()",
+          "kind": "function",
+          "file": "src/internal/step-1.js",
+          "line": 21,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-2.js#applyIntermediateStep2",
+          "label": "applyIntermediateStep2()",
+          "kind": "function",
+          "file": "src/internal/step-2.js",
+          "line": 22,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-3.js#applyIntermediateStep3",
+          "label": "applyIntermediateStep3()",
+          "kind": "function",
+          "file": "src/internal/step-3.js",
+          "line": 23,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-4.js#applyIntermediateStep4",
+          "label": "applyIntermediateStep4()",
+          "kind": "function",
+          "file": "src/internal/step-4.js",
+          "line": 24,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/compiler/transform-1.js#normalizeDeclarationList1",
+          "label": "normalizeDeclarationList1()",
+          "kind": "function",
+          "file": "src/internal/compiler/transform-1.js",
+          "line": 10,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector10.tsx",
+      "line": 110,
+      "column": 0,
+      "name": "kit.transform4",
+      "use": "call",
+      "reach": "exact",
+      "changed": 2,
+      "reached": 1,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-4.js#createTransformerWithOptions4",
+          "label": "createTransformerWithOptions4()",
+          "kind": "function",
+          "file": "src/api/entry-4.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-1.js#applyIntermediateStep1",
+          "label": "applyIntermediateStep1()",
+          "kind": "function",
+          "file": "src/internal/step-1.js",
+          "line": 21,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-2.js#applyIntermediateStep2",
+          "label": "applyIntermediateStep2()",
+          "kind": "function",
+          "file": "src/internal/step-2.js",
+          "line": 22,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-3.js#applyIntermediateStep3",
+          "label": "applyIntermediateStep3()",
+          "kind": "function",
+          "file": "src/internal/step-3.js",
+          "line": 23,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-4.js#applyIntermediateStep4",
+          "label": "applyIntermediateStep4()",
+          "kind": "function",
+          "file": "src/internal/step-4.js",
+          "line": 24,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-5.js#applyIntermediateStep5",
+          "label": "applyIntermediateStep5()",
+          "kind": "function",
+          "file": "src/internal/step-5.js",
+          "line": 25,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/compiler/transform-2.js#normalizeDeclarationList2",
+          "label": "normalizeDeclarationList2()",
+          "kind": "function",
+          "file": "src/internal/compiler/transform-2.js",
+          "line": 10,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector11.tsx",
+      "line": 111,
+      "column": 0,
+      "name": "kit.transform5",
+      "use": "call",
+      "reach": "none",
+      "changed": null,
+      "reached": 0,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-5.js#createTransformerWithOptions5",
+          "label": "createTransformerWithOptions5()",
+          "kind": "function",
+          "file": "src/api/entry-5.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector12.tsx",
+      "line": 112,
+      "column": 0,
+      "name": "kit.transform0",
+      "use": "call",
+      "reach": "exact",
+      "changed": 0,
+      "reached": 1,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-0.js#createTransformerWithOptions0",
+          "label": "createTransformerWithOptions0()",
+          "kind": "function",
+          "file": "src/api/entry-0.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-1.js#applyIntermediateStep1",
+          "label": "applyIntermediateStep1()",
+          "kind": "function",
+          "file": "src/internal/step-1.js",
+          "line": 21,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-2.js#applyIntermediateStep2",
+          "label": "applyIntermediateStep2()",
+          "kind": "function",
+          "file": "src/internal/step-2.js",
+          "line": 22,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-3.js#applyIntermediateStep3",
+          "label": "applyIntermediateStep3()",
+          "kind": "function",
+          "file": "src/internal/step-3.js",
+          "line": 23,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-4.js#applyIntermediateStep4",
+          "label": "applyIntermediateStep4()",
+          "kind": "function",
+          "file": "src/internal/step-4.js",
+          "line": 24,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-5.js#applyIntermediateStep5",
+          "label": "applyIntermediateStep5()",
+          "kind": "function",
+          "file": "src/internal/step-5.js",
+          "line": 25,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-6.js#applyIntermediateStep6",
+          "label": "applyIntermediateStep6()",
+          "kind": "function",
+          "file": "src/internal/step-6.js",
+          "line": 26,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-7.js#applyIntermediateStep7",
+          "label": "applyIntermediateStep7()",
+          "kind": "function",
+          "file": "src/internal/step-7.js",
+          "line": 27,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/compiler/transform-0.js#normalizeDeclarationList0",
+          "label": "normalizeDeclarationList0()",
+          "kind": "function",
+          "file": "src/internal/compiler/transform-0.js",
+          "line": 10,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector13.tsx",
+      "line": 113,
+      "column": 0,
+      "name": "kit.transform1",
+      "use": "call",
+      "reach": "exact",
+      "changed": 1,
+      "reached": 1,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-1.js#createTransformerWithOptions1",
+          "label": "createTransformerWithOptions1()",
+          "kind": "function",
+          "file": "src/api/entry-1.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-1.js#applyIntermediateStep1",
+          "label": "applyIntermediateStep1()",
+          "kind": "function",
+          "file": "src/internal/step-1.js",
+          "line": 21,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-2.js#applyIntermediateStep2",
+          "label": "applyIntermediateStep2()",
+          "kind": "function",
+          "file": "src/internal/step-2.js",
+          "line": 22,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-3.js#applyIntermediateStep3",
+          "label": "applyIntermediateStep3()",
+          "kind": "function",
+          "file": "src/internal/step-3.js",
+          "line": 23,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-4.js#applyIntermediateStep4",
+          "label": "applyIntermediateStep4()",
+          "kind": "function",
+          "file": "src/internal/step-4.js",
+          "line": 24,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-5.js#applyIntermediateStep5",
+          "label": "applyIntermediateStep5()",
+          "kind": "function",
+          "file": "src/internal/step-5.js",
+          "line": 25,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-6.js#applyIntermediateStep6",
+          "label": "applyIntermediateStep6()",
+          "kind": "function",
+          "file": "src/internal/step-6.js",
+          "line": 26,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-7.js#applyIntermediateStep7",
+          "label": "applyIntermediateStep7()",
+          "kind": "function",
+          "file": "src/internal/step-7.js",
+          "line": 27,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-8.js#applyIntermediateStep8",
+          "label": "applyIntermediateStep8()",
+          "kind": "function",
+          "file": "src/internal/step-8.js",
+          "line": 28,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/compiler/transform-1.js#normalizeDeclarationList1",
+          "label": "normalizeDeclarationList1()",
+          "kind": "function",
+          "file": "src/internal/compiler/transform-1.js",
+          "line": 10,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector14.tsx",
+      "line": 114,
+      "column": 0,
+      "name": "kit.transform2",
+      "use": "call",
+      "reach": "exact",
+      "changed": 2,
+      "reached": 1,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-2.js#createTransformerWithOptions2",
+          "label": "createTransformerWithOptions2()",
+          "kind": "function",
+          "file": "src/api/entry-2.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-1.js#applyIntermediateStep1",
+          "label": "applyIntermediateStep1()",
+          "kind": "function",
+          "file": "src/internal/step-1.js",
+          "line": 21,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-2.js#applyIntermediateStep2",
+          "label": "applyIntermediateStep2()",
+          "kind": "function",
+          "file": "src/internal/step-2.js",
+          "line": 22,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/compiler/transform-2.js#normalizeDeclarationList2",
+          "label": "normalizeDeclarationList2()",
+          "kind": "function",
+          "file": "src/internal/compiler/transform-2.js",
+          "line": 10,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector15.tsx",
+      "line": 115,
+      "column": 0,
+      "name": "kit.transform3",
+      "use": "call",
+      "reach": "none",
+      "changed": null,
+      "reached": 0,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-3.js#createTransformerWithOptions3",
+          "label": "createTransformerWithOptions3()",
+          "kind": "function",
+          "file": "src/api/entry-3.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector16.tsx",
+      "line": 116,
+      "column": 0,
+      "name": "kit.transform4",
+      "use": "call",
+      "reach": "name",
+      "changed": 0,
+      "reached": 1,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-4.js#createTransformerWithOptions4",
+          "label": "createTransformerWithOptions4()",
+          "kind": "function",
+          "file": "src/api/entry-4.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-1.js#applyIntermediateStep1",
+          "label": "applyIntermediateStep1()",
+          "kind": "function",
+          "file": "src/internal/step-1.js",
+          "line": 21,
+          "grade": "name"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-2.js#applyIntermediateStep2",
+          "label": "applyIntermediateStep2()",
+          "kind": "function",
+          "file": "src/internal/step-2.js",
+          "line": 22,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-3.js#applyIntermediateStep3",
+          "label": "applyIntermediateStep3()",
+          "kind": "function",
+          "file": "src/internal/step-3.js",
+          "line": 23,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-4.js#applyIntermediateStep4",
+          "label": "applyIntermediateStep4()",
+          "kind": "function",
+          "file": "src/internal/step-4.js",
+          "line": 24,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/compiler/transform-0.js#normalizeDeclarationList0",
+          "label": "normalizeDeclarationList0()",
+          "kind": "function",
+          "file": "src/internal/compiler/transform-0.js",
+          "line": 10,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector17.tsx",
+      "line": 117,
+      "column": 0,
+      "name": "kit.transform5",
+      "use": "call",
+      "reach": "exact",
+      "changed": 1,
+      "reached": 1,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-5.js#createTransformerWithOptions5",
+          "label": "createTransformerWithOptions5()",
+          "kind": "function",
+          "file": "src/api/entry-5.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-1.js#applyIntermediateStep1",
+          "label": "applyIntermediateStep1()",
+          "kind": "function",
+          "file": "src/internal/step-1.js",
+          "line": 21,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-2.js#applyIntermediateStep2",
+          "label": "applyIntermediateStep2()",
+          "kind": "function",
+          "file": "src/internal/step-2.js",
+          "line": 22,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-3.js#applyIntermediateStep3",
+          "label": "applyIntermediateStep3()",
+          "kind": "function",
+          "file": "src/internal/step-3.js",
+          "line": 23,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-4.js#applyIntermediateStep4",
+          "label": "applyIntermediateStep4()",
+          "kind": "function",
+          "file": "src/internal/step-4.js",
+          "line": 24,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-5.js#applyIntermediateStep5",
+          "label": "applyIntermediateStep5()",
+          "kind": "function",
+          "file": "src/internal/step-5.js",
+          "line": 25,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/compiler/transform-1.js#normalizeDeclarationList1",
+          "label": "normalizeDeclarationList1()",
+          "kind": "function",
+          "file": "src/internal/compiler/transform-1.js",
+          "line": 10,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector18.tsx",
+      "line": 118,
+      "column": 0,
+      "name": "kit.transform0",
+      "use": "call",
+      "reach": "exact",
+      "changed": 2,
+      "reached": 1,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-0.js#createTransformerWithOptions0",
+          "label": "createTransformerWithOptions0()",
+          "kind": "function",
+          "file": "src/api/entry-0.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-1.js#applyIntermediateStep1",
+          "label": "applyIntermediateStep1()",
+          "kind": "function",
+          "file": "src/internal/step-1.js",
+          "line": 21,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-2.js#applyIntermediateStep2",
+          "label": "applyIntermediateStep2()",
+          "kind": "function",
+          "file": "src/internal/step-2.js",
+          "line": 22,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-3.js#applyIntermediateStep3",
+          "label": "applyIntermediateStep3()",
+          "kind": "function",
+          "file": "src/internal/step-3.js",
+          "line": 23,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-4.js#applyIntermediateStep4",
+          "label": "applyIntermediateStep4()",
+          "kind": "function",
+          "file": "src/internal/step-4.js",
+          "line": 24,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-5.js#applyIntermediateStep5",
+          "label": "applyIntermediateStep5()",
+          "kind": "function",
+          "file": "src/internal/step-5.js",
+          "line": 25,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-6.js#applyIntermediateStep6",
+          "label": "applyIntermediateStep6()",
+          "kind": "function",
+          "file": "src/internal/step-6.js",
+          "line": 26,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/compiler/transform-2.js#normalizeDeclarationList2",
+          "label": "normalizeDeclarationList2()",
+          "kind": "function",
+          "file": "src/internal/compiler/transform-2.js",
+          "line": 10,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector19.tsx",
+      "line": 119,
+      "column": 0,
+      "name": "kit.transform1",
+      "use": "call",
+      "reach": "none",
+      "changed": null,
+      "reached": 0,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-1.js#createTransformerWithOptions1",
+          "label": "createTransformerWithOptions1()",
+          "kind": "function",
+          "file": "src/api/entry-1.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector20.tsx",
+      "line": 120,
+      "column": 0,
+      "name": "kit.transform2",
+      "use": "call",
+      "reach": "exact",
+      "changed": 0,
+      "reached": 1,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-2.js#createTransformerWithOptions2",
+          "label": "createTransformerWithOptions2()",
+          "kind": "function",
+          "file": "src/api/entry-2.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-1.js#applyIntermediateStep1",
+          "label": "applyIntermediateStep1()",
+          "kind": "function",
+          "file": "src/internal/step-1.js",
+          "line": 21,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-2.js#applyIntermediateStep2",
+          "label": "applyIntermediateStep2()",
+          "kind": "function",
+          "file": "src/internal/step-2.js",
+          "line": 22,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-3.js#applyIntermediateStep3",
+          "label": "applyIntermediateStep3()",
+          "kind": "function",
+          "file": "src/internal/step-3.js",
+          "line": 23,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-4.js#applyIntermediateStep4",
+          "label": "applyIntermediateStep4()",
+          "kind": "function",
+          "file": "src/internal/step-4.js",
+          "line": 24,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-5.js#applyIntermediateStep5",
+          "label": "applyIntermediateStep5()",
+          "kind": "function",
+          "file": "src/internal/step-5.js",
+          "line": 25,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-6.js#applyIntermediateStep6",
+          "label": "applyIntermediateStep6()",
+          "kind": "function",
+          "file": "src/internal/step-6.js",
+          "line": 26,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-7.js#applyIntermediateStep7",
+          "label": "applyIntermediateStep7()",
+          "kind": "function",
+          "file": "src/internal/step-7.js",
+          "line": 27,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-8.js#applyIntermediateStep8",
+          "label": "applyIntermediateStep8()",
+          "kind": "function",
+          "file": "src/internal/step-8.js",
+          "line": 28,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/compiler/transform-0.js#normalizeDeclarationList0",
+          "label": "normalizeDeclarationList0()",
+          "kind": "function",
+          "file": "src/internal/compiler/transform-0.js",
+          "line": 10,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector21.tsx",
+      "line": 121,
+      "column": 0,
+      "name": "kit.transform3",
+      "use": "call",
+      "reach": "name",
+      "changed": 1,
+      "reached": 1,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-3.js#createTransformerWithOptions3",
+          "label": "createTransformerWithOptions3()",
+          "kind": "function",
+          "file": "src/api/entry-3.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-1.js#applyIntermediateStep1",
+          "label": "applyIntermediateStep1()",
+          "kind": "function",
+          "file": "src/internal/step-1.js",
+          "line": 21,
+          "grade": "name"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-2.js#applyIntermediateStep2",
+          "label": "applyIntermediateStep2()",
+          "kind": "function",
+          "file": "src/internal/step-2.js",
+          "line": 22,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/compiler/transform-1.js#normalizeDeclarationList1",
+          "label": "normalizeDeclarationList1()",
+          "kind": "function",
+          "file": "src/internal/compiler/transform-1.js",
+          "line": 10,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector22.tsx",
+      "line": 122,
+      "column": 0,
+      "name": "kit.transform4",
+      "use": "call",
+      "reach": "exact",
+      "changed": 2,
+      "reached": 1,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-4.js#createTransformerWithOptions4",
+          "label": "createTransformerWithOptions4()",
+          "kind": "function",
+          "file": "src/api/entry-4.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-1.js#applyIntermediateStep1",
+          "label": "applyIntermediateStep1()",
+          "kind": "function",
+          "file": "src/internal/step-1.js",
+          "line": 21,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-2.js#applyIntermediateStep2",
+          "label": "applyIntermediateStep2()",
+          "kind": "function",
+          "file": "src/internal/step-2.js",
+          "line": 22,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-3.js#applyIntermediateStep3",
+          "label": "applyIntermediateStep3()",
+          "kind": "function",
+          "file": "src/internal/step-3.js",
+          "line": 23,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/compiler/transform-2.js#normalizeDeclarationList2",
+          "label": "normalizeDeclarationList2()",
+          "kind": "function",
+          "file": "src/internal/compiler/transform-2.js",
+          "line": 10,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector23.tsx",
+      "line": 123,
+      "column": 0,
+      "name": "kit.transform5",
+      "use": "call",
+      "reach": "none",
+      "changed": null,
+      "reached": 0,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-5.js#createTransformerWithOptions5",
+          "label": "createTransformerWithOptions5()",
+          "kind": "function",
+          "file": "src/api/entry-5.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector24.tsx",
+      "line": 124,
+      "column": 0,
+      "name": "kit.transform0",
+      "use": "call",
+      "reach": "exact",
+      "changed": 0,
+      "reached": 1,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-0.js#createTransformerWithOptions0",
+          "label": "createTransformerWithOptions0()",
+          "kind": "function",
+          "file": "src/api/entry-0.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-1.js#applyIntermediateStep1",
+          "label": "applyIntermediateStep1()",
+          "kind": "function",
+          "file": "src/internal/step-1.js",
+          "line": 21,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-2.js#applyIntermediateStep2",
+          "label": "applyIntermediateStep2()",
+          "kind": "function",
+          "file": "src/internal/step-2.js",
+          "line": 22,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-3.js#applyIntermediateStep3",
+          "label": "applyIntermediateStep3()",
+          "kind": "function",
+          "file": "src/internal/step-3.js",
+          "line": 23,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-4.js#applyIntermediateStep4",
+          "label": "applyIntermediateStep4()",
+          "kind": "function",
+          "file": "src/internal/step-4.js",
+          "line": 24,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-5.js#applyIntermediateStep5",
+          "label": "applyIntermediateStep5()",
+          "kind": "function",
+          "file": "src/internal/step-5.js",
+          "line": 25,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/compiler/transform-0.js#normalizeDeclarationList0",
+          "label": "normalizeDeclarationList0()",
+          "kind": "function",
+          "file": "src/internal/compiler/transform-0.js",
+          "line": 10,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector25.tsx",
+      "line": 125,
+      "column": 0,
+      "name": "kit.transform1",
+      "use": "call",
+      "reach": "exact",
+      "changed": 1,
+      "reached": 1,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-1.js#createTransformerWithOptions1",
+          "label": "createTransformerWithOptions1()",
+          "kind": "function",
+          "file": "src/api/entry-1.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-1.js#applyIntermediateStep1",
+          "label": "applyIntermediateStep1()",
+          "kind": "function",
+          "file": "src/internal/step-1.js",
+          "line": 21,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-2.js#applyIntermediateStep2",
+          "label": "applyIntermediateStep2()",
+          "kind": "function",
+          "file": "src/internal/step-2.js",
+          "line": 22,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-3.js#applyIntermediateStep3",
+          "label": "applyIntermediateStep3()",
+          "kind": "function",
+          "file": "src/internal/step-3.js",
+          "line": 23,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-4.js#applyIntermediateStep4",
+          "label": "applyIntermediateStep4()",
+          "kind": "function",
+          "file": "src/internal/step-4.js",
+          "line": 24,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-5.js#applyIntermediateStep5",
+          "label": "applyIntermediateStep5()",
+          "kind": "function",
+          "file": "src/internal/step-5.js",
+          "line": 25,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-6.js#applyIntermediateStep6",
+          "label": "applyIntermediateStep6()",
+          "kind": "function",
+          "file": "src/internal/step-6.js",
+          "line": 26,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/compiler/transform-1.js#normalizeDeclarationList1",
+          "label": "normalizeDeclarationList1()",
+          "kind": "function",
+          "file": "src/internal/compiler/transform-1.js",
+          "line": 10,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector26.tsx",
+      "line": 126,
+      "column": 0,
+      "name": "kit.transform2",
+      "use": "call",
+      "reach": "name",
+      "changed": 2,
+      "reached": 1,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-2.js#createTransformerWithOptions2",
+          "label": "createTransformerWithOptions2()",
+          "kind": "function",
+          "file": "src/api/entry-2.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-1.js#applyIntermediateStep1",
+          "label": "applyIntermediateStep1()",
+          "kind": "function",
+          "file": "src/internal/step-1.js",
+          "line": 21,
+          "grade": "name"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-2.js#applyIntermediateStep2",
+          "label": "applyIntermediateStep2()",
+          "kind": "function",
+          "file": "src/internal/step-2.js",
+          "line": 22,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-3.js#applyIntermediateStep3",
+          "label": "applyIntermediateStep3()",
+          "kind": "function",
+          "file": "src/internal/step-3.js",
+          "line": 23,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-4.js#applyIntermediateStep4",
+          "label": "applyIntermediateStep4()",
+          "kind": "function",
+          "file": "src/internal/step-4.js",
+          "line": 24,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-5.js#applyIntermediateStep5",
+          "label": "applyIntermediateStep5()",
+          "kind": "function",
+          "file": "src/internal/step-5.js",
+          "line": 25,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-6.js#applyIntermediateStep6",
+          "label": "applyIntermediateStep6()",
+          "kind": "function",
+          "file": "src/internal/step-6.js",
+          "line": 26,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-7.js#applyIntermediateStep7",
+          "label": "applyIntermediateStep7()",
+          "kind": "function",
+          "file": "src/internal/step-7.js",
+          "line": 27,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/compiler/transform-2.js#normalizeDeclarationList2",
+          "label": "normalizeDeclarationList2()",
+          "kind": "function",
+          "file": "src/internal/compiler/transform-2.js",
+          "line": 10,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector27.tsx",
+      "line": 127,
+      "column": 0,
+      "name": "kit.transform3",
+      "use": "call",
+      "reach": "none",
+      "changed": null,
+      "reached": 0,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-3.js#createTransformerWithOptions3",
+          "label": "createTransformerWithOptions3()",
+          "kind": "function",
+          "file": "src/api/entry-3.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector28.tsx",
+      "line": 128,
+      "column": 0,
+      "name": "kit.transform4",
+      "use": "call",
+      "reach": "exact",
+      "changed": 0,
+      "reached": 1,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-4.js#createTransformerWithOptions4",
+          "label": "createTransformerWithOptions4()",
+          "kind": "function",
+          "file": "src/api/entry-4.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-1.js#applyIntermediateStep1",
+          "label": "applyIntermediateStep1()",
+          "kind": "function",
+          "file": "src/internal/step-1.js",
+          "line": 21,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-2.js#applyIntermediateStep2",
+          "label": "applyIntermediateStep2()",
+          "kind": "function",
+          "file": "src/internal/step-2.js",
+          "line": 22,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/compiler/transform-0.js#normalizeDeclarationList0",
+          "label": "normalizeDeclarationList0()",
+          "kind": "function",
+          "file": "src/internal/compiler/transform-0.js",
+          "line": 10,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector29.tsx",
+      "line": 129,
+      "column": 0,
+      "name": "kit.transform5",
+      "use": "call",
+      "reach": "exact",
+      "changed": 1,
+      "reached": 1,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-5.js#createTransformerWithOptions5",
+          "label": "createTransformerWithOptions5()",
+          "kind": "function",
+          "file": "src/api/entry-5.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-1.js#applyIntermediateStep1",
+          "label": "applyIntermediateStep1()",
+          "kind": "function",
+          "file": "src/internal/step-1.js",
+          "line": 21,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-2.js#applyIntermediateStep2",
+          "label": "applyIntermediateStep2()",
+          "kind": "function",
+          "file": "src/internal/step-2.js",
+          "line": 22,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-3.js#applyIntermediateStep3",
+          "label": "applyIntermediateStep3()",
+          "kind": "function",
+          "file": "src/internal/step-3.js",
+          "line": 23,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/compiler/transform-1.js#normalizeDeclarationList1",
+          "label": "normalizeDeclarationList1()",
+          "kind": "function",
+          "file": "src/internal/compiler/transform-1.js",
+          "line": 10,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector30.tsx",
+      "line": 130,
+      "column": 0,
+      "name": "kit.transform0",
+      "use": "call",
+      "reach": "exact",
+      "changed": 2,
+      "reached": 1,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-0.js#createTransformerWithOptions0",
+          "label": "createTransformerWithOptions0()",
+          "kind": "function",
+          "file": "src/api/entry-0.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-1.js#applyIntermediateStep1",
+          "label": "applyIntermediateStep1()",
+          "kind": "function",
+          "file": "src/internal/step-1.js",
+          "line": 21,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-2.js#applyIntermediateStep2",
+          "label": "applyIntermediateStep2()",
+          "kind": "function",
+          "file": "src/internal/step-2.js",
+          "line": 22,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-3.js#applyIntermediateStep3",
+          "label": "applyIntermediateStep3()",
+          "kind": "function",
+          "file": "src/internal/step-3.js",
+          "line": 23,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-4.js#applyIntermediateStep4",
+          "label": "applyIntermediateStep4()",
+          "kind": "function",
+          "file": "src/internal/step-4.js",
+          "line": 24,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/compiler/transform-2.js#normalizeDeclarationList2",
+          "label": "normalizeDeclarationList2()",
+          "kind": "function",
+          "file": "src/internal/compiler/transform-2.js",
+          "line": 10,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector31.tsx",
+      "line": 131,
+      "column": 0,
+      "name": "kit.transform1",
+      "use": "call",
+      "reach": "none",
+      "changed": null,
+      "reached": 0,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-1.js#createTransformerWithOptions1",
+          "label": "createTransformerWithOptions1()",
+          "kind": "function",
+          "file": "src/api/entry-1.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector32.tsx",
+      "line": 132,
+      "column": 0,
+      "name": "kit.transform2",
+      "use": "call",
+      "reach": "exact",
+      "changed": 0,
+      "reached": 1,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-2.js#createTransformerWithOptions2",
+          "label": "createTransformerWithOptions2()",
+          "kind": "function",
+          "file": "src/api/entry-2.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-1.js#applyIntermediateStep1",
+          "label": "applyIntermediateStep1()",
+          "kind": "function",
+          "file": "src/internal/step-1.js",
+          "line": 21,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-2.js#applyIntermediateStep2",
+          "label": "applyIntermediateStep2()",
+          "kind": "function",
+          "file": "src/internal/step-2.js",
+          "line": 22,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-3.js#applyIntermediateStep3",
+          "label": "applyIntermediateStep3()",
+          "kind": "function",
+          "file": "src/internal/step-3.js",
+          "line": 23,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-4.js#applyIntermediateStep4",
+          "label": "applyIntermediateStep4()",
+          "kind": "function",
+          "file": "src/internal/step-4.js",
+          "line": 24,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-5.js#applyIntermediateStep5",
+          "label": "applyIntermediateStep5()",
+          "kind": "function",
+          "file": "src/internal/step-5.js",
+          "line": 25,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-6.js#applyIntermediateStep6",
+          "label": "applyIntermediateStep6()",
+          "kind": "function",
+          "file": "src/internal/step-6.js",
+          "line": 26,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/compiler/transform-0.js#normalizeDeclarationList0",
+          "label": "normalizeDeclarationList0()",
+          "kind": "function",
+          "file": "src/internal/compiler/transform-0.js",
+          "line": 10,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "packages/web/src/features/checkout/components/PaymentMethodSelector33.tsx",
+      "line": 133,
+      "column": 0,
+      "name": "kit.transform3",
+      "use": "call",
+      "reach": "exact",
+      "changed": 1,
+      "reached": 1,
+      "path": [
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/api/entry-3.js#createTransformerWithOptions3",
+          "label": "createTransformerWithOptions3()",
+          "kind": "function",
+          "file": "src/api/entry-3.js",
+          "line": 9,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-0.js#applyIntermediateStep0",
+          "label": "applyIntermediateStep0()",
+          "kind": "function",
+          "file": "src/internal/step-0.js",
+          "line": 20,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-1.js#applyIntermediateStep1",
+          "label": "applyIntermediateStep1()",
+          "kind": "function",
+          "file": "src/internal/step-1.js",
+          "line": 21,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-2.js#applyIntermediateStep2",
+          "label": "applyIntermediateStep2()",
+          "kind": "function",
+          "file": "src/internal/step-2.js",
+          "line": 22,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-3.js#applyIntermediateStep3",
+          "label": "applyIntermediateStep3()",
+          "kind": "function",
+          "file": "src/internal/step-3.js",
+          "line": 23,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-4.js#applyIntermediateStep4",
+          "label": "applyIntermediateStep4()",
+          "kind": "function",
+          "file": "src/internal/step-4.js",
+          "line": 24,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-5.js#applyIntermediateStep5",
+          "label": "applyIntermediateStep5()",
+          "kind": "function",
+          "file": "src/internal/step-5.js",
+          "line": 25,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-6.js#applyIntermediateStep6",
+          "label": "applyIntermediateStep6()",
+          "kind": "function",
+          "file": "src/internal/step-6.js",
+          "line": 26,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/step-7.js#applyIntermediateStep7",
+          "label": "applyIntermediateStep7()",
+          "kind": "function",
+          "file": "src/internal/step-7.js",
+          "line": 27,
+          "grade": "exact"
+        },
+        {
+          "package": "demo-kit@2.4.1",
+          "id": "src/internal/compiler/transform-1.js#normalizeDeclarationList1",
+          "label": "normalizeDeclarationList1()",
+          "kind": "function",
+          "file": "src/internal/compiler/transform-1.js",
+          "line": 10,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    }
+  ],
+  "foundation": [
+    {
+      "package": "demo-kit@2.4.1",
+      "id": "src/util/assert.js#assertNonNullable",
+      "label": "assertNonNullable()",
+      "kind": "function",
+      "file": "src/util/assert.js",
+      "line": 3,
+      "grade": "exact"
+    },
+    {
+      "package": "demo-kit@2.4.1",
+      "id": "src/util/types.js#isPlainObject",
+      "label": "isPlainObject()",
+      "kind": "function",
+      "file": "src/util/types.js",
+      "line": 8,
+      "grade": "exact"
+    }
+  ],
+  "surface": [],
+  "dependencies": [],
+  "powers": [],
+  "read": {
+    "files": 88,
+    "functions": 912,
+    "unreadable": [],
+    "unparsed": [],
+    "notFollowed": []
+  }
+}

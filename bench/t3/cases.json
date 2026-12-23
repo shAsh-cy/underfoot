@@ -1,0 +1,545 @@
+[
+  {
+    "id": "picomatch-parens",
+    "package": "picomatch",
+    "from": "4.0.6",
+    "to": "4.0.7",
+    "pins": [],
+    "consumer": {
+      "path": "app.js",
+      "text": "const picomatch = require('picomatch');\nconst isMatch = picomatch('test(/utils/**)');\nconst state = picomatch.scan('src/**');\n"
+    },
+    "expect": {
+      "kind": "reaches",
+      "callSites": [
+        {
+          "line": 2,
+          "reach": "exact",
+          "changed": "lib/parse.js#parse"
+        },
+        {
+          "line": 3,
+          "reach": "none",
+          "changed": null
+        }
+      ],
+      "changed": ["lib/parse.js#parse"]
+    },
+    "behaviour": {
+      "script": "picomatch.cjs",
+      "before": "false",
+      "after": "true"
+    },
+    "note": "Patch release without type declarations. Only the body of parse differs."
+  },
+  {
+    "id": "lodash-from-pairs",
+    "package": "lodash",
+    "from": "4.18.0",
+    "to": "4.18.1",
+    "pins": [],
+    "consumer": {
+      "path": "app.js",
+      "text": "const fromPairs = require('lodash/fromPairs');\nconst debounce = require('lodash/debounce');\nfromPairs([['a', 1]]);\ndebounce(() => {}, 10);\n"
+    },
+    "expect": {
+      "kind": "reaches",
+      "callSites": [
+        {
+          "line": 3,
+          "reach": "exact",
+          "changed": "fromPairs.js#fromPairs"
+        },
+        {
+          "line": 4,
+          "reach": "none",
+          "changed": null
+        }
+      ],
+      "changed": ["fromPairs.js#fromPairs"]
+    },
+    "behaviour": {
+      "script": "lodash.cjs",
+      "before": "ReferenceError: baseAssignValue is not defined",
+      "after": "{\"a\":1}"
+    },
+    "note": "The function text is identical. The name baseAssignValue resolves only in the new version, so the change kind must be now_resolves."
+  },
+  {
+    "id": "lodash-template",
+    "package": "lodash",
+    "from": "4.18.0",
+    "to": "4.18.1",
+    "pins": [],
+    "consumer": {
+      "path": "app.js",
+      "text": "const template = require('lodash/template');\ntemplate('hello <%= name %>')({ name: 'x' });\n"
+    },
+    "expect": {
+      "kind": "reaches",
+      "callSites": [
+        {
+          "line": 2,
+          "reach": "exact",
+          "changed": "template.js#template"
+        }
+      ],
+      "changed": ["template.js#template"]
+    },
+    "behaviour": {
+      "script": "lodash-template.cjs",
+      "before": "ReferenceError: assignWith is not defined",
+      "after": "hello x"
+    },
+    "note": "Same release as above, second function."
+  },
+  {
+    "id": "lodash-untouched",
+    "package": "lodash",
+    "from": "4.18.0",
+    "to": "4.18.1",
+    "pins": [],
+    "consumer": {
+      "path": "app.js",
+      "text": "const debounce = require('lodash/debounce');\nconst groupBy = require('lodash/groupBy');\ndebounce(() => {}, 10);\ngroupBy([1, 2], (n) => n % 2);\n"
+    },
+    "expect": {
+      "kind": "unchanged",
+      "callSites": [
+        {
+          "line": 3,
+          "reach": "none",
+          "changed": null
+        },
+        {
+          "line": 4,
+          "reach": "none",
+          "changed": null
+        }
+      ],
+      "changed": []
+    },
+    "behaviour": null,
+    "note": "Neither file loads a changed module, so nothing that the code loads differs."
+  },
+  {
+    "id": "lodash-main",
+    "package": "lodash",
+    "from": "4.18.0",
+    "to": "4.18.1",
+    "pins": [],
+    "consumer": {
+      "path": "app.js",
+      "text": "const _ = require('lodash');\n_.debounce(() => {}, 10);\n_.groupBy([1, 2], (n) => n % 2);\n"
+    },
+    "expect": {
+      "kind": "no_path",
+      "callSites": [
+        {
+          "line": 2,
+          "reach": "none",
+          "changed": null
+        },
+        {
+          "line": 3,
+          "reach": "none",
+          "changed": null
+        }
+      ],
+      "changed": ["lodash.js#VERSION"]
+    },
+    "behaviour": null,
+    "note": "In the single file build only the VERSION constant differs. It is copied to lodash.VERSION at module level, which defines a property. Reading it reaches the change, loading the module does not."
+  },
+  {
+    "id": "jsonwebtoken-jws",
+    "package": "jsonwebtoken",
+    "from": "9.0.2",
+    "to": "9.0.3",
+    "pins": [
+      {
+        "name": "jws",
+        "from": "3.2.2",
+        "to": "4.0.1"
+      }
+    ],
+    "consumer": {
+      "path": "app.js",
+      "text": "const jwt = require('jsonwebtoken');\njwt.sign({ a: 1 }, 'secret', {}, () => {});\njwt.decode('a.b.c');\n"
+    },
+    "expect": {
+      "kind": "reaches",
+      "callSites": [
+        {
+          "line": 2,
+          "reach": "exact",
+          "changed": "lib/sign-stream.js#SignStream"
+        },
+        {
+          "line": 3,
+          "reach": "none",
+          "changed": null
+        }
+      ],
+      "changed": ["lib/sign-stream.js#SignStream", "lib/verify-stream.js#VerifyStream"]
+    },
+    "behaviour": {
+      "script": "jws.cjs",
+      "before": "object",
+      "after": "TypeError: secret must be a string or buffer or a KeyObject"
+    },
+    "note": "No JavaScript file changed in jsonwebtoken. Its range for jws moved from ^3.2.2 to ^4.0.1. The behaviour script calls jws directly, because jsonwebtoken rejects an empty secret itself. With jws 3.2.3 in the old lockfile the code of jws is the same on both sides, so the pin matters."
+  },
+  {
+    "id": "semver-satisfies",
+    "package": "semver",
+    "from": "7.8.5",
+    "to": "7.8.6",
+    "pins": [],
+    "consumer": {
+      "path": "app.js",
+      "text": "const semver = require('semver');\nsemver.satisfies('1.2.3', '>= 1.2.0');\nsemver.valid('1.2.3');\n"
+    },
+    "expect": {
+      "kind": "reaches",
+      "callSites": [
+        {
+          "line": 2,
+          "reach": "exact",
+          "changed": "classes/range.js#Range.parseRange"
+        },
+        {
+          "line": 3,
+          "reach": "none",
+          "changed": null
+        }
+      ],
+      "changed": ["classes/range.js#Range.parseRange"]
+    },
+    "behaviour": {
+      "script": "semver.cjs",
+      "before": "true null",
+      "after": "true null"
+    },
+    "note": "parseRange trims comparators with a function instead of a regular expression. No difference in output was found, so the script records the same value twice."
+  },
+  {
+    "id": "bytes-nan",
+    "package": "bytes",
+    "from": "3.1.1",
+    "to": "3.1.2",
+    "pins": [],
+    "consumer": {
+      "path": "app.js",
+      "text": "const bytes = require('bytes');\nbytes('foo');\nbytes.format(1024);\n"
+    },
+    "expect": {
+      "kind": "reaches",
+      "callSites": [
+        {
+          "line": 2,
+          "reach": "exact",
+          "changed": "index.js#parse"
+        },
+        {
+          "line": 3,
+          "reach": "none",
+          "changed": null
+        }
+      ],
+      "changed": ["index.js#parse"]
+    },
+    "behaviour": {
+      "script": "bytes.cjs",
+      "before": "NaN",
+      "after": "null"
+    },
+    "note": "Patch release. An unreadable size used to give NaN."
+  },
+  {
+    "id": "jsonpointer-null",
+    "package": "jsonpointer",
+    "from": "5.0.0",
+    "to": "5.0.1",
+    "pins": [],
+    "consumer": {
+      "path": "app.js",
+      "text": "const pointer = require('jsonpointer');\npointer.get({ a: null }, '/a/b');\npointer.set({}, '/a', 1);\n"
+    },
+    "expect": {
+      "kind": "reaches",
+      "callSites": [
+        {
+          "line": 2,
+          "reach": "exact",
+          "changed": "jsonpointer.js#get"
+        },
+        {
+          "line": 3,
+          "reach": "none",
+          "changed": null
+        }
+      ],
+      "changed": ["jsonpointer.js#get"]
+    },
+    "behaviour": {
+      "script": "jsonpointer.cjs",
+      "before": "TypeError: Cannot read properties of null (reading 'b')",
+      "after": "undefined"
+    },
+    "note": "Patch release. compile holds methods named get and set, so a graph by name alone also reports set."
+  },
+  {
+    "id": "cookie-serialize",
+    "package": "cookie",
+    "from": "1.1.0",
+    "to": "1.1.1",
+    "pins": [],
+    "consumer": {
+      "path": "app.js",
+      "text": "const cookie = require('cookie');\ncookie.serialize('a', 'b', options);\ncookie.parse('a=b');\n"
+    },
+    "expect": {
+      "kind": "reaches",
+      "callSites": [
+        {
+          "line": 2,
+          "reach": "exact",
+          "changed": "dist/index.js#stringifySetCookie"
+        },
+        {
+          "line": 3,
+          "reach": "none",
+          "changed": null
+        }
+      ],
+      "changed": ["dist/index.js#stringifySetCookie"]
+    },
+    "behaviour": {
+      "script": "cookie.cjs",
+      "before": "evil=x",
+      "after": "a=b"
+    },
+    "note": "Compiled TypeScript. Options could override the name and value."
+  },
+  {
+    "id": "postcss-value-parser-stringify",
+    "package": "postcss-value-parser",
+    "from": "4.0.3",
+    "to": "4.1.0",
+    "pins": [],
+    "consumer": {
+      "path": "app.js",
+      "text": "const valueParser = require('postcss-value-parser');\nvalueParser.stringify(nodes, custom);\nvalueParser.unit('10px');\n"
+    },
+    "expect": {
+      "kind": "reaches",
+      "callSites": [
+        {
+          "line": 2,
+          "reach": "exact",
+          "changed": "lib/stringify.js#stringifyNode"
+        },
+        {
+          "line": 3,
+          "reach": "none",
+          "changed": null
+        }
+      ],
+      "changed": ["lib/stringify.js#stringifyNode"]
+    },
+    "behaviour": {
+      "script": "postcss-value-parser.cjs",
+      "before": "a(b,c)",
+      "after": "a(B,C)"
+    },
+    "note": "Function objects with properties set across files."
+  },
+  {
+    "id": "ini-parse",
+    "package": "ini",
+    "from": "4.1.2",
+    "to": "4.1.3",
+    "pins": [],
+    "consumer": {
+      "path": "app.js",
+      "text": "const ini = require('ini');\nini.parse('a=1\\na=2', { bracketedArray: false });\nini.stringify({ a: 1 });\n"
+    },
+    "expect": {
+      "kind": "reaches",
+      "callSites": [
+        {
+          "line": 2,
+          "reach": "exact",
+          "changed": "lib/ini.js#decode"
+        },
+        {
+          "line": 3,
+          "reach": "none",
+          "changed": null
+        }
+      ],
+      "changed": ["lib/ini.js#decode"]
+    },
+    "behaviour": {
+      "script": "ini.cjs",
+      "before": "{\"a\":\"1\",\"\":[\"2\"]}",
+      "after": "{\"a\":[\"1\",\"2\"]}"
+    },
+    "note": "Exports rename the functions: parse is decode and stringify is encode."
+  },
+  {
+    "id": "query-string-fragment",
+    "package": "query-string",
+    "from": "9.5.0",
+    "to": "9.5.1",
+    "pins": [],
+    "consumer": {
+      "path": "app.mjs",
+      "text": "import queryString from 'query-string';\nqueryString.stringifyUrl({ url: 'https://a.b:port/x', fragmentIdentifier: 'top' });\nqueryString.parse('a=1');\n"
+    },
+    "expect": {
+      "kind": "reaches",
+      "callSites": [
+        {
+          "line": 2,
+          "reach": "exact",
+          "changed": "base.js#stringifyUrl"
+        },
+        {
+          "line": 3,
+          "reach": "none",
+          "changed": null
+        }
+      ],
+      "changed": ["base.js#stringifyUrl"]
+    },
+    "behaviour": {
+      "script": "query-string.mjs",
+      "before": "TypeError: Invalid URL",
+      "after": "https://a.b:port/x#top"
+    },
+    "note": "ES modules. The default export is a namespace import of another file."
+  },
+  {
+    "id": "immer-map-nan",
+    "package": "immer",
+    "from": "11.2.22",
+    "to": "11.2.23",
+    "pins": [],
+    "consumer": {
+      "path": "app.mjs",
+      "text": "import { enableMapSet, isDraftable } from 'immer';\nenableMapSet();\nisDraftable({});\n"
+    },
+    "expect": {
+      "kind": "may_reach",
+      "callSites": [
+        {
+          "line": 2,
+          "reach": "name",
+          "changed": "dist/immer.mjs#enableMapSet>DraftMap.set"
+        },
+        {
+          "line": 3,
+          "reach": "none",
+          "changed": null
+        }
+      ],
+      "changed": ["dist/immer.mjs#enableMapSet>DraftMap.set"]
+    },
+    "behaviour": {
+      "script": "immer.mjs",
+      "before": "false",
+      "after": "true"
+    },
+    "note": "Bundled output. The changed function is a method of a class inside a function. It runs when user code calls set on a draft, which no import shows, so only a path by name exists. A result of reaches would also be accepted with a written reason."
+  },
+  {
+    "id": "ms-format-only",
+    "package": "ms",
+    "from": "2.1.2",
+    "to": "2.1.3",
+    "pins": [],
+    "consumer": {
+      "path": "app.js",
+      "text": "const ms = require('ms');\nms('2 days');\n"
+    },
+    "expect": {
+      "kind": "unchanged",
+      "callSites": [
+        {
+          "line": 2,
+          "reach": "none",
+          "changed": null
+        }
+      ],
+      "changed": []
+    },
+    "behaviour": null,
+    "note": "Only white space and the licence file differ."
+  },
+  {
+    "id": "yup-new-export",
+    "package": "yup",
+    "from": "1.5.0",
+    "to": "1.6.0",
+    "pins": [],
+    "consumer": {
+      "path": "app.mjs",
+      "text": "import { string } from 'yup';\nstring();\n"
+    },
+    "expect": {
+      "kind": "unchanged",
+      "callSites": [
+        {
+          "line": 2,
+          "reach": "none",
+          "changed": null
+        }
+      ],
+      "changed": []
+    },
+    "behaviour": null,
+    "note": "The only difference is one more exported name."
+  },
+  {
+    "id": "lru-cache-default",
+    "package": "lru-cache",
+    "from": "8.0.5",
+    "to": "9.0.0",
+    "pins": [],
+    "consumer": {
+      "path": "app.mjs",
+      "text": "import LRU from 'lru-cache';\nconst cache = new LRU({ max: 10 });\n"
+    },
+    "expect": {
+      "kind": "broken_import",
+      "callSites": [],
+      "changed": []
+    },
+    "behaviour": {
+      "script": "lru-cache.mjs",
+      "before": "function",
+      "after": "undefined"
+    },
+    "note": "Major release that removed the default export."
+  },
+  {
+    "id": "dotenv-minified",
+    "package": "dotenv",
+    "from": "18.0.8",
+    "to": "18.0.9",
+    "pins": [],
+    "consumer": {
+      "path": "app.js",
+      "text": "const dotenv = require('dotenv');\ndotenv.config();\n"
+    },
+    "expect": {
+      "kind": "cannot_read",
+      "callSites": [],
+      "changed": []
+    },
+    "behaviour": null,
+    "note": "The published main file is minified. The reason must be minified."
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "package": "lru-cache",
+  "from": "8.0.5",
+  "to": "9.0.0",
+  "kind": "broken_import",
+  "reason": null,
+  "detail": null,
+  "changed": [],
+  "callSites": [
+    {
+      "file": "src/cache.ts",
+      "line": 2,
+      "column": 0,
+      "name": "LRU",
+      "use": "call",
+      "reach": "unresolved",
+      "changed": null,
+      "reached": 0,
+      "path": [],
+      "openEnds": 0
+    }
+  ],
+  "foundation": [],
+  "surface": [
+    {
+      "change": "removed_export",
+      "specifier": "lru-cache",
+      "name": "default",
+      "before": null,
+      "after": null,
+      "uses": [
+        {
+          "file": "src/cache.ts",
+          "line": 1
+        }
+      ]
+    }
+  ],
+  "dependencies": [],
+  "powers": [],
+  "read": {
+    "files": 1,
+    "functions": 96,
+    "unreadable": [],
+    "unparsed": [],
+    "notFollowed": []
+  }
+}

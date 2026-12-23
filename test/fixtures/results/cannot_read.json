@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "package": "dotenv",
+  "from": "18.0.8",
+  "to": "18.0.9",
+  "kind": "cannot_read",
+  "reason": "minified",
+  "detail": "dist/index.cjs",
+  "changed": [],
+  "callSites": [],
+  "foundation": [],
+  "surface": [],
+  "dependencies": [],
+  "powers": [],
+  "read": {
+    "files": 0,
+    "functions": 0,
+    "unreadable": [],
+    "unparsed": [],
+    "notFollowed": []
+  }
+}

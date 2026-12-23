@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "package": "immer",
+  "from": "11.2.22",
+  "to": "11.2.23",
+  "kind": "may_reach",
+  "reason": null,
+  "detail": null,
+  "changed": [
+    {
+      "package": "immer@11.2.23",
+      "id": "dist/immer.mjs#enableMapSet>DraftMap.set",
+      "label": "DraftMap.set()",
+      "kind": "function",
+      "changes": [
+        "body"
+      ],
+      "names": [],
+      "before": {
+        "file": "dist/immer.mjs",
+        "line": 1550
+      },
+      "after": {
+        "file": "dist/immer.mjs",
+        "line": 1550
+      }
+    }
+  ],
+  "callSites": [
+    {
+      "file": "src/store.ts",
+      "line": 3,
+      "column": 0,
+      "name": "enableMapSet",
+      "use": "call",
+      "reach": "name",
+      "changed": 0,
+      "reached": 1,
+      "path": [
+        {
+          "package": "immer@11.2.23",
+          "id": "dist/immer.mjs#enableMapSet",
+          "label": "enableMapSet()",
+          "kind": "function",
+          "file": "dist/immer.mjs",
+          "line": 1498,
+          "grade": "exact"
+        },
+        {
+          "package": "immer@11.2.23",
+          "id": "dist/immer.mjs#enableMapSet>DraftMap.set",
+          "label": "DraftMap.set()",
+          "kind": "function",
+          "file": "dist/immer.mjs",
+          "line": 1547,
+          "grade": "name"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "src/store.ts",
+      "line": 9,
+      "column": 0,
+      "name": "isDraftable",
+      "use": "call",
+      "reach": "none",
+      "changed": null,
+      "reached": 0,
+      "path": [
+        {
+          "package": "immer@11.2.23",
+          "id": "dist/immer.mjs#isDraftable",
+          "label": "isDraftable()",
+          "kind": "function",
+          "file": "dist/immer.mjs",
+          "line": 61,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    }
+  ],
+  "foundation": [],
+  "surface": [],
+  "dependencies": [],
+  "powers": [],
+  "read": {
+    "files": 1,
+    "functions": 214,
+    "unreadable": [
+      {
+        "package": "immer@11.2.23",
+        "id": "dist/immer.mjs#loadPlugin",
+        "label": "loadPlugin()",
+        "cause": "computed_call",
+        "line": 212
+      }
+    ],
+    "unparsed": [],
+    "notFollowed": []
+  }
+}

@@ -1,0 +1,6 @@
+#!/bin/sh
+# Commits carry no co-author trailers and no "generated with" lines.
+if grep -qiE '^[[:space:]]*co-authored-by:|generated (with|by)|assisted-by:' "$1"; then
+  echo "commit-msg: remove the co-author or generated-with line" >&2
+  exit 1
+fi

@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "package": "picomatch",
+  "from": "4.0.6",
+  "to": "4.0.7",
+  "kind": "reaches",
+  "reason": null,
+  "detail": null,
+  "changed": [
+    {
+      "package": "picomatch@4.0.7",
+      "id": "lib/parse.js#parse",
+      "label": "parse()",
+      "kind": "function",
+      "changes": [
+        "body"
+      ],
+      "names": [],
+      "before": {
+        "file": "lib/parse.js",
+        "line": 1188
+      },
+      "after": {
+        "file": "lib/parse.js",
+        "line": 1181
+      }
+    }
+  ],
+  "callSites": [
+    {
+      "file": "src/glob.ts",
+      "line": 12,
+      "column": 16,
+      "name": "picomatch",
+      "use": "call",
+      "reach": "exact",
+      "changed": 0,
+      "reached": 1,
+      "path": [
+        {
+          "package": "picomatch@4.0.7",
+          "id": "index.js#picomatch",
+          "label": "picomatch()",
+          "kind": "function",
+          "file": "index.js",
+          "line": 6,
+          "grade": "exact"
+        },
+        {
+          "package": "picomatch@4.0.7",
+          "id": "lib/picomatch.js#picomatch",
+          "label": "picomatch()",
+          "kind": "function",
+          "file": "lib/picomatch.js",
+          "line": 30,
+          "grade": "exact"
+        },
+        {
+          "package": "picomatch@4.0.7",
+          "id": "lib/picomatch.js#picomatch.makeRe",
+          "label": "makeRe()",
+          "kind": "function",
+          "file": "lib/picomatch.js",
+          "line": 283,
+          "grade": "exact"
+        },
+        {
+          "package": "picomatch@4.0.7",
+          "id": "lib/parse.js#parse",
+          "label": "parse()",
+          "kind": "function",
+          "file": "lib/parse.js",
+          "line": 356,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "src/lint.ts",
+      "line": 7,
+      "column": 0,
+      "name": "picomatch.isMatch",
+      "use": "call",
+      "reach": "exact",
+      "changed": 0,
+      "reached": 1,
+      "path": [
+        {
+          "package": "picomatch@4.0.7",
+          "id": "lib/picomatch.js#picomatch.isMatch",
+          "label": "isMatch()",
+          "kind": "function",
+          "file": "lib/picomatch.js",
+          "line": 164,
+          "grade": "exact"
+        },
+        {
+          "package": "picomatch@4.0.7",
+          "id": "lib/picomatch.js#picomatch",
+          "label": "picomatch()",
+          "kind": "function",
+          "file": "lib/picomatch.js",
+          "line": 30,
+          "grade": "exact"
+        },
+        {
+          "package": "picomatch@4.0.7",
+          "id": "lib/picomatch.js#picomatch.makeRe",
+          "label": "makeRe()",
+          "kind": "function",
+          "file": "lib/picomatch.js",
+          "line": 283,
+          "grade": "exact"
+        },
+        {
+          "package": "picomatch@4.0.7",
+          "id": "lib/parse.js#parse",
+          "label": "parse()",
+          "kind": "function",
+          "file": "lib/parse.js",
+          "line": 356,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    },
+    {
+      "file": "src/watch.ts",
+      "line": 40,
+      "column": 0,
+      "name": "picomatch.scan",
+      "use": "call",
+      "reach": "none",
+      "changed": null,
+      "reached": 0,
+      "path": [
+        {
+          "package": "picomatch@4.0.7",
+          "id": "lib/picomatch.js#picomatch.scan",
+          "label": "scan()",
+          "kind": "function",
+          "file": "lib/picomatch.js",
+          "line": 253,
+          "grade": "exact"
+        },
+        {
+          "package": "picomatch@4.0.7",
+          "id": "lib/scan.js#scan",
+          "label": "scan()",
+          "kind": "function",
+          "file": "lib/scan.js",
+          "line": 49,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    }
+  ],
+  "foundation": [
+    {
+      "package": "picomatch@4.0.7",
+      "id": "lib/constants.js#POSIX_CHARS",
+      "label": "POSIX_CHARS",
+      "kind": "binding",
+      "file": "lib/constants.js",
+      "line": 12,
+      "grade": "exact"
+    }
+  ],
+  "surface": [],
+  "dependencies": [],
+  "powers": [],
+  "read": {
+    "files": 6,
+    "functions": 41,
+    "unreadable": [],
+    "unparsed": [],
+    "notFollowed": []
+  }
+}

@@ -1,0 +1,8 @@
+node_modules/
+coverage/
+site/dist/
+test-results/
+playwright-report/
+.cache/
+*.log
+*.tsbuildinfo

@@ -1,0 +1,16 @@
+name: Underfoot
+description: Shows which lines of a dependency changed in an upgrade, and whether your code can reach them.
+author: shAsh-cy
+branding:
+  icon: layers
+  color: red
+inputs:
+  github-token:
+    description: Token that writes the comment. It is used for at most three requests.
+    default: ${{ github.token }}
+  fail-on:
+    description: "When to fail the step: broken_import, reaches or never."
+    default: never
+runs:
+  using: node24
+  main: dist/action.js
