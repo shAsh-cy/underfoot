@@ -6,6 +6,11 @@ const PORT = 5210;
 const STATES = /site-(?:home|report)\.spec\.ts$/;
 const EVERYTHING = /site-.*\.spec\.ts$/;
 
+/** The other two engines take minutes, so they run only when somebody asks for them. */
+const IS_EVERY_BROWSER = process.env.UNDERFOOT_BROWSERS === 'all';
+/** For a machine where WebKit needs a script of its own to find its libraries. */
+const { UNDERFOOT_WEBKIT: webkitPath } = process.env;
+
 const screen = (name: string, width: number, height: number, isPhone: boolean, tests: RegExp) => ({
   name,
   testMatch: tests,
@@ -16,6 +21,18 @@ const screen = (name: string, width: number, height: number, isPhone: boolean, t
     // Blocks come to rest at once. The tests about movement ask for it with `withMotion`.
     contextOptions: { reducedMotion: 'reduce' as const },
   },
+});
+
+/** Firefox has no phone mode. There the phone is a narrow screen with touch. */
+const others = (['webkit', 'firefox'] as const).flatMap((browserName) => {
+  const isWebkit = browserName === 'webkit';
+  const launchOptions = isWebkit && webkitPath ? { executablePath: webkitPath } : {};
+  const laptop = screen(`${browserName}-laptop`, 1366, 768, false, EVERYTHING);
+  const phone = screen(`${browserName}-phone`, 390, 844, true, EVERYTHING);
+  return [
+    { ...laptop, use: { ...laptop.use, browserName, launchOptions } },
+    { ...phone, use: { ...phone.use, browserName, launchOptions, isMobile: isWebkit } },
+  ];
 });
 
 export default defineConfig({
@@ -46,5 +63,6 @@ export default defineConfig({
       testIgnore: /(?:site|scene)-.*\.spec\.ts$/,
       fullyParallel: false,
     },
+    ...(IS_EVERY_BROWSER ? others : []),
   ],
 });

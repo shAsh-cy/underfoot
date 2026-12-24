@@ -149,6 +149,23 @@ describe('style sheets', () => {
   });
 });
 
+/** An iPhone zooms the page into a box with smaller text, and leaves it zoomed. */
+it('gives every box of the form a text of 16 px on an iPhone', () => {
+  const sheet = readFileSync('site/styles/try.css', 'utf8');
+  const [before = '', onPhone = ''] = sheet.split('@supports (-webkit-touch-callout: none)');
+  expect(before).toMatch(/\.field input,\s*\.field textarea \{[^}]*font-size: 1rem;/);
+  expect(onPhone).toMatch(/^ \{\s*\.field textarea \{\s*font-size: 1rem;/);
+  expect(onPhone).not.toMatch(/\.field (?:input|textarea) \{[^}]*font-size: var/);
+});
+
+it('ends the hills without a fade in Firefox, which draws a dark line there', () => {
+  const [, inFirefox = ''] = readFileSync('site/scene/scene.css', 'utf8').split(
+    '@supports (-moz-appearance: none)',
+  );
+  const [rule = ''] = inFirefox.split('.scene-turf');
+  expect(rule.match(/transparent 0\b/g)).toHaveLength(2);
+});
+
 it('gives browsers and icons the colours of the tokens', () => {
   expect(THEME).toEqual({ sky: hexOf(token('sky')), turf: hexOf(token('turf')) });
 });

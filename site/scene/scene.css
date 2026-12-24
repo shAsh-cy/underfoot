@@ -38,6 +38,18 @@
     );
   opacity: 0.55;
 }
+/* Firefox draws a dark line where a hill fades out. There the hill ends without a fade. */
+@supports (-moz-appearance: none) {
+  .yard::before {
+    background:
+      radial-gradient(82% 210% at 86% 210%, var(--hill) 99.7%, transparent 0),
+      radial-gradient(
+        74% 170% at 12% 212%,
+        color-mix(in oklch, var(--hill) 72%, var(--sky-low)) 99.2%,
+        transparent 0
+      );
+  }
+}
 .scene-turf {
   position: absolute;
   z-index: -1;

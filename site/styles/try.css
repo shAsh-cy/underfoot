@@ -253,6 +253,12 @@ fieldset:not(:has(:checked)) > .glide {
     max-height: 60svh;
   }
 }
+/* An iPhone zooms the page into any box whose text is under 16 px, and does not zoom back out. */
+@supports (-webkit-touch-callout: none) {
+  .field textarea {
+    font-size: 1rem;
+  }
+}
 .field ::placeholder {
   color: var(--ink-soft);
   opacity: 1;

@@ -5,7 +5,7 @@ NODE := node
 
 .PHONY: check-fast check full site bench install build types lint shape text numbers unit coverage \
         duplication dist-fresh sizes site-build identity workflows planted releases \
-        accessibility browser fuzz bench-planted bench-reality bench-releases bench-yield bench-perf
+        accessibility browser browsers fuzz bench-planted bench-reality bench-releases bench-yield bench-perf
 
 install:
 	npm ci --ignore-scripts --no-audit --no-fund
@@ -86,6 +86,10 @@ accessibility:
 
 browser:
 	npx playwright test
+
+# The pages in WebKit and Firefox. Get them first: npx playwright install webkit firefox
+browsers:
+	UNDERFOOT_BROWSERS=all npx playwright test --project=webkit-* --project=firefox-* --timeout=60000
 
 fuzz:
 	FUZZ_RUNS=5000 npx vitest run fuzz --testTimeout=300000
