@@ -1,0 +1,64 @@
+{
+  "stamp": {
+    "date": "2001-02-03T04:05:06.000Z",
+    "machine": "a sample machine, 8 cores, Linux",
+    "node": "0.0.0"
+  },
+  "recall": 0.98,
+  "tightness": 0.4,
+  "byCalls": {
+    "executed": 290,
+    "hit": 288,
+    "recall": 0.9931
+  },
+  "packages": [
+    {
+      "package": "sample-one",
+      "version": "1.0.0",
+      "executed": 100,
+      "reached": 250,
+      "hit": 99,
+      "misses": [
+        {
+          "unit": "lib/table.js#run",
+          "cause": "computed member",
+          "detail": "Sample: the member name is computed from the input."
+        }
+      ]
+    },
+    {
+      "package": "@sample/a-scoped-package-with-a-long-name",
+      "version": "12.34.56",
+      "executed": 200,
+      "reached": 485,
+      "hit": 195,
+      "misses": [
+        {
+          "unit": "dist/cjs/internal/handlers.js#handler1",
+          "cause": "passed out of the file",
+          "detail": "Sample: the function was stored in a list of another file."
+        },
+        {
+          "unit": "dist/cjs/internal/handlers.js#handler2",
+          "cause": "passed out of the file",
+          "detail": "Sample: the function was stored in a list of another file."
+        },
+        {
+          "unit": "dist/cjs/internal/handlers.js#handler3",
+          "cause": "passed out of the file",
+          "detail": "Sample: the function was stored in a list of another file."
+        },
+        {
+          "unit": "dist/cjs/internal/handlers.js#handler4",
+          "cause": "passed out of the file",
+          "detail": "Sample: the function was stored in a list of another file."
+        },
+        {
+          "unit": "dist/cjs/internal/handlers.js#handler5",
+          "cause": "passed out of the file",
+          "detail": "Sample: the function was stored in a list of another file."
+        }
+      ]
+    }
+  ]
+}

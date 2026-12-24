@@ -1,0 +1,25 @@
+{
+  "name": "dotenv",
+  "version": "18.0.9",
+  "license": "BSD-2-Clause",
+  "main": "dist/index.cjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "require": "./dist/index.cjs",
+      "default": "./dist/index.cjs"
+    },
+    "./config": {
+      "types": "./dist/config.d.ts",
+      "require": "./dist/config.cjs",
+      "default": "./dist/config.cjs"
+    },
+    "./config.js": {
+      "types": "./dist/config.d.ts",
+      "require": "./dist/config.cjs",
+      "default": "./dist/config.cjs"
+    },
+    "./package.json": "./package.json"
+  }
+}

@@ -25,8 +25,12 @@ export type CannotReadReason =
   | 'not_parsed'
   | 'not_available';
 
-/** Why the calls of one unit cannot all be followed. */
-export type UnreadableCause = 'computed_call' | 'eval' | 'dynamic_import' | 'not_parsed';
+/**
+ * Why the calls of one unit cannot all be followed. `no_caller` is a changed unit that no export
+ * of the package leads to, so the way to it may have been lost.
+ */
+export type UnreadableCause =
+  'computed_call' | 'eval' | 'dynamic_import' | 'not_parsed' | 'no_caller';
 
 export interface Place {
   readonly file: string;
@@ -77,8 +81,9 @@ export interface CallSite {
   /** How many changed units this call site reaches at its grade. */
   readonly reached: number;
   /**
-   * From the unit the call enters down to the changed unit. When nothing was reached, the way
-   * down to a unit the call stands on, so that it can still be drawn.
+   * From the unit the call enters down to the changed unit. When nothing was reached and the
+   * package is `may_reach`, the way down to the nearest unit whose calls could not all be followed.
+   * Otherwise the way down to a unit the call stands on, so that it can still be drawn.
    */
   readonly path: readonly PathStep[];
   /** Units this call site can reach whose own calls could not all be followed. */
@@ -91,7 +96,12 @@ export interface SurfaceFinding {
   readonly change: SurfaceChange;
   /** Import specifier, for example `lodash/fromPairs`. */
   readonly specifier: string;
+  /** The specifier once more when the import itself opens nothing any more. */
   readonly name: string;
+  /**
+   * The old declaration. For a removed export, null when only the name is gone, and the file that
+   * the import opened when the new version has no file for it.
+   */
   readonly before: string | null;
   readonly after: string | null;
   readonly uses: readonly Place[];
@@ -138,7 +148,10 @@ export interface ReadSummary {
   /** Files parsed in the new version. */
   readonly files: number;
   readonly functions: number;
-  /** Unreadable units that a call site can reach, in the new version. */
+  /**
+   * Unreadable units that a call site can reach, in the new version, and changed units without a
+   * known caller when nothing else was found.
+   */
   readonly unreadable: readonly UnreadableUnit[];
   /** Files that were loaded by the package but could not be parsed. */
   readonly unparsed: readonly string[];
@@ -177,4 +190,6 @@ export interface Report {
   readonly version: typeof RESULT_VERSION;
   readonly results: readonly PackageResult[];
   readonly skipped: readonly SkippedBump[];
+  /** Files of the user that are too large or closed, so that a call in them is not seen. */
+  readonly unread?: readonly string[];
 }

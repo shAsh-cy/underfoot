@@ -1,0 +1,6 @@
+{
+  "name": "jsonpointer",
+  "version": "5.0.0",
+  "license": "MIT",
+  "main": "./jsonpointer"
+}

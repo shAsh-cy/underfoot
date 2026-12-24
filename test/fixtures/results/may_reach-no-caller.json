@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "package": "winston",
+  "from": "3.19.0",
+  "to": "3.19.1",
+  "kind": "may_reach",
+  "reason": null,
+  "detail": null,
+  "changed": [
+    {
+      "package": "winston@3.19.1",
+      "id": "lib/winston/profiler.js#Profiler.done",
+      "label": "Profiler.done()",
+      "kind": "function",
+      "changes": [
+        "body"
+      ],
+      "names": [],
+      "before": {
+        "file": "lib/winston/profiler.js",
+        "line": 34
+      },
+      "after": {
+        "file": "lib/winston/profiler.js",
+        "line": 36
+      }
+    }
+  ],
+  "callSites": [
+    {
+      "file": "src/log.ts",
+      "line": 4,
+      "column": 0,
+      "name": "createLogger",
+      "use": "call",
+      "reach": "none",
+      "changed": null,
+      "reached": 0,
+      "path": [
+        {
+          "package": "winston@3.19.1",
+          "id": "lib/winston/create-logger.js#createLogger",
+          "label": "createLogger()",
+          "kind": "function",
+          "file": "lib/winston/create-logger.js",
+          "line": 42,
+          "grade": "exact"
+        }
+      ],
+      "openEnds": 0
+    }
+  ],
+  "foundation": [],
+  "surface": [],
+  "dependencies": [],
+  "powers": [],
+  "read": {
+    "files": 21,
+    "functions": 187,
+    "unreadable": [
+      {
+        "package": "winston@3.19.1",
+        "id": "lib/winston/profiler.js#Profiler.done",
+        "label": "Profiler.done()",
+        "cause": "no_caller",
+        "line": 36
+      }
+    ],
+    "unparsed": [],
+    "notFollowed": [
+      "logform"
+    ]
+  }
+}

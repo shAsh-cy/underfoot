@@ -1,0 +1,80 @@
+{
+  "stamp": {
+    "date": "2001-02-03T04:05:06.000Z",
+    "machine": "a sample machine, 8 cores, Linux",
+    "node": "0.0.0"
+  },
+  "exports": 60,
+  "counts": {
+    "broken_import": 1,
+    "reaches": 20,
+    "may_reach": 4,
+    "no_path": 16,
+    "unchanged": 18,
+    "cannot_read": 1
+  },
+  "quiet": 0.5666,
+  "baselineQuiet": 0.2,
+  "baseline": {
+    "broken_import": 1,
+    "reaches": 40,
+    "may_reach": 6,
+    "no_path": 6,
+    "unchanged": 6,
+    "cannot_read": 1
+  },
+  "cold": 5,
+  "wanted": 300,
+  "pairs": [
+    {
+      "package": "sample-one",
+      "from": "1.0.0",
+      "to": "1.0.1",
+      "exports": 10,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 5,
+        "may_reach": 1,
+        "no_path": 2,
+        "unchanged": 2,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 8,
+        "may_reach": 1,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "@sample/a-scoped-package-with-a-long-name",
+      "from": "12.34.55",
+      "to": "12.34.56",
+      "exports": 50,
+      "counts": {
+        "broken_import": 1,
+        "reaches": 15,
+        "may_reach": 3,
+        "no_path": 14,
+        "unchanged": 16,
+        "cannot_read": 1
+      },
+      "baseline": {
+        "broken_import": 1,
+        "reaches": 32,
+        "may_reach": 5,
+        "no_path": 6,
+        "unchanged": 5,
+        "cannot_read": 1
+      }
+    }
+  ],
+  "failed": [
+    {
+      "package": "sample-five",
+      "why": "Sample: the archive could not be read."
+    }
+  ]
+}

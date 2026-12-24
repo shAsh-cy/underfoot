@@ -107,7 +107,7 @@ const unreadable = object({
   package: text,
   id: text,
   label: text,
-  cause: oneOf('computed_call', 'eval', 'dynamic_import', 'not_parsed'),
+  cause: oneOf('computed_call', 'eval', 'dynamic_import', 'not_parsed', 'no_caller'),
   line: count,
 });
 

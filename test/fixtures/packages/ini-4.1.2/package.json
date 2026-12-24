@@ -1,0 +1,6 @@
+{
+  "name": "ini",
+  "version": "4.1.2",
+  "license": "ISC",
+  "main": "lib/ini.js"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "semver",
+  "version": "7.8.6",
+  "license": "ISC",
+  "main": "index.js"
+}

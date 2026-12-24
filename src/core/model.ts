@@ -31,6 +31,8 @@ export interface PackageFiles {
   readonly files: ReadonlyMap<string, string>;
   /** Paths of the files whose content was not kept. */
   readonly assets: readonly string[];
+  /** A short mark of the content of each of them, which only tells whether two are the same. */
+  readonly digests?: ReadonlyMap<string, string>;
   /** Scripts over the size limit for one file. */
   readonly refused: readonly string[];
 }
@@ -87,6 +89,8 @@ export interface UseScan {
   readonly uses: readonly Use[];
   /** Type-only imports. Only the surface check reads them. */
   readonly typeUses: readonly Use[];
+  /** Places that are only looked at and that no list shows, although a look can run code. */
+  readonly looks?: readonly Use[];
   /** Files that import the package and could not be parsed. */
   readonly unparsed: readonly string[];
 }

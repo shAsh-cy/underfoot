@@ -1,0 +1,66 @@
+{
+  "stamp": {
+    "date": "2001-02-03T04:05:06.000Z",
+    "machine": "a sample machine, 8 cores, Linux",
+    "node": "0.0.0"
+  },
+  "total": {
+    "name": "all",
+    "cases": 2000,
+    "correct": 1998,
+    "missed": 1,
+    "invented": 1,
+    "precision": 0.9,
+    "recall": 0.95
+  },
+  "byChange": [
+    {
+      "name": "body edit",
+      "cases": 1000,
+      "correct": 999,
+      "missed": 1,
+      "invented": 0,
+      "precision": 1,
+      "recall": 0.95
+    },
+    {
+      "name": "removed export",
+      "cases": 1000,
+      "correct": 999,
+      "missed": 0,
+      "invented": 1,
+      "precision": 0.9,
+      "recall": 1
+    }
+  ],
+  "byShape": [
+    {
+      "name": "one file",
+      "cases": 1200,
+      "correct": 1200,
+      "missed": 0,
+      "invented": 0,
+      "precision": 1,
+      "recall": 1
+    },
+    {
+      "name": "getters and re-exports",
+      "cases": 800,
+      "correct": 798,
+      "missed": 1,
+      "invented": 1,
+      "precision": 0.9,
+      "recall": 0.95
+    }
+  ],
+  "failures": [
+    {
+      "id": "sample-0007",
+      "why": "Sample: the changed function was not reached."
+    },
+    {
+      "id": "sample-0042",
+      "why": "Sample: a name was reported that did not change."
+    }
+  ]
+}

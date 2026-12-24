@@ -1,0 +1,81 @@
+{
+  "stamp": {
+    "date": "2001-02-03T04:05:06.000Z",
+    "machine": "a sample machine, 8 cores, Linux",
+    "node": "0.0.0"
+  },
+  "correct": 3,
+  "cases": [
+    {
+      "id": "sample-reach",
+      "package": "sample-one",
+      "from": "1.0.0",
+      "to": "1.0.1",
+      "expected": "reaches",
+      "actual": "reaches",
+      "correct": true,
+      "problems": [],
+      "changed": [
+        "lib/index.js#main"
+      ],
+      "behaviour": {
+        "before": "false",
+        "after": "true"
+      },
+      "note": "Sample: a patch release with another result."
+    },
+    {
+      "id": "sample-quiet",
+      "package": "sample-two",
+      "from": "2.0.0",
+      "to": "2.1.0",
+      "expected": "no_path",
+      "actual": "no_path",
+      "correct": true,
+      "problems": [],
+      "changed": [
+        "lib/index.js#main"
+      ],
+      "behaviour": null,
+      "note": "Sample: the change is in a part that the call does not use."
+    },
+    {
+      "id": "sample-gone",
+      "package": "sample-three",
+      "from": "3.0.0",
+      "to": "4.0.0",
+      "expected": "broken_import",
+      "actual": "broken_import",
+      "correct": true,
+      "problems": [],
+      "changed": [
+        "lib/index.js#main"
+      ],
+      "behaviour": {
+        "before": "[Function: gone]",
+        "after": "undefined"
+      },
+      "note": "Sample: an export was removed."
+    },
+    {
+      "id": "sample-wrong",
+      "package": "sample-four",
+      "from": "1.2.3",
+      "to": "1.2.4",
+      "expected": "reaches",
+      "actual": "may_reach",
+      "correct": false,
+      "problems": [
+        "expected reaches, got may_reach"
+      ],
+      "changed": [
+        "lib/index.js#main"
+      ],
+      "behaviour": {
+        "before": "{\"a\":1}",
+        "after": "{\"a\":1,\"b\":[1,2,3]}"
+      },
+      "note": "Sample: this one went wrong."
+    }
+  ]
+}
