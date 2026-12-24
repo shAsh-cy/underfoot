@@ -1,5 +1,5 @@
 name: Underfoot
-description: Shows which lines of a dependency changed in an upgrade, and whether your code can reach them.
+description: Compares both versions of an upgraded npm package and shows the path from your calls to the functions that changed.
 author: shAsh-cy
 branding:
   icon: layers

@@ -1,0 +1,22 @@
+{
+  "action": "synchronize",
+  "number": 41,
+  "pull_request": {
+    "number": 41,
+    "state": "open",
+    "title": "Bump picomatch from 4.0.6 to 4.0.7",
+    "user": { "login": "dependabot[bot]", "type": "Bot" },
+    "head": {
+      "ref": "dependabot/npm_and_yarn/picomatch-4.0.7",
+      "sha": "1111111111111111111111111111111111111111",
+      "repo": { "full_name": "octo-org/shop", "fork": false }
+    },
+    "base": {
+      "ref": "main",
+      "sha": "2222222222222222222222222222222222222222",
+      "repo": { "full_name": "octo-org/shop", "fork": false }
+    }
+  },
+  "repository": { "full_name": "octo-org/shop", "private": true },
+  "sender": { "login": "dependabot[bot]", "type": "Bot" }
+}
