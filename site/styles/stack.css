@@ -1,0 +1,291 @@
+/* The sections are blocks that rest on each other. */
+.story {
+  --shadow-on: color-mix(in oklch, var(--rim) 46%, transparent);
+  position: relative;
+  background: var(--fill);
+  box-shadow: inset 0 -14px 0 var(--rim);
+  color: var(--on);
+}
+/* The block above throws a shadow of the hue that it falls on. */
+.story::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 22px;
+  background: linear-gradient(
+    in oklch,
+    var(--shadow-on),
+    color-mix(in oklch, var(--rim) 30%, transparent) 18%,
+    color-mix(in oklch, var(--rim) 16%, transparent) 40%,
+    color-mix(in oklch, var(--rim) 6%, transparent) 66%,
+    color-mix(in oklch, var(--rim) 2%, transparent) 84%,
+    transparent
+  );
+  pointer-events: none;
+}
+.inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px clamp(36px, 5vw, 84px);
+  max-width: 1720px;
+  padding: clamp(52px, 7vw, 96px) var(--gap) calc(clamp(52px, 7vw, 96px) + 14px);
+}
+.story .lead {
+  max-width: 54ch;
+}
+.aside {
+  font-size: var(--size-small);
+}
+.is-answer {
+  --fill: var(--lime);
+  --rim: var(--lime-edge);
+  --on: var(--on-lime);
+}
+.is-comment {
+  --fill: var(--file);
+  --rim: var(--file-edge);
+  --on: var(--on-file);
+}
+.is-trust {
+  --fill: var(--shale);
+  --rim: var(--shale-edge);
+  --on: var(--on-shale);
+}
+.is-install {
+  --fill: var(--deep);
+  --rim: var(--deep-edge);
+  --on: var(--on-deep);
+}
+
+/* Yellow: one call, two answers, and the lines between them. */
+.returns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.returns > .call {
+  grid-column: 1 / -1;
+  font-size: 1.125rem;
+  line-height: 1.4;
+}
+.returned {
+  display: grid;
+  gap: 4px;
+  padding: 14px clamp(14px, 5vw, 20px) 26px;
+  border-radius: 12px;
+  background: var(--file);
+  box-shadow: inset 0 -10px 0 var(--file-edge);
+  color: var(--on-file);
+}
+.returned code {
+  font-size: clamp(1.625rem, 1rem + 3vw, 2.875rem);
+  line-height: 1.15;
+}
+.returned.new {
+  background: var(--fallen);
+  box-shadow: inset 0 -10px 0 var(--rupture);
+}
+.proof {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+}
+.command {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 9px 12px;
+  align-items: center;
+  align-content: start;
+  min-width: 0;
+}
+.command > p {
+  grid-column: 1 / -1;
+  font-weight: 680;
+}
+.command .copy {
+  justify-self: start;
+}
+.command pre {
+  padding: 12px 16px;
+  border-radius: var(--corner);
+}
+
+/* White: the comment as GitHub shows it. */
+.comment-box {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  padding: 24px clamp(16px, 3vw, 34px) 34px;
+  border: 2px solid var(--file-edge);
+  border-bottom-width: 10px;
+  border-radius: 14px;
+  background: var(--file);
+}
+.comment-box > p:first-child {
+  font-size: var(--size-lead);
+  font-weight: 700;
+}
+.comment-box table {
+  width: 100%;
+  min-width: 33rem;
+  border-collapse: collapse;
+  font-size: var(--size-small);
+}
+.comment-box :is(th, td) {
+  padding: 9px 14px;
+  border: 1.5px solid var(--file-edge);
+  text-align: left;
+  vertical-align: top;
+}
+.comment-box td:first-child {
+  white-space: nowrap;
+}
+.comment-box code {
+  overflow-wrap: normal;
+}
+.comment-box th {
+  background: color-mix(in oklch, var(--file-edge) 26%, var(--file));
+  font-weight: 700;
+}
+.comment-box > p:last-child {
+  font-size: var(--size-small);
+}
+
+/* Teal: what was measured, and what stays in the dark. */
+.measured {
+  display: grid;
+  gap: 4px;
+}
+.measured dt {
+  font-weight: 760;
+}
+.measured dd {
+  max-width: 60ch;
+}
+.measured dd + dt {
+  margin-top: 18px;
+}
+.blind ul {
+  display: grid;
+  gap: 10px;
+  margin-top: 12px;
+}
+.blind li {
+  max-width: 44ch;
+  padding-left: 22px;
+  text-indent: -22px;
+}
+.blind li::before {
+  content: "";
+  display: inline-block;
+  width: 12px;
+  height: 9px;
+  margin-right: 10px;
+  border-radius: 2.5px;
+  background: var(--shale-edge);
+}
+
+/* Dark blue: the file, and a wall that waits for its last block. */
+.workflow {
+  display: grid;
+  gap: 0;
+  min-width: 0;
+}
+.path-name {
+  padding: 10px 16px;
+  border-radius: var(--corner) var(--corner) 0 0;
+  background: color-mix(in oklch, var(--file-edge) 55%, var(--file));
+  color: var(--on-file);
+  font-size: var(--size-small);
+}
+.workflow pre {
+  padding-inline: 16px;
+  line-height: 1.5;
+}
+.workflow .copy {
+  justify-self: start;
+  margin-top: 18px;
+}
+.workflow .aside {
+  margin-top: 14px;
+  max-width: 52ch;
+}
+.is-install :focus-visible {
+  outline-color: var(--on-deep);
+}
+.wall {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-auto-rows: clamp(56px, 6vw, 84px);
+  gap: 4px;
+  align-self: end;
+  margin-top: 28px;
+}
+.brick {
+  grid-column: span 4;
+  border-radius: var(--corner);
+  background: color-mix(in oklch, var(--deep) 58%, var(--shale));
+  box-shadow: inset 0 -9px 0 color-mix(in oklch, var(--deep-edge) 74%, var(--shale-edge));
+}
+.brick:nth-child(-n + 3) {
+  grid-row: 1;
+}
+.brick:is(:nth-child(1), :nth-child(3), :nth-child(7), :nth-child(10)) {
+  grid-column: span 2;
+}
+.brick:nth-child(3) {
+  grid-column: 11 / span 2;
+}
+.brick:nth-child(2) {
+  grid-column: 3 / span 4;
+}
+/* The file itself is the block that was missing. */
+.last {
+  display: grid;
+  grid-row: 1;
+  grid-column: 7 / span 4;
+  place-items: center;
+  padding-bottom: 9px;
+  background: var(--file);
+  box-shadow: inset 0 -9px 0 var(--file-edge);
+  color: var(--on-file);
+  font: 400 var(--size-least) / 1.2 var(--code);
+  opacity: 0;
+  translate: 0 -190%;
+}
+.wall[data-done] .last {
+  animation: land var(--medium) var(--spring) forwards;
+}
+@keyframes land {
+  0% {
+    opacity: 1;
+    translate: 0 -190%;
+  }
+  100% {
+    opacity: 1;
+    translate: 0;
+  }
+}
+
+/* The statement on the left, what it rests on at the right, as on the first screen. */
+@media (min-width: 960px) {
+  .inner {
+    grid-template-rows: auto auto auto 1fr;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    padding-right: calc(var(--gap) + 74px);
+  }
+  .inner > * {
+    grid-column: 1;
+  }
+  .inner > :is(.proof, .comment-box, .measured, .workflow) {
+    grid-row: 1 / 5;
+    grid-column: 2;
+    align-self: start;
+  }
+  .command {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .wall {
+    grid-row: 3 / 5;
+  }
+}

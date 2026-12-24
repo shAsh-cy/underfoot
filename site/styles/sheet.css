@@ -1,0 +1,213 @@
+/* The report. The scenery stays in view while the sheet with the call sites moves over it. */
+.report {
+  display: grid;
+  grid-template: auto auto auto / minmax(0, 1fr);
+  align-content: start;
+  /* The footer stays below the first screen, so that it does not jump when the report opens. */
+  min-height: 100svh;
+  background: var(--turf);
+  outline: none;
+}
+.report > * {
+  grid-column: 1;
+  min-width: 0;
+}
+.report .yard {
+  grid-row: 1 / 3;
+}
+.report .scene {
+  position: absolute;
+  inset: auto 0 0;
+  height: clamp(380px, 56svh, 560px);
+}
+.summary {
+  z-index: 2;
+  grid-row: 1;
+  display: grid;
+  gap: 12px;
+  align-content: start;
+  padding: 72px var(--gap) 0;
+}
+/* Room for the scene, which lies at the lower end of the yard. */
+.report::before {
+  content: "";
+  grid-row: 2;
+  grid-column: 1;
+  height: clamp(380px, 56svh, 560px);
+}
+.summary h1 {
+  font-size: var(--size-lead);
+  font-stretch: 100%;
+  font-weight: 640;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+/* Unseen until the link is read, because the words above may need more room. */
+.report .controls:not([data-idle="false"]) {
+  visibility: hidden;
+}
+.summary .words {
+  min-height: 7.4rem;
+}
+.summary .sentence {
+  font-size: clamp(1.75rem, 1.2rem + 1.9vw, 2.625rem);
+  font-weight: 820;
+  font-stretch: 88%;
+  line-height: 1.04;
+}
+.summary .detail {
+  margin-top: 10px;
+}
+.review {
+  z-index: 2;
+  grid-row: 3;
+  padding: 22px var(--gap) 34px;
+  background: var(--file);
+  box-shadow: inset 0 -12px 0 var(--file-edge);
+  color: var(--on-file);
+}
+.review h2 {
+  float: left;
+  font-size: var(--size-lead);
+  font-stretch: 94%;
+  font-weight: 760;
+  letter-spacing: 0;
+  line-height: 1.3;
+}
+.progress {
+  float: right;
+  font-size: var(--size-small);
+  font-weight: 640;
+  line-height: 1.7;
+}
+.cut {
+  clear: both;
+  padding-top: 6px;
+  font-size: var(--size-small);
+}
+.cut:empty {
+  display: none;
+}
+.sites {
+  clear: both;
+  padding-top: 12px;
+}
+.sites > li {
+  border-top: 1.5px solid var(--file-edge);
+}
+.sites button {
+  position: relative;
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 34px 11px 12px;
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+  font: 400 1rem / 1.45 var(--text);
+  text-align: left;
+}
+.sites button:hover {
+  background: color-mix(in oklch, var(--file-edge) 24%, var(--file));
+}
+.sites .hit > button {
+  box-shadow: inset 5px 0 0 var(--rupture);
+}
+/* Looked at: the block stands again, so the mark loses its red. */
+.sites .hit > button[data-seen="true"] {
+  box-shadow: inset 5px 0 0 var(--shale);
+}
+.sites button::after {
+  content: "+";
+  position: absolute;
+  inset: 6px 10px auto auto;
+  font-size: 1.625rem;
+  font-stretch: 130%;
+  font-weight: 640;
+  line-height: 1.3;
+}
+.sites button[aria-expanded="true"]::after {
+  content: "\2212";
+}
+.sites .place {
+  margin-right: 8px;
+}
+.panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  padding: 6px 12px 24px 17px;
+}
+.panel h3 {
+  font-size: 1rem;
+}
+.steps {
+  display: grid;
+  gap: 3px;
+}
+.steps li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 12px;
+  align-items: baseline;
+}
+.steps span {
+  color: var(--ink-soft);
+  font: 400 var(--size-least) / 1.5 var(--code);
+  overflow-wrap: anywhere;
+}
+.panel .code {
+  border: 1.5px solid var(--file-edge);
+}
+.keys {
+  margin-top: 16px;
+  color: var(--ink-soft);
+  font-size: var(--size-least);
+}
+.origin {
+  display: grid;
+  gap: 16px;
+  align-content: start;
+  justify-items: start;
+  max-width: 58ch;
+}
+.origin .notice:empty {
+  display: none;
+}
+
+@media (min-width: 960px) {
+  .report {
+    grid-template: auto 1fr / minmax(0, 43fr) minmax(0, 57fr);
+    align-content: stretch;
+  }
+  .report::before {
+    content: none;
+  }
+  .report .yard {
+    position: sticky;
+    top: 0;
+    grid-row: 1 / 3;
+    grid-column: 1 / -1;
+    height: 100svh;
+    min-height: 600px;
+    align-self: start;
+  }
+  .report .scene {
+    inset: 84px 0 0 43%;
+    height: auto;
+  }
+  .summary {
+    padding: 84px 0 0 var(--gap);
+  }
+  .review {
+    align-self: start;
+    grid-row: 2;
+    margin: 22px 0 40px var(--gap);
+    padding: 18px 18px 30px;
+    border-radius: 14px;
+    box-shadow:
+      inset 0 -12px 0 var(--file-edge),
+      0 16px 30px -14px var(--file-shadow);
+  }
+}

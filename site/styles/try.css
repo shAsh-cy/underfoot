@@ -1,0 +1,370 @@
+/* The first screen. The text and the structure both stand on the turf. */
+/* A browser moves the page when a text above gets longer, and that would cut off the answer. */
+.try {
+  overflow-anchor: none;
+  display: grid;
+  grid-template: repeat(6, auto) / minmax(0, 1fr);
+  padding-top: 62px;
+}
+h1 span {
+  display: block;
+  white-space: nowrap;
+}
+.try h1 {
+  z-index: 3;
+  padding-inline: var(--gap);
+  font-size: clamp(2rem, 10.4vw, 3.75rem);
+  line-height: 0.95;
+  letter-spacing: -0.025em;
+}
+/* Narrower and heavier towards the bottom, as under a load. */
+.try h1 span:nth-child(1) {
+  font-stretch: 128%;
+  font-weight: 560;
+}
+.try h1 span:nth-child(2) {
+  font-stretch: 104%;
+  font-weight: 720;
+}
+.try h1 span:nth-child(3) {
+  font-stretch: 80%;
+  font-weight: 900;
+}
+
+.releases {
+  position: relative;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  min-width: 0;
+  margin: 14px var(--gap) 0;
+  padding: 5px;
+  border: 0;
+  border-radius: 15px;
+  background: color-mix(in oklch, var(--sky) 72%, var(--shale-edge));
+}
+.releases label {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  padding: 4px 6px;
+  border-radius: 11px;
+  cursor: pointer;
+  font-size: var(--size-least);
+  font-stretch: 84%;
+  font-weight: 560;
+  line-height: 1.2;
+  text-align: center;
+}
+@media (max-width: 479.98px) {
+  .releases label {
+    padding-inline: 0;
+  }
+}
+@media (max-width: 379.98px) {
+  .releases label {
+    font-stretch: 66%;
+  }
+}
+.releases input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  appearance: none;
+  border-radius: 11px;
+  cursor: pointer;
+}
+.releases b {
+  display: block;
+  font-weight: 700;
+}
+.glide {
+  position: absolute;
+  inset: 5px auto 5px 5px;
+  width: calc((100% - 10px) / 3);
+  border-radius: 11px;
+  background: var(--file);
+  box-shadow: 0 3px 9px -1px var(--file-shadow);
+  transition: translate var(--medium) var(--spring);
+}
+fieldset:not(:has(:checked)) > .glide {
+  opacity: 0;
+}
+.releases:has(label:nth-of-type(2) :checked) .glide {
+  translate: 100%;
+}
+.releases:has(label:nth-of-type(3) :checked) .glide {
+  translate: 200%;
+}
+
+.answer {
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 14px var(--gap) 0;
+  scroll-margin-top: 16px;
+}
+/* The scene must not move when the sentence gets longer. */
+.words {
+  min-height: 7.2rem;
+}
+.try .scene {
+  height: clamp(400px, calc(100svh - 430px), 600px);
+}
+/* The same line as `NARROW_QUERY`. */
+.for-narrow {
+  display: none;
+}
+@media (max-width: 639.98px) {
+  .for-wide {
+    display: none;
+  }
+  .for-narrow {
+    display: block;
+  }
+}
+/*
+ * On a narrow page the turf lies under the scene, and the form comes after it. The rows are named
+ * because some of them are empty without JavaScript.
+ */
+.answer {
+  grid-row: 3;
+}
+.try .scene {
+  grid-row: 4;
+}
+.key {
+  grid-row: 5;
+}
+.check {
+  grid-row: 6;
+}
+.try > .scene-turf,
+.try::before,
+.try::after {
+  grid-row: 4 / 5;
+  grid-column: 1 / 2;
+}
+
+.key {
+  z-index: 3;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 20px;
+  padding: 12px var(--gap) 2px;
+  background: var(--turf);
+  font-size: var(--size-least);
+  font-weight: 640;
+}
+.key li {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  padding: 2px 6px 2px 0;
+  background: var(--turf);
+}
+.key li::before {
+  content: "";
+  width: 22px;
+  height: 16px;
+  border-radius: 4px;
+  background: var(--fill);
+  box-shadow: inset 0 -4px 0 var(--rim);
+}
+.is-file {
+  --fill: var(--file);
+  --rim: var(--file-edge);
+}
+.is-import {
+  --fill: var(--lime);
+  --rim: var(--lime-edge);
+}
+.is-inside {
+  --fill: var(--shale);
+  --rim: var(--shale-edge);
+}
+.is-base {
+  --fill: var(--deep);
+  --rim: var(--deep-edge);
+}
+.is-changed {
+  --fill: var(--rupture);
+  --rim: var(--rupture-edge);
+}
+
+.check {
+  z-index: 3;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 14px;
+  align-items: center;
+  padding: 26px var(--gap) 8px;
+  background: var(--turf);
+}
+.check .lead,
+.check .package,
+.check .code-field {
+  grid-column: 1 / -1;
+}
+.check .lead {
+  max-width: 34rem;
+  font-stretch: 88%;
+}
+.field label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: var(--size-small);
+  font-weight: 680;
+}
+.field input,
+.field textarea {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  padding: 9px 12px;
+  border: 2px solid var(--ink-soft);
+  border-radius: var(--corner);
+  background: var(--file);
+  color: var(--on-file);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+.field textarea {
+  height: 6.75rem;
+  font-size: var(--size-least);
+  line-height: 1.5;
+  resize: vertical;
+}
+/*
+ * On a narrow screen the lines wrap, so the box grows with the code. A sentence with a command in it
+ * is too long for the room beside the button.
+ */
+@media (max-width: 959.98px) {
+  .check .notice:has(code) {
+    grid-column: 1 / -1;
+  }
+  .field textarea {
+    field-sizing: content;
+    height: auto;
+    min-height: 6.75rem;
+    max-height: 60svh;
+  }
+}
+.field ::placeholder {
+  color: var(--ink-soft);
+  opacity: 1;
+}
+.field :focus-visible {
+  outline-offset: 1px;
+}
+.field [aria-invalid="true"] {
+  border-color: var(--rupture-text);
+  box-shadow: inset 0 -4px 0 var(--fallen);
+}
+.check .notice {
+  font-size: var(--size-small);
+  font-weight: 640;
+  line-height: 1.35;
+}
+.check .button {
+  justify-self: start;
+  min-width: 8.5rem;
+}
+
+@media (min-width: 960px) {
+  .try {
+    grid-template-columns: minmax(0, 40fr) minmax(0, 60fr);
+    grid-template-rows: auto minmax(0, 1fr) auto auto var(--scene-turf);
+    min-height: max(100svh, 700px);
+    padding-top: 0;
+  }
+  .try > .scene-turf,
+  .try::before,
+  .try::after {
+    grid-row: auto;
+    grid-column: auto;
+  }
+  .try h1 {
+    grid-area: 1 / 1 / 3 / 2;
+    align-self: end;
+    padding: 62px 0 0 var(--gap);
+    font-size: clamp(2.5rem, 4.05vw, 4.5rem);
+  }
+  .releases {
+    grid-area: 3 / 1;
+    margin: 18px 0 0 var(--gap);
+  }
+  .check {
+    grid-area: 4 / 1;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1fr);
+    padding: 14px 0 18px var(--gap);
+    background: none;
+  }
+  .check .package {
+    grid-column: auto;
+  }
+  .check .notice {
+    grid-column: 2 / -1;
+  }
+  .key {
+    grid-area: 5 / 1;
+    align-content: center;
+    padding: 8px 0 0 var(--gap);
+    background: none;
+  }
+  .answer {
+    grid-area: 1 / 2;
+    flex-direction: row;
+    gap: 28px;
+    align-self: end;
+    margin: clamp(62px, calc(18svh - 78px), 150px) 62px 0 var(--gap);
+  }
+  .answer .words {
+    flex: 0 1 31rem;
+    min-width: 0;
+  }
+  .controls {
+    flex-direction: column;
+    gap: 6px;
+    align-items: start;
+  }
+  /* One line under the words and the button, so that the structure keeps its room. */
+  @media (min-width: 1280px) {
+    .answer .caveat {
+      white-space: nowrap;
+    }
+  }
+  .try .scene {
+    grid-area: 2 / 2 / 6 / 3;
+    height: auto;
+    margin-right: 62px;
+  }
+  .releases label {
+    min-height: 36px;
+  }
+  .releases b {
+    display: inline;
+  }
+}
+/* A tall screen has room above the form. The headline takes it, so that it starts beside the answer. */
+@media (min-width: 1536px) and (min-height: 1000px) {
+  .try h1 {
+    font-size: clamp(4.5rem, 5vw, 6rem);
+  }
+  .releases {
+    margin-top: 26px;
+  }
+  .check {
+    row-gap: 18px;
+    padding-block: 20px 26px;
+  }
+  .check textarea {
+    height: 9.5rem;
+  }
+  .answer {
+    margin-top: calc(18svh - 40px);
+  }
+}

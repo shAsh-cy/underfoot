@@ -1,0 +1,81 @@
+/* The sections once more, as a small tower at the right edge. The current block sticks out. */
+.tower {
+  display: none;
+}
+@media (min-width: 960px) {
+  .tower {
+    position: fixed;
+    z-index: 5;
+    inset: 50% 0 auto auto;
+    display: block;
+    translate: 0 -50%;
+  }
+  .tower ul {
+    display: grid;
+    justify-items: end;
+    gap: 3px;
+  }
+  .tower a {
+    display: block;
+    padding: 5px 12px 10px;
+    border-radius: 8px 0 0 8px;
+    background: var(--fill);
+    box-shadow:
+      inset 0 -5px 0 var(--rim),
+      0 5px 10px -5px var(--rim);
+    color: var(--on);
+    font-size: var(--size-least);
+    font-stretch: 78%;
+    font-weight: 700;
+    line-height: 1.35;
+    text-decoration: none;
+    white-space: nowrap;
+    translate: calc(100% - 20px);
+    transition: translate var(--short) var(--spring);
+  }
+  .tower a span {
+    opacity: 0;
+    transition: opacity var(--quick) var(--ease-out);
+  }
+  .tower a[aria-current],
+  .tower:hover a,
+  .tower:focus-within a {
+    translate: 0;
+  }
+  .tower a[aria-current] span,
+  .tower:hover a span,
+  .tower:focus-within a span {
+    opacity: 1;
+  }
+  .to-try {
+    --fill: var(--turf);
+    --rim: var(--turf-edge);
+    --on: var(--on-file);
+  }
+  .to-answer {
+    --fill: var(--lime);
+    --rim: var(--lime-edge);
+    --on: var(--on-lime);
+  }
+  .to-comment {
+    --fill: var(--file);
+    --rim: var(--file-edge);
+    --on: var(--on-file);
+  }
+  .to-trust {
+    --fill: var(--shale);
+    --rim: var(--shale-edge);
+    --on: var(--on-shale);
+  }
+  .to-install {
+    --fill: var(--deep);
+    --rim: var(--deep-edge);
+    --on: var(--on-deep);
+  }
+}
+/* A finger needs more room than a mouse. */
+@media (min-width: 960px) and (pointer: coarse) {
+  .tower a {
+    padding-block: 11px 15px;
+  }
+}

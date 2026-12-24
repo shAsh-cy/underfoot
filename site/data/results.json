@@ -1,0 +1,637 @@
+[
+  {
+    "version": 1,
+    "package": "picomatch",
+    "from": "4.0.6",
+    "to": "4.0.7",
+    "kind": "reaches",
+    "reason": null,
+    "detail": null,
+    "changed": [
+      {
+        "package": "picomatch@4.0.7",
+        "id": "lib/parse.js#parse",
+        "label": "parse()",
+        "kind": "function",
+        "changes": ["body"],
+        "names": [],
+        "before": {
+          "file": "lib/parse.js",
+          "line": 1178
+        },
+        "after": {
+          "file": "lib/parse.js",
+          "line": 1181
+        }
+      }
+    ],
+    "callSites": [
+      {
+        "file": "code.ts",
+        "line": 1,
+        "column": 0,
+        "name": "picomatch",
+        "use": "import",
+        "reach": "none",
+        "changed": null,
+        "reached": 0,
+        "path": [],
+        "openEnds": 0
+      },
+      {
+        "file": "code.ts",
+        "line": 2,
+        "column": 16,
+        "name": "picomatch",
+        "use": "call",
+        "reach": "exact",
+        "changed": 0,
+        "reached": 1,
+        "path": [
+          {
+            "package": "picomatch@4.0.7",
+            "id": "index.js#picomatch",
+            "label": "picomatch()",
+            "kind": "function",
+            "file": "index.js",
+            "line": 6,
+            "grade": "exact"
+          },
+          {
+            "package": "picomatch@4.0.7",
+            "id": "lib/picomatch.js#picomatch",
+            "label": "picomatch()",
+            "kind": "function",
+            "file": "lib/picomatch.js",
+            "line": 43,
+            "grade": "exact"
+          },
+          {
+            "package": "picomatch@4.0.7",
+            "id": "lib/picomatch.js#picomatch.makeRe",
+            "label": "picomatch.makeRe()",
+            "kind": "function",
+            "file": "lib/picomatch.js",
+            "line": 305,
+            "grade": "exact"
+          },
+          {
+            "package": "picomatch@4.0.7",
+            "id": "lib/parse.js#parse",
+            "label": "parse()",
+            "kind": "function",
+            "file": "lib/parse.js",
+            "line": 356,
+            "grade": "exact"
+          }
+        ],
+        "openEnds": 0
+      },
+      {
+        "file": "code.ts",
+        "line": 3,
+        "column": 17,
+        "name": "picomatch.isMatch",
+        "use": "call",
+        "reach": "exact",
+        "changed": 0,
+        "reached": 1,
+        "path": [
+          {
+            "package": "picomatch@4.0.7",
+            "id": "lib/picomatch.js#picomatch.isMatch",
+            "label": "picomatch.isMatch()",
+            "kind": "function",
+            "file": "lib/picomatch.js",
+            "line": 194,
+            "grade": "exact"
+          },
+          {
+            "package": "picomatch@4.0.7",
+            "id": "lib/picomatch.js#picomatch",
+            "label": "picomatch()",
+            "kind": "function",
+            "file": "lib/picomatch.js",
+            "line": 43,
+            "grade": "exact"
+          },
+          {
+            "package": "picomatch@4.0.7",
+            "id": "lib/picomatch.js#picomatch.makeRe",
+            "label": "picomatch.makeRe()",
+            "kind": "function",
+            "file": "lib/picomatch.js",
+            "line": 305,
+            "grade": "exact"
+          },
+          {
+            "package": "picomatch@4.0.7",
+            "id": "lib/parse.js#parse",
+            "label": "parse()",
+            "kind": "function",
+            "file": "lib/parse.js",
+            "line": 356,
+            "grade": "exact"
+          }
+        ],
+        "openEnds": 0
+      },
+      {
+        "file": "code.ts",
+        "line": 4,
+        "column": 14,
+        "name": "picomatch.scan",
+        "use": "call",
+        "reach": "none",
+        "changed": null,
+        "reached": 0,
+        "path": [
+          {
+            "package": "picomatch@4.0.7",
+            "id": "lib/picomatch.js#picomatch.scan",
+            "label": "picomatch.scan()",
+            "kind": "function",
+            "file": "lib/picomatch.js",
+            "line": 242,
+            "grade": "exact"
+          },
+          {
+            "package": "picomatch@4.0.7",
+            "id": "lib/scan.js#scan",
+            "label": "scan()",
+            "kind": "function",
+            "file": "lib/scan.js",
+            "line": 49,
+            "grade": "exact"
+          }
+        ],
+        "openEnds": 0
+      }
+    ],
+    "foundation": [
+      {
+        "package": "picomatch@4.0.7",
+        "id": "lib/constants.js#DOT_LITERAL",
+        "label": "DOT_LITERAL",
+        "kind": "binding",
+        "file": "lib/constants.js",
+        "line": 12,
+        "grade": "exact"
+      },
+      {
+        "package": "picomatch@4.0.7",
+        "id": "lib/constants.js#ONE_CHAR",
+        "label": "ONE_CHAR",
+        "kind": "binding",
+        "file": "lib/constants.js",
+        "line": 16,
+        "grade": "exact"
+      }
+    ],
+    "surface": [],
+    "dependencies": [],
+    "powers": [],
+    "read": {
+      "files": 6,
+      "functions": 73,
+      "unreadable": [],
+      "unparsed": [],
+      "notFollowed": []
+    }
+  },
+  {
+    "version": 1,
+    "package": "cookie-parser",
+    "from": "1.4.6",
+    "to": "1.4.7",
+    "kind": "reaches",
+    "reason": null,
+    "detail": null,
+    "changed": [
+      {
+        "package": "cookie@0.7.2",
+        "id": "index.js#parse",
+        "label": "parse()",
+        "kind": "function",
+        "changes": ["body"],
+        "names": [],
+        "before": {
+          "file": "index.js",
+          "line": 55
+        },
+        "after": {
+          "file": "index.js",
+          "line": 106
+        }
+      },
+      {
+        "package": "cookie@0.7.2",
+        "id": "index.js#serialize",
+        "label": "serialize()",
+        "kind": "function",
+        "changes": ["body"],
+        "names": [],
+        "before": {
+          "file": "index.js",
+          "line": 102
+        },
+        "after": {
+          "file": "index.js",
+          "line": 186
+        }
+      },
+      {
+        "package": "cookie@0.7.2",
+        "id": "index.js#decode",
+        "label": "decode()",
+        "kind": "function",
+        "changes": ["body"],
+        "names": [],
+        "before": {
+          "file": "index.js",
+          "line": 23
+        },
+        "after": {
+          "file": "index.js",
+          "line": 304
+        }
+      }
+    ],
+    "callSites": [
+      {
+        "file": "code.ts",
+        "line": 1,
+        "column": 0,
+        "name": "cookie-parser",
+        "use": "import",
+        "reach": "none",
+        "changed": null,
+        "reached": 0,
+        "path": [],
+        "openEnds": 0
+      },
+      {
+        "file": "code.ts",
+        "line": 2,
+        "column": 20,
+        "name": "cookieParser",
+        "use": "call",
+        "reach": "exact",
+        "changed": 0,
+        "reached": 2,
+        "path": [
+          {
+            "package": "cookie-parser@1.4.7",
+            "id": "index.js#cookieParser",
+            "label": "cookieParser()",
+            "kind": "function",
+            "file": "index.js",
+            "line": 39,
+            "grade": "exact"
+          },
+          {
+            "package": "cookie-parser@1.4.7",
+            "id": "index.js#cookieParser>cookieParser",
+            "label": "cookieParser()",
+            "kind": "function",
+            "file": "index.js",
+            "line": 44,
+            "grade": "exact"
+          },
+          {
+            "package": "cookie@0.7.2",
+            "id": "index.js#parse",
+            "label": "parse()",
+            "kind": "function",
+            "file": "index.js",
+            "line": 100,
+            "grade": "exact"
+          }
+        ],
+        "openEnds": 0
+      },
+      {
+        "file": "code.ts",
+        "line": 3,
+        "column": 17,
+        "name": "cookieParser.JSONCookie",
+        "use": "call",
+        "reach": "none",
+        "changed": null,
+        "reached": 0,
+        "path": [
+          {
+            "package": "cookie-parser@1.4.7",
+            "id": "index.js#JSONCookie",
+            "label": "JSONCookie()",
+            "kind": "function",
+            "file": "index.js",
+            "line": 83,
+            "grade": "exact"
+          }
+        ],
+        "openEnds": 0
+      }
+    ],
+    "foundation": [
+      {
+        "package": "cookie-parser@1.4.7",
+        "id": "index.js#JSONCookie",
+        "label": "JSONCookie()",
+        "kind": "function",
+        "file": "index.js",
+        "line": 83,
+        "grade": "exact"
+      }
+    ],
+    "surface": [],
+    "dependencies": [
+      {
+        "name": "cookie",
+        "fromRange": "0.4.1",
+        "toRange": "0.7.2",
+        "fromVersion": "0.4.1",
+        "toVersion": "0.7.2",
+        "followed": true,
+        "note": null
+      }
+    ],
+    "powers": [],
+    "read": {
+      "files": 2,
+      "functions": 13,
+      "unreadable": [],
+      "unparsed": [],
+      "notFollowed": ["cookie-signature"]
+    }
+  },
+  {
+    "version": 1,
+    "package": "lodash",
+    "from": "4.18.0",
+    "to": "4.18.1",
+    "kind": "no_path",
+    "reason": null,
+    "detail": null,
+    "changed": [
+      {
+        "package": "lodash@4.18.1",
+        "id": "lodash.js#VERSION",
+        "label": "VERSION",
+        "kind": "binding",
+        "changes": ["body"],
+        "names": [],
+        "before": {
+          "file": "lodash.js",
+          "line": 15
+        },
+        "after": {
+          "file": "lodash.js",
+          "line": 15
+        }
+      }
+    ],
+    "callSites": [
+      {
+        "file": "code.ts",
+        "line": 1,
+        "column": 0,
+        "name": "lodash",
+        "use": "import",
+        "reach": "none",
+        "changed": null,
+        "reached": 0,
+        "path": [
+          {
+            "package": "lodash@4.18.1",
+            "id": "lodash.js#(load)",
+            "label": "load lodash.js",
+            "kind": "load",
+            "file": "lodash.js",
+            "line": 453,
+            "grade": "exact"
+          },
+          {
+            "package": "lodash@4.18.1",
+            "id": "lodash.js#runInContext",
+            "label": "runInContext()",
+            "kind": "function",
+            "file": "lodash.js",
+            "line": 1449,
+            "grade": "exact"
+          },
+          {
+            "package": "lodash@4.18.1",
+            "id": "lodash.js#runInContext>LazyWrapper.prototype.reject",
+            "label": "LazyWrapper.reject()",
+            "kind": "function",
+            "file": "lodash.js",
+            "line": 17095,
+            "grade": "exact"
+          },
+          {
+            "package": "lodash@4.18.1",
+            "id": "lodash.js#FUNC_ERROR_TEXT",
+            "label": "FUNC_ERROR_TEXT",
+            "kind": "binding",
+            "file": "lodash.js",
+            "line": 22,
+            "grade": "exact"
+          }
+        ],
+        "openEnds": 14
+      },
+      {
+        "file": "code.ts",
+        "line": 2,
+        "column": 15,
+        "name": "debounce",
+        "use": "call",
+        "reach": "none",
+        "changed": null,
+        "reached": 0,
+        "path": [
+          {
+            "package": "lodash@4.18.1",
+            "id": "lodash.js#runInContext>debounce",
+            "label": "debounce()",
+            "kind": "function",
+            "file": "lodash.js",
+            "line": 10403,
+            "grade": "exact"
+          },
+          {
+            "package": "lodash@4.18.1",
+            "id": "lodash.js#FUNC_ERROR_TEXT",
+            "label": "FUNC_ERROR_TEXT",
+            "kind": "binding",
+            "file": "lodash.js",
+            "line": 22,
+            "grade": "exact"
+          }
+        ],
+        "openEnds": 14
+      },
+      {
+        "file": "code.ts",
+        "line": 3,
+        "column": 14,
+        "name": "groupBy",
+        "use": "call",
+        "reach": "none",
+        "changed": null,
+        "reached": 0,
+        "path": [
+          {
+            "package": "lodash@4.18.1",
+            "id": "lodash.js#runInContext>groupBy",
+            "label": "groupBy",
+            "kind": "binding",
+            "file": "lodash.js",
+            "line": 9492,
+            "grade": "exact"
+          },
+          {
+            "package": "lodash@4.18.1",
+            "id": "lodash.js#freeGlobal",
+            "label": "freeGlobal",
+            "kind": "binding",
+            "file": "lodash.js",
+            "line": 431,
+            "grade": "exact"
+          }
+        ],
+        "openEnds": 14
+      }
+    ],
+    "foundation": [
+      {
+        "package": "lodash@4.18.1",
+        "id": "lodash.js#FUNC_ERROR_TEXT",
+        "label": "FUNC_ERROR_TEXT",
+        "kind": "binding",
+        "file": "lodash.js",
+        "line": 22,
+        "grade": "exact"
+      },
+      {
+        "package": "lodash@4.18.1",
+        "id": "lodash.js#freeGlobal",
+        "label": "freeGlobal",
+        "kind": "binding",
+        "file": "lodash.js",
+        "line": 431,
+        "grade": "exact"
+      }
+    ],
+    "surface": [],
+    "dependencies": [],
+    "powers": [],
+    "read": {
+      "files": 1,
+      "functions": 686,
+      "unreadable": [
+        {
+          "package": "lodash@4.18.1",
+          "id": "lodash.js#runInContext>arg1~3>value~2",
+          "label": "callback in runInContext()",
+          "cause": "computed_call",
+          "line": 17035
+        },
+        {
+          "package": "lodash@4.18.1",
+          "id": "lodash.js#runInContext>arg1~5>value",
+          "label": "callback in runInContext()",
+          "cause": "computed_call",
+          "line": 17060
+        },
+        {
+          "package": "lodash@4.18.1",
+          "id": "lodash.js#runInContext>arg1~6>value",
+          "label": "callback in runInContext()",
+          "cause": "computed_call",
+          "line": 17069
+        },
+        {
+          "package": "lodash@4.18.1",
+          "id": "lodash.js#runInContext>arg1~8>value",
+          "label": "callback in runInContext()",
+          "cause": "computed_call",
+          "line": 17177
+        },
+        {
+          "package": "lodash@4.18.1",
+          "id": "lodash.js#runInContext>arg1~8>value>arg0",
+          "label": "callback in runInContext()",
+          "cause": "computed_call",
+          "line": 17183
+        },
+        {
+          "package": "lodash@4.18.1",
+          "id": "lodash.js#runInContext>baseConformsTo",
+          "label": "baseConformsTo()",
+          "cause": "computed_call",
+          "line": 2765
+        },
+        {
+          "package": "lodash@4.18.1",
+          "id": "lodash.js#runInContext>createCaseFirst>return",
+          "label": "callback in createCaseFirst()",
+          "cause": "computed_call",
+          "line": 5035
+        },
+        {
+          "package": "lodash@4.18.1",
+          "id": "lodash.js#runInContext>createFlow>arg0",
+          "label": "callback in createFlow()",
+          "cause": "computed_call",
+          "line": 5165
+        },
+        {
+          "package": "lodash@4.18.1",
+          "id": "lodash.js#runInContext>createHybrid>wrapper",
+          "label": "wrapper()",
+          "cause": "computed_call",
+          "line": 5245
+        },
+        {
+          "package": "lodash@4.18.1",
+          "id": "lodash.js#runInContext>createRound>return",
+          "label": "callback in createRound()",
+          "cause": "computed_call",
+          "line": 5509
+        },
+        {
+          "package": "lodash@4.18.1",
+          "id": "lodash.js#runInContext>mixin>arg1>value",
+          "label": "callback in mixin()",
+          "cause": "computed_call",
+          "line": 15846
+        },
+        {
+          "package": "lodash@4.18.1",
+          "id": "lodash.js#runInContext>overArgs>arg0>arg0",
+          "label": "callback in overArgs",
+          "cause": "computed_call",
+          "line": 10757
+        },
+        {
+          "package": "lodash@4.18.1",
+          "id": "lodash.js#runInContext>result",
+          "label": "result()",
+          "cause": "computed_call",
+          "line": 13722
+        },
+        {
+          "package": "lodash@4.18.1",
+          "id": "lodash.js#runInContext>toArray",
+          "label": "toArray()",
+          "cause": "computed_call",
+          "line": 12418
+        }
+      ],
+      "unparsed": [],
+      "notFollowed": []
+    }
+  }
+]

@@ -1,0 +1,77 @@
+/* The turf goes on under the first screen, with the paths as text. */
+.ground {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 28px clamp(36px, 5vw, 84px);
+  padding: 28px var(--gap) 58px;
+  background: var(--turf);
+  box-shadow: inset 0 -14px 0 var(--turf-edge);
+}
+.ground h2 {
+  font-size: var(--size-lead);
+  font-weight: 760;
+  font-stretch: 94%;
+  letter-spacing: 0;
+  line-height: 1.25;
+}
+.left-out {
+  max-width: 44ch;
+  font-size: var(--size-small);
+}
+.calls {
+  display: grid;
+  gap: 14px;
+  margin-top: 14px;
+}
+.site {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 14px;
+  align-items: baseline;
+}
+.place {
+  font-size: 1rem;
+}
+.call.hit .stands {
+  font-weight: 680;
+}
+.way {
+  font: 400 var(--size-least) / 1.5 var(--code);
+  overflow-wrap: anywhere;
+}
+.others {
+  margin-top: 8px;
+}
+.others summary {
+  min-height: 44px;
+  padding: 10px 0;
+  cursor: pointer;
+  font-weight: 700;
+}
+.open-report {
+  margin-top: 18px;
+}
+.notes {
+  display: grid;
+  gap: 12px;
+  align-content: start;
+  max-width: 58ch;
+}
+#incomplete:empty {
+  display: none;
+}
+/* Only for readers without JavaScript. */
+.instead {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 30px;
+}
+.instead .detail {
+  max-width: 58ch;
+}
+
+@media (min-width: 960px) {
+  .ground {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  }
+}

@@ -1,0 +1,100 @@
+@import "../tokens.css";
+@import "./base.css";
+@import "../scene/scene.css";
+
+.missing {
+  --digit: clamp(88px, min(23vw, 29svh), 250px);
+  display: grid;
+  align-content: space-between;
+  gap: 40px;
+  min-height: 88svh;
+  padding: 104px var(--gap) var(--scene-turf);
+}
+.missing .summary {
+  z-index: 2;
+  display: grid;
+  gap: 24px;
+  justify-items: start;
+}
+.missing h1 {
+  max-width: 11ch;
+  font-size: var(--size-title);
+  font-stretch: 84%;
+  font-weight: 860;
+  line-height: 0.98;
+  letter-spacing: -0.025em;
+}
+.missing .detail {
+  min-height: 1.5em;
+  font-weight: 640;
+}
+.digits {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, var(--digit));
+  gap: 5px;
+  justify-content: center;
+  height: calc(var(--digit) * 1.18);
+}
+.digit {
+  z-index: 1;
+  padding: 0;
+  border: 0;
+  font: 900 calc(var(--digit) * 1.12) / 1 var(--text);
+  font-stretch: 78%;
+}
+.digit b {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  padding-bottom: calc(var(--digit) * 0.03);
+  border-radius: calc(var(--digit) * 0.09);
+  background: var(--shale);
+  box-shadow: inset 0 calc(var(--digit) * -0.1) 0 var(--shale-edge);
+  color: var(--on-shale);
+  font-weight: inherit;
+}
+/* Knocked out: it lies on its side on the turf, in front of the gap. */
+.zero {
+  position: absolute;
+  z-index: 3;
+  top: 45%;
+  left: calc(50% - var(--digit) / 2);
+  width: var(--digit);
+  height: 100%;
+  background: none;
+  cursor: grab;
+  rotate: -90deg;
+  touch-action: none;
+  transition:
+    translate var(--medium) var(--spring),
+    rotate var(--medium) var(--spring);
+}
+.zero b {
+  background: var(--rupture);
+  box-shadow:
+    inset 0 calc(var(--digit) * -0.1) 0 var(--rupture-edge),
+    -9px 0 20px -8px var(--rupture-shadow);
+  color: var(--on-rupture);
+}
+[data-held] .zero {
+  cursor: grabbing;
+  rotate: -24deg;
+  transition: rotate var(--medium) var(--spring);
+}
+[data-whole] .zero {
+  cursor: default;
+  rotate: 0deg;
+}
+
+@media (min-width: 960px) {
+  .digits {
+    justify-content: end;
+    margin-right: 8vw;
+  }
+  .zero {
+    top: 22%;
+    right: calc(var(--digit) * 3.4);
+    left: auto;
+  }
+}

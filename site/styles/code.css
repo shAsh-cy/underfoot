@@ -1,0 +1,79 @@
+/* Old and new code, commands and files. */
+pre {
+  overflow-x: auto;
+  padding: 14px 0;
+  border-radius: 0 0 var(--corner) var(--corner);
+  background: var(--file);
+  color: var(--on-file);
+  font-size: var(--size-least);
+  line-height: 1.6;
+  tab-size: 2;
+}
+pre code {
+  display: block;
+  width: max-content;
+  min-width: 100%;
+  font-size: inherit;
+  overflow-wrap: normal;
+}
+.code {
+  min-width: 0;
+  border-radius: var(--corner);
+  box-shadow: 0 7px 0 var(--file-edge);
+}
+.code figcaption {
+  padding: 10px 16px;
+  border-radius: var(--corner) var(--corner) 0 0;
+  background: color-mix(in oklch, var(--file-edge) 55%, var(--file));
+  color: var(--on-file);
+  font-size: var(--size-small);
+  font-weight: 680;
+}
+.code pre {
+  white-space: pre-wrap;
+}
+.code pre code {
+  width: auto;
+  overflow-wrap: anywhere;
+}
+/* What does not fit goes on under the start of the code, not under the number. */
+.line {
+  display: block;
+  padding: 0 16px 0 4.7rem;
+  text-decoration: none;
+  text-indent: -4.7rem;
+}
+.line > span {
+  text-indent: 0;
+}
+.number {
+  display: inline-block;
+  width: 3.4rem;
+  padding-right: 10px;
+  color: var(--ink-soft);
+  text-align: right;
+  user-select: none;
+}
+.sign {
+  display: inline-block;
+  width: 1.3rem;
+  user-select: none;
+}
+/* What changed is red here too, with a sign for those who do not see the colour. */
+del.line,
+ins.line {
+  background: color-mix(in oklab, var(--fallen) 58%, var(--file));
+  box-shadow: inset 5px 0 0 var(--rupture);
+}
+del .sign,
+ins .sign {
+  color: var(--rupture-text);
+}
+.fold {
+  display: block;
+  margin: 6px 0;
+  padding: 3px 16px 3px 4.7rem;
+  background: color-mix(in oklch, var(--file-edge) 28%, var(--file));
+  color: var(--ink-soft);
+  font-family: var(--text);
+}

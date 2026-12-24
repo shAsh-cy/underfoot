@@ -1,0 +1,92 @@
+/* The answer in words, and the two switches of the scene. */
+.words {
+  display: grid;
+}
+.said {
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+.unseen {
+  visibility: hidden;
+}
+.sentence {
+  font-size: var(--size-result);
+  font-weight: 780;
+  font-stretch: 94%;
+  line-height: 1.12;
+  letter-spacing: -0.012em;
+  text-wrap: balance;
+}
+.detail {
+  margin-top: 5px;
+}
+.caveat {
+  margin-top: 5px;
+  font-size: var(--size-small);
+}
+.is-hit .sentence {
+  color: var(--rupture-text);
+}
+.controls {
+  display: flex;
+  gap: clamp(12px, 5vw, 20px);
+  align-items: center;
+}
+.controls[data-idle="true"] {
+  visibility: hidden;
+}
+#pull {
+  min-width: clamp(8.5rem, 41vw, 10rem);
+  padding-inline: 14px;
+}
+.gravity {
+  display: inline-flex;
+  gap: 11px;
+  align-items: center;
+  min-height: 48px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+  font: 640 var(--size-small) / 1.2 var(--text);
+  font-stretch: 92%;
+}
+.gravity:disabled {
+  visibility: hidden;
+}
+.gravity i {
+  position: relative;
+  width: 56px;
+  height: 32px;
+  border-radius: 17px;
+  background: var(--ink-soft);
+  transition: background-color var(--short) var(--ease-out);
+}
+.gravity i::after {
+  content: "";
+  position: absolute;
+  inset: 4px auto auto 4px;
+  width: 24px;
+  height: 24px;
+  border-radius: 12px;
+  background: var(--file);
+  transition:
+    translate var(--medium) var(--spring),
+    scale var(--short) var(--spring);
+}
+.gravity:active i::after {
+  scale: 1.35 0.82;
+}
+.gravity[aria-pressed="true"] i {
+  background: color-mix(in oklch, var(--turf-edge) 80%, var(--ink));
+}
+.gravity[aria-pressed="true"] i::after {
+  translate: 24px;
+}
+/* Without movement there is nothing that it could switch. */
+@media (prefers-reduced-motion: reduce) {
+  .gravity {
+    display: none;
+  }
+}

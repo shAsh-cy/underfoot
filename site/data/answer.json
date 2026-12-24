@@ -1,0 +1,44 @@
+{
+  "case": "picomatch-parens",
+  "unit": "parse()",
+  "file": "lib/parse.js",
+  "before": [
+    {
+      "number": 1188,
+      "text": "      if (prior.type === 'slash' && prior.prev.type !== 'bos' && !afterStar && eos()) {",
+      "changed": true
+    }
+  ],
+  "after": [
+    {
+      "number": 1181,
+      "text": "      const isEnd = eos() || (",
+      "changed": true
+    },
+    {
+      "number": 1182,
+      "text": "        state.parens > 0",
+      "changed": true
+    },
+    {
+      "number": 1183,
+      "text": "        && rest === ')'.repeat(state.parens)",
+      "changed": true
+    },
+    {
+      "number": 1184,
+      "text": "        && !extglobs.some(extglob => extglob.type === 'negate')",
+      "changed": true
+    },
+    {
+      "number": 1185,
+      "text": "      );",
+      "changed": true
+    },
+    {
+      "number": 1197,
+      "text": "      if (prior.type === 'slash' && prior.prev.type !== 'bos' && !afterStar && isEnd) {",
+      "changed": true
+    }
+  ]
+}

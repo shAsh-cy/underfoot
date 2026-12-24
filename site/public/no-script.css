@@ -1,0 +1,15 @@
+/* Loaded only without JavaScript. The poster and the example stay, what needs a script goes. */
+body
+  :is(
+    .releases,
+    .controls,
+    .tower,
+    .copy,
+    .zero,
+    .last,
+    .check > :not(.lead),
+    .try .detail,
+    .report .words
+  ) {
+  display: none;
+}

@@ -1,0 +1,279 @@
+/* What every page shares: type, links, buttons, focus, the header and the footer. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+:where(h1, h2, h3, p, ul, ol, dl, dd, figure, pre, fieldset, form) {
+  margin: 0;
+  padding: 0;
+}
+:where(ul, ol) {
+  list-style: none;
+}
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  overflow-x: clip;
+  background: var(--deep-edge);
+  color: var(--ink);
+  font: 400 var(--size-body) / 1.5 var(--text);
+  font-stretch: 92%;
+  text-wrap: pretty;
+}
+code,
+pre,
+textarea,
+input {
+  font-family: var(--code);
+}
+code {
+  font-size: max(0.9em, var(--size-least));
+  overflow-wrap: anywhere;
+}
+b,
+strong {
+  font-weight: 720;
+}
+h2 {
+  font-size: clamp(1.875rem, 1.1rem + 1.85vw, 3rem);
+  font-weight: 820;
+  font-stretch: 88%;
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+h3 {
+  font-size: var(--size-lead);
+  font-weight: 760;
+  font-stretch: 94%;
+  line-height: 1.25;
+}
+a {
+  color: inherit;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.2em;
+}
+a:hover {
+  text-decoration-thickness: 3px;
+}
+[hidden] {
+  /* biome-ignore lint/complexity/noImportantStyles: many of the hidden parts are grids */
+  display: none !important;
+}
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.quiet {
+  position: absolute;
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip {
+  position: fixed;
+  z-index: 9;
+  inset: 0 auto auto var(--gap);
+  padding: 12px 18px;
+  border-radius: 0 0 var(--corner) var(--corner);
+  background: var(--file);
+  color: var(--on-file);
+  font-weight: 680;
+  opacity: 0;
+  translate: 0 -110%;
+}
+.skip:focus-visible {
+  opacity: 1;
+  translate: 0;
+}
+
+/* A link that stands alone is as tall as a fingertip. */
+.alone,
+.bottom a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.bottom a {
+  font-size: var(--size-small);
+}
+
+.top {
+  position: absolute;
+  z-index: 4;
+  inset: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px clamp(12px, 3.5vw, 24px);
+  padding: 10px var(--gap) 0;
+}
+.top a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: var(--size-small);
+  font-weight: 640;
+  text-decoration-color: transparent;
+  white-space: nowrap;
+}
+.top a:is(:hover, [aria-current]) {
+  text-decoration-color: currentcolor;
+}
+.top nav {
+  display: flex;
+  gap: clamp(12px, 3.5vw, 26px);
+}
+.top .name,
+.bottom .name {
+  font-size: clamp(1.0625rem, 5vw, 1.1875rem);
+  font-weight: 800;
+  font-stretch: 130%;
+  letter-spacing: -0.01em;
+}
+.top .name {
+  text-decoration: none;
+}
+
+@media (max-width: 389.98px) {
+  .top {
+    gap: 10px;
+  }
+  .top .name {
+    font-size: 1rem;
+    font-stretch: 116%;
+  }
+  .top nav {
+    gap: 10px;
+  }
+  .top nav a {
+    font-stretch: 72%;
+  }
+}
+
+/* A thick lower edge makes it a block. It sinks under a press. */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 11px 22px 16px;
+  border: 0;
+  border-radius: 11px;
+  background: var(--fill);
+  box-shadow:
+    inset 0 -5px 0 var(--rim),
+    0 9px 20px -7px var(--shade);
+  color: var(--on);
+  cursor: pointer;
+  font: 740 1rem / 1.3 var(--text);
+  font-stretch: 96%;
+  text-align: center;
+  text-decoration: none;
+  touch-action: manipulation;
+  transition: scale var(--short) var(--spring);
+}
+.button:active {
+  scale: 0.97 0.92;
+}
+.button.main {
+  --fill: color-mix(in oklch, var(--rupture) 74%, var(--rupture-edge));
+  --rim: var(--rupture-edge);
+  --shade: var(--rupture-shadow);
+  --on: var(--on-rupture);
+}
+.button.plain {
+  --fill: var(--deep);
+  --rim: var(--deep-edge);
+  --shade: var(--deep-shadow);
+  --on: var(--on-deep);
+}
+.button:disabled {
+  visibility: hidden;
+}
+
+/* Both labels lie in one cell, so the button never changes its size. */
+.copy {
+  display: inline-grid;
+  place-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 6px 16px 10px;
+  border: 0;
+  border-radius: var(--corner);
+  background: var(--file);
+  box-shadow: inset 0 -4px 0 var(--file-edge);
+  color: var(--on-file);
+  cursor: pointer;
+  font: 700 var(--size-small) / 1.2 var(--text);
+  font-stretch: 92%;
+}
+.copy > span {
+  grid-area: 1 / 1;
+  transition: opacity var(--quick) var(--ease-out);
+}
+.copy-done,
+.copy[data-done] .copy-idle {
+  opacity: 0;
+}
+.copy[data-done] .copy-done {
+  opacity: 1;
+}
+
+/* A wide table scrolls in its own box. The hint is for screens where that happens. */
+.scroll {
+  overflow-x: auto;
+  max-width: 100%;
+}
+.hint {
+  margin-bottom: 8px;
+  font-size: var(--size-small);
+  font-weight: 640;
+}
+@media (min-width: 960px) {
+  .hint {
+    display: none;
+  }
+}
+
+.bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px 40px;
+  padding: 44px var(--gap) 52px;
+  background: var(--deep-edge);
+  color: var(--on-deep);
+}
+.bottom ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 30px;
+}
+.bottom :focus-visible {
+  outline-color: var(--on-deep);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    /* biome-ignore-start lint/complexity/noImportantStyles: it has to win over every page */
+    transition-duration: 0s !important;
+    animation-duration: 0s !important;
+    animation-delay: 0s !important;
+    /* biome-ignore-end lint/complexity/noImportantStyles: it has to win over every page */
+  }
+}
