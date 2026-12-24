@@ -1,0 +1,6290 @@
+{
+  "stamp": {
+    "date": "2026-12-23",
+    "machine": "AMD Ryzen 7 7840HS w/ Radeon 780M Graphics, 6 logical cores, Linux 6.6.87.2-microsoft-standard-WSL2 x64",
+    "node": "v26.14.0"
+  },
+  "exports": 2531,
+  "counts": {
+    "broken_import": 0,
+    "reaches": 1636,
+    "may_reach": 217,
+    "no_path": 391,
+    "unchanged": 286,
+    "cannot_read": 1
+  },
+  "quiet": 0.2675,
+  "baselineQuiet": 0.7598,
+  "cold": 24,
+  "wanted": 300,
+  "baseline": {
+    "broken_import": 0,
+    "reaches": 0,
+    "may_reach": 608,
+    "no_path": 1336,
+    "unchanged": 587,
+    "cannot_read": 0
+  },
+  "pairs": [
+    {
+      "package": "semver",
+      "from": "7.8.5",
+      "to": "7.8.6",
+      "exports": 47,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 14,
+        "may_reach": 1,
+        "no_path": 32,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 47,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "wrappy",
+      "from": "1.0.0",
+      "to": "1.0.1",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "nanoid",
+      "from": "6.0.0",
+      "to": "6.0.1",
+      "exports": 5,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 5,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 4,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "estraverse",
+      "from": "5.1.0",
+      "to": "5.2.0",
+      "exports": 8,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 5,
+        "may_reach": 2,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 7,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "ajv",
+      "from": "8.18.0",
+      "to": "8.20.0",
+      "exports": 12,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 3,
+        "may_reach": 9,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 12,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "send",
+      "from": "1.1.0",
+      "to": "1.2.0",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "source-map-js",
+      "from": "1.2.4",
+      "to": "1.3.0",
+      "exports": 3,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 1,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "parse5",
+      "from": "8.1.0",
+      "to": "8.1.1",
+      "exports": 13,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 13,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 4,
+        "no_path": 9,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "glob-parent",
+      "from": "6.0.1",
+      "to": "6.0.2",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "minipass",
+      "from": "7.1.1",
+      "to": "7.1.2",
+      "exports": 4,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 4,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 4,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "depd",
+      "from": "1.1.1",
+      "to": "1.1.2",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "cross-spawn",
+      "from": "7.1.1",
+      "to": "7.1.2",
+      "exports": 5,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 4,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 3,
+        "no_path": 2,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "browserslist",
+      "from": "4.29.5",
+      "to": "4.29.6",
+      "exports": 17,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 8,
+        "may_reach": 0,
+        "no_path": 9,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 7,
+        "no_path": 10,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "react-is",
+      "from": "19.2.9",
+      "to": "19.3.0",
+      "exports": 27,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 1,
+        "no_path": 25,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 26,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "fill-range",
+      "from": "7.0.1",
+      "to": "7.1.1",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "tinyglobby",
+      "from": "0.2.15",
+      "to": "0.2.16",
+      "exports": 5,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 0,
+        "no_path": 3,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 3,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "jose",
+      "from": "6.2.19",
+      "to": "6.3.0",
+      "exports": 38,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 38,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 6,
+        "no_path": 32,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "signal-exit",
+      "from": "4.0.2",
+      "to": "4.0.3",
+      "exports": 4,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 4,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 3,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "supports-color",
+      "from": "10.2.0",
+      "to": "10.2.2",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 2,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 2,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "media-typer",
+      "from": "1.0.2",
+      "to": "1.1.0",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 2,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 2,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "hasown",
+      "from": "2.0.3",
+      "to": "2.0.4",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "object-inspect",
+      "from": "1.13.4",
+      "to": "1.14.0",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "iconv-lite",
+      "from": "0.7.2",
+      "to": "0.7.3",
+      "exports": 20,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 10,
+        "may_reach": 10,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 11,
+        "no_path": 9,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "to-regex-range",
+      "from": "4.0.2",
+      "to": "4.0.3",
+      "exports": 3,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 2,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 2,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "fdir",
+      "from": "6.4.6",
+      "to": "6.5.0",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 2,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "debug",
+      "from": "4.4.0",
+      "to": "4.4.1",
+      "exports": 23,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 23,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 3,
+        "no_path": 20,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "execa",
+      "from": "10.2.0",
+      "to": "10.2.1",
+      "exports": 11,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 11,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 11,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "yargs",
+      "from": "18.2.0",
+      "to": "18.2.1",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "is-stream",
+      "from": "2.0.0",
+      "to": "2.0.1",
+      "exports": 5,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 4,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 4,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "entities",
+      "from": "7.0.0",
+      "to": "7.0.1",
+      "exports": 25,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 25,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 25,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "fresh",
+      "from": "0.5.1",
+      "to": "0.5.2",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "path-to-regexp",
+      "from": "8.4.1",
+      "to": "8.4.2",
+      "exports": 7,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 4,
+        "may_reach": 0,
+        "no_path": 3,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 4,
+        "no_path": 3,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "jsesc",
+      "from": "3.0.1",
+      "to": "3.0.2",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 2,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "mime-types",
+      "from": "3.0.0",
+      "to": "3.0.1",
+      "exports": 8,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 8,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 8,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "node-fetch",
+      "from": "3.3.0",
+      "to": "3.3.1",
+      "exports": 14,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 14,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 14,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "string-width",
+      "from": "8.2.2",
+      "to": "8.3.0",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "type-is",
+      "from": "2.0.0",
+      "to": "2.0.1",
+      "exports": 5,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 3,
+        "may_reach": 0,
+        "no_path": 2,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 3,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "cliui",
+      "from": "8.0.0",
+      "to": "8.0.1",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "y18n",
+      "from": "5.0.7",
+      "to": "5.0.8",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "ws",
+      "from": "8.23.3",
+      "to": "8.23.4",
+      "exports": 14,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 3,
+        "may_reach": 6,
+        "no_path": 5,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 13,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "ajv-formats",
+      "from": "2.1.0",
+      "to": "2.1.1",
+      "exports": 3,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 3,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 3,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "graceful-fs",
+      "from": "4.2.11",
+      "to": "4.2.12",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "encodeurl",
+      "from": "3.0.0",
+      "to": "3.0.1",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "magic-string",
+      "from": "1.5.1",
+      "to": "1.5.2",
+      "exports": 5,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 3,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 5,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "escalade",
+      "from": "3.1.1",
+      "to": "3.1.2",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "wrap-ansi",
+      "from": "10.0.0",
+      "to": "10.0.1",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "raw-body",
+      "from": "3.0.1",
+      "to": "3.0.2",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "cookie",
+      "from": "2.0.0",
+      "to": "2.0.1",
+      "exports": 4,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 0,
+        "no_path": 2,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 2,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "react-dom",
+      "from": "19.2.9",
+      "to": "19.3.0",
+      "exports": 15,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 4,
+        "may_reach": 1,
+        "no_path": 10,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 11,
+        "no_path": 4,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "ignore",
+      "from": "7.0.16",
+      "to": "7.0.17",
+      "exports": 3,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 3,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 2,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "micromatch",
+      "from": "4.0.6",
+      "to": "4.0.7",
+      "exports": 18,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 14,
+        "may_reach": 1,
+        "no_path": 2,
+        "unchanged": 0,
+        "cannot_read": 1
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 15,
+        "no_path": 3,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "get-intrinsic",
+      "from": "1.2.7",
+      "to": "1.3.0",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "commander",
+      "from": "15.0.0",
+      "to": "15.1.0",
+      "exports": 11,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 9,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 11,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "content-disposition",
+      "from": "2.0.0",
+      "to": "2.0.1",
+      "exports": 5,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 3,
+        "may_reach": 0,
+        "no_path": 2,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 4,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "string_decoder",
+      "from": "1.2.0",
+      "to": "1.3.0",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "get-stream",
+      "from": "9.0.0",
+      "to": "9.0.1",
+      "exports": 5,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 4,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 3,
+        "no_path": 2,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "zod",
+      "from": "4.6.6",
+      "to": "4.6.7",
+      "exports": 260,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 260,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 260,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "npm-run-path",
+      "from": "5.1.0",
+      "to": "5.2.0",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "yaml",
+      "from": "2.9.0",
+      "to": "2.9.1",
+      "exports": 29,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 3,
+        "may_reach": 15,
+        "no_path": 11,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 6,
+        "no_path": 23,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "once",
+      "from": "1.3.3",
+      "to": "1.4.0",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "path-key",
+      "from": "3.1.0",
+      "to": "3.1.1",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "punycode",
+      "from": "2.3.0",
+      "to": "2.3.1",
+      "exports": 7,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 0,
+        "no_path": 5,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 7,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "ansi-regex",
+      "from": "6.4.0",
+      "to": "6.5.0",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "universalify",
+      "from": "2.0.0",
+      "to": "2.0.1",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "is-fullwidth-code-point",
+      "from": "5.0.0",
+      "to": "5.1.0",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "onetime",
+      "from": "5.1.0",
+      "to": "5.1.1",
+      "exports": 3,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 1,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "color-name",
+      "from": "2.0.2",
+      "to": "2.1.0",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "cookie-signature",
+      "from": "1.2.1",
+      "to": "1.2.2",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 2,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 2,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "fs-extra",
+      "from": "11.3.6",
+      "to": "11.4.0",
+      "exports": 50,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 50,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 4,
+        "no_path": 46,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "object-assign",
+      "from": "4.0.1",
+      "to": "4.1.0",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "yargs-parser",
+      "from": "21.1.0",
+      "to": "21.1.1",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "chokidar",
+      "from": "6.0.0",
+      "to": "6.0.1",
+      "exports": 3,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 3,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "mime",
+      "from": "4.1.0",
+      "to": "4.1.1",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 2,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "shebang-command",
+      "from": "1.1.0",
+      "to": "1.2.0",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "is-extglob",
+      "from": "2.1.0",
+      "to": "2.1.1",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "find-up",
+      "from": "6.2.0",
+      "to": "6.3.0",
+      "exports": 7,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 4,
+        "may_reach": 0,
+        "no_path": 3,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 4,
+        "no_path": 3,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "has-symbols",
+      "from": "1.0.3",
+      "to": "1.1.0",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "ms",
+      "from": "2.1.1",
+      "to": "2.1.2",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "open",
+      "from": "11.0.3",
+      "to": "11.0.4",
+      "exports": 3,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "qs",
+      "from": "6.17.0",
+      "to": "6.17.1",
+      "exports": 4,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 0,
+        "no_path": 2,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 3,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "json-schema-traverse",
+      "from": "0.4.0",
+      "to": "0.4.1",
+      "exports": 5,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 0,
+        "no_path": 3,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 5,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "serve-static",
+      "from": "2.2.0",
+      "to": "2.2.1",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "negotiator",
+      "from": "0.6.4",
+      "to": "0.6.5",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 2,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "accepts",
+      "from": "1.3.7",
+      "to": "1.3.8",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "js-yaml",
+      "from": "5.6.0",
+      "to": "5.6.1",
+      "exports": 68,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 68,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 9,
+        "no_path": 59,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "statuses",
+      "from": "2.0.1",
+      "to": "2.0.2",
+      "exports": 7,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 7,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 7,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "chalk",
+      "from": "6.0.0",
+      "to": "6.0.1",
+      "exports": 14,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 14,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 14,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "espree",
+      "from": "11.1.0",
+      "to": "11.1.1",
+      "exports": 8,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 3,
+        "may_reach": 0,
+        "no_path": 5,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 6,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "webidl-conversions",
+      "from": "8.0.0",
+      "to": "8.0.1",
+      "exports": 26,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 24,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 17,
+        "no_path": 9,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "is-glob",
+      "from": "4.0.2",
+      "to": "4.0.3",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "color-convert",
+      "from": "3.1.2",
+      "to": "3.1.3",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "mimic-fn",
+      "from": "2.0.0",
+      "to": "2.1.0",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 2,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 2,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "resolve",
+      "from": "1.22.13",
+      "to": "1.22.14",
+      "exports": 4,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 4,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 4,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "ansi-styles",
+      "from": "6.2.0",
+      "to": "6.2.1",
+      "exports": 5,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 5,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 5,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "minimist",
+      "from": "1.2.7",
+      "to": "1.2.8",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "js-tokens",
+      "from": "10.0.2",
+      "to": "10.0.3",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "scheduler",
+      "from": "0.26.0",
+      "to": "0.27.0",
+      "exports": 17,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 17,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 17,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "readable-stream",
+      "from": "4.6.0",
+      "to": "4.7.0",
+      "exports": 24,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 24,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 15,
+        "no_path": 9,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "braces",
+      "from": "3.0.2",
+      "to": "3.0.3",
+      "exports": 6,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 6,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 5,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "function-bind",
+      "from": "1.1.0",
+      "to": "1.1.1",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "buffer",
+      "from": "6.0.1",
+      "to": "6.0.2",
+      "exports": 4,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 4,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 4,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "gopd",
+      "from": "1.0.1",
+      "to": "1.1.0",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "strip-ansi",
+      "from": "7.1.2",
+      "to": "7.2.0",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "on-finished",
+      "from": "2.4.0",
+      "to": "2.4.1",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 2,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "whatwg-url",
+      "from": "17.3.0",
+      "to": "17.3.1",
+      "exports": 17,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 17,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 10,
+        "no_path": 7,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "yocto-queue",
+      "from": "1.2.1",
+      "to": "1.2.2",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "safe-buffer",
+      "from": "5.2.0",
+      "to": "5.2.1",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 2,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 2,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "esutils",
+      "from": "2.0.1",
+      "to": "2.0.2",
+      "exports": 3,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 3,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 3,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "es-errors",
+      "from": "1.2.1",
+      "to": "1.3.0",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "wrappy",
+      "from": "1.0.1",
+      "to": "1.0.2",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "nanoid",
+      "from": "6.0.1",
+      "to": "6.0.2",
+      "exports": 5,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 5,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 3,
+        "no_path": 2,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "estraverse",
+      "from": "5.2.0",
+      "to": "5.3.0",
+      "exports": 8,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 5,
+        "may_reach": 2,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 7,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "emoji-regex",
+      "from": "10.4.0",
+      "to": "10.5.0",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "send",
+      "from": "1.2.0",
+      "to": "1.2.1",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "tr46",
+      "from": "5.0.0",
+      "to": "5.1.0",
+      "exports": 3,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 3,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "http-errors",
+      "from": "1.8.0",
+      "to": "1.8.1",
+      "exports": 3,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 3,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 3,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "postcss",
+      "from": "8.5.33",
+      "to": "8.5.34",
+      "exports": 26,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 26,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 9,
+        "no_path": 17,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "minipass",
+      "from": "7.1.2",
+      "to": "7.1.3",
+      "exports": 4,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 3,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 3,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "finalhandler",
+      "from": "2.0.0",
+      "to": "2.1.0",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "uuid",
+      "from": "14.0.1",
+      "to": "14.0.2",
+      "exports": 14,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 3,
+        "may_reach": 0,
+        "no_path": 11,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 5,
+        "no_path": 9,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "browserslist",
+      "from": "4.29.6",
+      "to": "4.30.0",
+      "exports": 17,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 8,
+        "may_reach": 0,
+        "no_path": 9,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 7,
+        "no_path": 10,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "react-is",
+      "from": "19.3.0",
+      "to": "19.3.1",
+      "exports": 27,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 27,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 27,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "ipaddr.js",
+      "from": "2.3.0",
+      "to": "2.4.0",
+      "exports": 10,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 10,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 6,
+        "no_path": 4,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "tinyglobby",
+      "from": "0.2.16",
+      "to": "0.2.17",
+      "exports": 5,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 0,
+        "no_path": 3,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 3,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "jose",
+      "from": "6.3.0",
+      "to": "6.3.1",
+      "exports": 40,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 9,
+        "may_reach": 0,
+        "no_path": 31,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 8,
+        "no_path": 32,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "signal-exit",
+      "from": "4.0.3",
+      "to": "4.1.0",
+      "exports": 4,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 4,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 3,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "es-define-property",
+      "from": "1.0.0",
+      "to": "1.0.1",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "media-typer",
+      "from": "1.1.0",
+      "to": "1.1.1",
+      "exports": 3,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 3,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "acorn",
+      "from": "8.19.0",
+      "to": "8.19.1",
+      "exports": 22,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 5,
+        "may_reach": 17,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 6,
+        "no_path": 16,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "side-channel",
+      "from": "1.0.6",
+      "to": "1.1.0",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "p-limit",
+      "from": "7.3.1",
+      "to": "7.3.2",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "to-regex-range",
+      "from": "5.0.0",
+      "to": "5.0.1",
+      "exports": 3,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 3,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 3,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "inherits",
+      "from": "2.0.1",
+      "to": "2.0.3",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "debug",
+      "from": "4.4.1",
+      "to": "4.4.3",
+      "exports": 23,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 23,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 23,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "fast-uri",
+      "from": "4.2.2",
+      "to": "4.2.3",
+      "exports": 10,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 9,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 6,
+        "no_path": 4,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "content-type",
+      "from": "3.0.0",
+      "to": "3.1.0",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "is-stream",
+      "from": "4.0.0",
+      "to": "4.0.1",
+      "exports": 5,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 5,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 5,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "entities",
+      "from": "8.0.0",
+      "to": "8.1.0",
+      "exports": 18,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 18,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 10,
+        "no_path": 8,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "chai",
+      "from": "6.2.1",
+      "to": "6.2.2",
+      "exports": 9,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 9,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 9,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "path-to-regexp",
+      "from": "9.0.0",
+      "to": "9.0.1",
+      "exports": 6,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 3,
+        "may_reach": 0,
+        "no_path": 3,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 3,
+        "no_path": 3,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "jsesc",
+      "from": "3.0.2",
+      "to": "3.1.0",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 2,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "mime-types",
+      "from": "3.0.1",
+      "to": "3.0.2",
+      "exports": 8,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 8,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 8,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "node-fetch",
+      "from": "3.3.1",
+      "to": "3.3.2",
+      "exports": 14,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 13,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 13,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "picomatch",
+      "from": "4.0.5",
+      "to": "4.0.6",
+      "exports": 10,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 9,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 9,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "type-is",
+      "from": "2.0.1",
+      "to": "2.1.0",
+      "exports": 5,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 0,
+        "no_path": 3,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 4,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "cliui",
+      "from": "9.0.0",
+      "to": "9.0.1",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "react",
+      "from": "19.2.9",
+      "to": "19.3.0",
+      "exports": 45,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 45,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 4,
+        "no_path": 41,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "which",
+      "from": "3.0.0",
+      "to": "3.0.1",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "fast-deep-equal",
+      "from": "3.1.0",
+      "to": "3.1.1",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "base64-js",
+      "from": "1.3.1",
+      "to": "1.5.0",
+      "exports": 3,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 3,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 3,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "magic-string",
+      "from": "1.5.2",
+      "to": "1.5.3",
+      "exports": 5,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 3,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 5,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "escalade",
+      "from": "3.1.2",
+      "to": "3.2.0",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "wrap-ansi",
+      "from": "10.0.1",
+      "to": "10.0.2",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "get-caller-file",
+      "from": "2.0.3",
+      "to": "2.0.4",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "cookie",
+      "from": "2.0.1",
+      "to": "2.0.2",
+      "exports": 4,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 4,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 4,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "react-dom",
+      "from": "19.3.0",
+      "to": "19.3.1",
+      "exports": 16,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 1,
+        "no_path": 14,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 10,
+        "no_path": 6,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "ignore",
+      "from": "7.0.17",
+      "to": "7.0.18",
+      "exports": 3,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 3,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "micromatch",
+      "from": "4.0.7",
+      "to": "4.0.8",
+      "exports": 17,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 1,
+        "no_path": 14,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 4,
+        "no_path": 13,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "get-intrinsic",
+      "from": "1.3.0",
+      "to": "1.3.1",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "brace-expansion",
+      "from": "5.1.4",
+      "to": "5.1.5",
+      "exports": 7,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 0,
+        "no_path": 5,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 5,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "content-disposition",
+      "from": "3.0.0",
+      "to": "3.1.0",
+      "exports": 5,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 5,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 4,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "string_decoder",
+      "from": "1.3.0",
+      "to": "1.4.0",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "readdirp",
+      "from": "4.1.1",
+      "to": "4.1.2",
+      "exports": 5,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 4,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 5,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "source-map",
+      "from": "0.7.5",
+      "to": "0.7.6",
+      "exports": 3,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 2,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 3,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "npm-run-path",
+      "from": "5.2.0",
+      "to": "5.3.0",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "json5",
+      "from": "2.2.1",
+      "to": "2.2.2",
+      "exports": 3,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "form-data",
+      "from": "4.0.5",
+      "to": "4.0.6",
+      "exports": 3,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 3,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 3,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "locate-path",
+      "from": "7.1.0",
+      "to": "7.1.1",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "ansi-regex",
+      "from": "6.5.0",
+      "to": "6.6.0",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "is-number",
+      "from": "2.0.1",
+      "to": "2.0.2",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "picocolors",
+      "from": "1.0.1",
+      "to": "1.1.0",
+      "exports": 28,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 28,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 27,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "onetime",
+      "from": "5.1.1",
+      "to": "5.1.2",
+      "exports": 3,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 3,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 2,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "color-name",
+      "from": "2.1.0",
+      "to": "2.1.1",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "flatted",
+      "from": "3.5.1",
+      "to": "3.6.0",
+      "exports": 4,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 4,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 4,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "fs-extra",
+      "from": "11.4.0",
+      "to": "11.4.1",
+      "exports": 50,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 50,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 8,
+        "no_path": 42,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "semver",
+      "from": "7.8.4",
+      "to": "7.8.5",
+      "exports": 47,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 14,
+        "may_reach": 1,
+        "no_path": 32,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 47,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "object-assign",
+      "from": "4.1.0",
+      "to": "4.1.1",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "yargs-parser",
+      "from": "22.0.0",
+      "to": "22.0.1",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "ajv",
+      "from": "8.17.1",
+      "to": "8.18.0",
+      "exports": 12,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 12,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 9,
+        "no_path": 3,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "mime",
+      "from": "4.1.1",
+      "to": "4.1.2",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "source-map-js",
+      "from": "1.2.3",
+      "to": "1.2.4",
+      "exports": 3,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 2,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "parse5",
+      "from": "8.0.1",
+      "to": "8.1.0",
+      "exports": 12,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 4,
+        "may_reach": 5,
+        "no_path": 3,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 10,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "glob-parent",
+      "from": "6.0.0",
+      "to": "6.0.1",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "path-exists",
+      "from": "2.0.0",
+      "to": "2.1.0",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 2,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 2,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "ms",
+      "from": "2.1.2",
+      "to": "2.1.3",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "depd",
+      "from": "1.1.0",
+      "to": "1.1.1",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "cross-spawn",
+      "from": "7.1.0",
+      "to": "7.1.1",
+      "exports": 5,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 4,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 3,
+        "no_path": 2,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "qs",
+      "from": "6.17.1",
+      "to": "6.17.2",
+      "exports": 4,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 3,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 3,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "json-schema-traverse",
+      "from": "0.4.1",
+      "to": "0.5.0",
+      "exports": 5,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 0,
+        "no_path": 3,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 5,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "fill-range",
+      "from": "7.0.0",
+      "to": "7.0.1",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "negotiator",
+      "from": "1.0.0",
+      "to": "1.1.0",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 2,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "accepts",
+      "from": "1.3.8",
+      "to": "1.3.9",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "p-locate",
+      "from": "4.0.0",
+      "to": "4.1.0",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 2,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 2,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "supports-color",
+      "from": "10.1.0",
+      "to": "10.2.0",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "espree",
+      "from": "11.1.1",
+      "to": "11.2.0",
+      "exports": 8,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 3,
+        "may_reach": 0,
+        "no_path": 5,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 6,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "hasown",
+      "from": "2.0.2",
+      "to": "2.0.3",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "object-inspect",
+      "from": "1.13.3",
+      "to": "1.13.4",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "iconv-lite",
+      "from": "0.7.1",
+      "to": "0.7.2",
+      "exports": 20,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 20,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 11,
+        "no_path": 9,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "mimic-fn",
+      "from": "3.0.0",
+      "to": "3.1.0",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "fdir",
+      "from": "6.4.5",
+      "to": "6.4.6",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "ansi-styles",
+      "from": "6.2.1",
+      "to": "6.2.3",
+      "exports": 5,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 5,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 5,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "execa",
+      "from": "10.1.1",
+      "to": "10.2.0",
+      "exports": 11,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 11,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 11,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "yargs",
+      "from": "18.1.0",
+      "to": "18.2.0",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "scheduler",
+      "from": "0.27.0",
+      "to": "0.28.0",
+      "exports": 17,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 17,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 17,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "readable-stream",
+      "from": "4.7.0",
+      "to": "4.8.0",
+      "exports": 24,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 24,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 15,
+        "no_path": 9,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "fresh",
+      "from": "0.5.0",
+      "to": "0.5.1",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "function-bind",
+      "from": "1.1.1",
+      "to": "1.1.2",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "buffer",
+      "from": "6.0.2",
+      "to": "6.0.3",
+      "exports": 4,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 4,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 4,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "gopd",
+      "from": "1.1.0",
+      "to": "1.2.0",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "string-width",
+      "from": "8.2.1",
+      "to": "8.2.2",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "on-finished",
+      "from": "2.4.1",
+      "to": "2.4.2",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "whatwg-url",
+      "from": "17.3.1",
+      "to": "17.3.2",
+      "exports": 17,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 17,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 10,
+        "no_path": 7,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "y18n",
+      "from": "5.0.6",
+      "to": "5.0.7",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "ws",
+      "from": "8.23.2",
+      "to": "8.23.3",
+      "exports": 14,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 4,
+        "may_reach": 5,
+        "no_path": 5,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 14,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "esutils",
+      "from": "2.0.2",
+      "to": "2.0.3",
+      "exports": 3,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 3,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "graceful-fs",
+      "from": "4.2.10",
+      "to": "4.2.11",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "encodeurl",
+      "from": "2.0.2",
+      "to": "2.0.3",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "has-flag",
+      "from": "5.0.0",
+      "to": "5.0.1",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "emoji-regex",
+      "from": "10.5.0",
+      "to": "10.6.0",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "raw-body",
+      "from": "3.0.0",
+      "to": "3.0.1",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "tr46",
+      "from": "5.1.0",
+      "to": "5.1.1",
+      "exports": 3,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 3,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "http-errors",
+      "from": "2.0.0",
+      "to": "2.0.1",
+      "exports": 3,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 3,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 3,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "postcss",
+      "from": "8.5.34",
+      "to": "8.5.35",
+      "exports": 26,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 26,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 9,
+        "no_path": 17,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "eslint",
+      "from": "10.16.0",
+      "to": "10.17.0",
+      "exports": 6,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 6,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 6,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "resolve-from",
+      "from": "1.0.0",
+      "to": "1.0.1",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "commander",
+      "from": "14.0.2",
+      "to": "14.0.3",
+      "exports": 11,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 11,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 11,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "finalhandler",
+      "from": "2.1.0",
+      "to": "2.1.1",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "uuid",
+      "from": "14.0.2",
+      "to": "14.0.3",
+      "exports": 14,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 14,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 14,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "get-stream",
+      "from": "8.0.0",
+      "to": "8.0.1",
+      "exports": 5,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 4,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 4,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "zod",
+      "from": "4.6.5",
+      "to": "4.6.6",
+      "exports": 260,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 260,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 151,
+        "no_path": 109,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "ipaddr.js",
+      "from": "2.4.0",
+      "to": "2.5.0",
+      "exports": 10,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 6,
+        "may_reach": 4,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 7,
+        "no_path": 3,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "yaml",
+      "from": "2.8.4",
+      "to": "2.9.0",
+      "exports": 29,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 3,
+        "may_reach": 15,
+        "no_path": 11,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 6,
+        "no_path": 23,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "once",
+      "from": "1.3.2",
+      "to": "1.3.3",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "path-key",
+      "from": "3.0.0",
+      "to": "3.1.0",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 2,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 2,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "punycode",
+      "from": "2.2.2",
+      "to": "2.3.0",
+      "exports": 7,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 7,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 7,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "universalify",
+      "from": "0.1.2",
+      "to": "0.2.0",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "acorn",
+      "from": "8.19.1",
+      "to": "8.19.2",
+      "exports": 22,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 3,
+        "may_reach": 10,
+        "no_path": 9,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 20,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "side-channel",
+      "from": "1.1.0",
+      "to": "1.1.1",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "p-limit",
+      "from": "7.3.2",
+      "to": "7.3.3",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "cookie-signature",
+      "from": "1.2.0",
+      "to": "1.2.1",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 2,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 2,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "inherits",
+      "from": "2.0.3",
+      "to": "2.0.4",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "fast-uri",
+      "from": "4.2.3",
+      "to": "4.2.4",
+      "exports": 10,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 10,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 6,
+        "no_path": 4,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "content-type",
+      "from": "3.1.0",
+      "to": "3.1.1",
+      "exports": 4,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 3,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 3,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "chokidar",
+      "from": "4.0.2",
+      "to": "4.0.3",
+      "exports": 4,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 4,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 4,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "chai",
+      "from": "6.2.2",
+      "to": "6.3.0",
+      "exports": 9,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 9,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 7,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "shebang-command",
+      "from": "1.0.0",
+      "to": "1.1.0",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "is-extglob",
+      "from": "2.0.0",
+      "to": "2.1.0",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "find-up",
+      "from": "6.1.0",
+      "to": "6.2.0",
+      "exports": 5,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 0,
+        "no_path": 3,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 3,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "has-symbols",
+      "from": "1.0.2",
+      "to": "1.0.3",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "picomatch",
+      "from": "4.0.6",
+      "to": "4.0.7",
+      "exports": 10,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 6,
+        "may_reach": 0,
+        "no_path": 4,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 6,
+        "no_path": 4,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "open",
+      "from": "11.0.2",
+      "to": "11.0.3",
+      "exports": 3,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "react",
+      "from": "19.3.0",
+      "to": "19.3.1",
+      "exports": 47,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 1,
+        "no_path": 45,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 47,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "which",
+      "from": "6.0.0",
+      "to": "6.0.1",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 2,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 2,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "serve-static",
+      "from": "2.1.0",
+      "to": "2.2.0",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "fast-deep-equal",
+      "from": "3.1.1",
+      "to": "3.1.3",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "base64-js",
+      "from": "1.5.0",
+      "to": "1.5.1",
+      "exports": 3,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 3,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 3,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "js-yaml",
+      "from": "5.5.1",
+      "to": "5.6.0",
+      "exports": 68,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 68,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 3,
+        "no_path": 65,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "statuses",
+      "from": "2.0.0",
+      "to": "2.0.1",
+      "exports": 7,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 6,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 6,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "chalk",
+      "from": "5.6.0",
+      "to": "5.6.2",
+      "exports": 13,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 13,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 13,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "get-caller-file",
+      "from": "2.0.4",
+      "to": "2.0.5",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "webidl-conversions",
+      "from": "6.0.0",
+      "to": "6.1.0",
+      "exports": 27,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 13,
+        "may_reach": 14,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 16,
+        "no_path": 11,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "is-glob",
+      "from": "4.0.1",
+      "to": "4.0.2",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "color-convert",
+      "from": "3.1.0",
+      "to": "3.1.2",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "fast-json-stable-stringify",
+      "from": "2.0.0",
+      "to": "2.1.0",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "resolve",
+      "from": "1.22.12",
+      "to": "1.22.13",
+      "exports": 4,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 4,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 4,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "brace-expansion",
+      "from": "5.1.5",
+      "to": "5.1.6",
+      "exports": 7,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 0,
+        "no_path": 5,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 2,
+        "no_path": 5,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "minimist",
+      "from": "1.2.6",
+      "to": "1.2.7",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "js-tokens",
+      "from": "10.0.1",
+      "to": "10.0.2",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "readdirp",
+      "from": "5.0.0",
+      "to": "5.1.1",
+      "exports": 5,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 4,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 3,
+        "no_path": 2,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "source-map",
+      "from": "0.7.6",
+      "to": "0.8.0",
+      "exports": 3,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 2,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 3,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "braces",
+      "from": "3.0.1",
+      "to": "3.0.2",
+      "exports": 6,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 6,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 6,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "json5",
+      "from": "2.2.2",
+      "to": "2.2.3",
+      "exports": 3,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 3,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 3,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "form-data",
+      "from": "4.0.6",
+      "to": "4.0.7",
+      "exports": 3,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 3,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 3,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "locate-path",
+      "from": "7.1.1",
+      "to": "7.2.0",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 1,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "strip-ansi",
+      "from": "7.1.0",
+      "to": "7.1.2",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "is-number",
+      "from": "2.0.2",
+      "to": "2.1.0",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "picocolors",
+      "from": "1.1.0",
+      "to": "1.1.1",
+      "exports": 44,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 44,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 43,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "yocto-queue",
+      "from": "1.2.0",
+      "to": "1.2.1",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 1,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "safe-buffer",
+      "from": "5.1.2",
+      "to": "5.2.0",
+      "exports": 2,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 1,
+        "may_reach": 0,
+        "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 2,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "flatted",
+      "from": "3.6.0",
+      "to": "3.6.1",
+      "exports": 4,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 4,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 4,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "es-errors",
+      "from": "1.2.0",
+      "to": "1.2.1",
+      "exports": 1,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 1,
+        "cannot_read": 0
+      }
+    }
+  ],
+  "failed": [
+    {
+      "package": "lru-cache 11.6.3 to 11.6.4",
+      "why": "cannot_read: minified dist/esm/node/index.min.js"
+    },
+    {
+      "package": "dotenv 18.0.9 to 18.0.10",
+      "why": "cannot_read: minified dist/index.cjs"
+    },
+    {
+      "package": "minimatch 11.0.21 to 11.0.22",
+      "why": "cannot_read: minified dist/esm/index.min.js"
+    },
+    {
+      "package": "glob 15.0.9 to 15.0.10",
+      "why": "cannot_read: minified dist/esm/index.min.js"
+    },
+    {
+      "package": "undici 8.14.0 to 8.14.1",
+      "why": "cannot_read: out_of_time"
+    },
+    {
+      "package": "isexe 3.1.3 to 3.1.4",
+      "why": "cannot_read: minified dist/esm/index.min.js"
+    },
+    {
+      "package": "lru-cache 11.6.4 to 11.6.6",
+      "why": "cannot_read: minified dist/esm/node/index.min.js"
+    },
+    {
+      "package": "tslib 2.8.0 to 2.8.1",
+      "why": "no export was found"
+    },
+    {
+      "package": "ajv-formats 3.0.0 to 3.0.1",
+      "why": "cannot_read: no_entry ajv-formats"
+    },
+    {
+      "package": "vite 8.4.3 to 8.4.4",
+      "why": "cannot_read: out_of_time"
+    },
+    {
+      "package": "math-intrinsics 1.0.0 to 1.1.0",
+      "why": "cannot_read: no_entry math-intrinsics"
+    },
+    {
+      "package": "dotenv 18.0.8 to 18.0.9",
+      "why": "cannot_read: minified dist/index.cjs"
+    },
+    {
+      "package": "isexe 3.1.4 to 3.1.5",
+      "why": "cannot_read: minified dist/esm/index.min.js"
+    },
+    {
+      "package": "dunder-proto 1.0.0 to 1.0.1",
+      "why": "cannot_read: no_entry dunder-proto"
+    },
+    {
+      "package": "tslib 2.8.1 to 2.9.1",
+      "why": "no export was found"
+    },
+    {
+      "package": "minimatch 11.0.20 to 11.0.21",
+      "why": "cannot_read: minified dist/esm/index.min.js"
+    },
+    {
+      "package": "glob 15.0.8 to 15.0.9",
+      "why": "cannot_read: minified dist/esm/index.min.js"
+    },
+    {
+      "package": "undici 8.13.1 to 8.14.0",
+      "why": "cannot_read: out_of_time"
+    },
+    {
+      "package": "vite 8.4.4 to 8.4.5",
+      "why": "cannot_read: out_of_time"
+    }
+  ]
+}

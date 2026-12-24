@@ -1,0 +1,422 @@
+{
+  "stamp": {
+    "date": "2026-12-23",
+    "machine": "AMD Ryzen 7 7840HS w/ Radeon 780M Graphics, 6 logical cores, Linux 6.6.87.2-microsoft-standard-WSL2 x64",
+    "node": "v26.14.0"
+  },
+  "correct": 22,
+  "cases": [
+    {
+      "id": "picomatch-parens",
+      "package": "picomatch",
+      "from": "4.0.6",
+      "to": "4.0.7",
+      "expected": "reaches",
+      "actual": "reaches",
+      "correct": true,
+      "problems": [],
+      "changed": [
+        "lib/parse.js#parse"
+      ],
+      "behaviour": {
+        "before": "false",
+        "after": "true"
+      },
+      "note": "Patch release without type declarations. Only the body of parse differs."
+    },
+    {
+      "id": "lodash-from-pairs",
+      "package": "lodash",
+      "from": "4.18.0",
+      "to": "4.18.1",
+      "expected": "reaches",
+      "actual": "reaches",
+      "correct": true,
+      "problems": [],
+      "changed": [
+        "fromPairs.js#fromPairs"
+      ],
+      "behaviour": {
+        "before": "ReferenceError: baseAssignValue is not defined",
+        "after": "{\"a\":1}"
+      },
+      "note": "The function text is identical. The name baseAssignValue resolves only in the new version, so the change kind must be now_resolves."
+    },
+    {
+      "id": "lodash-template",
+      "package": "lodash",
+      "from": "4.18.0",
+      "to": "4.18.1",
+      "expected": "reaches",
+      "actual": "reaches",
+      "correct": true,
+      "problems": [],
+      "changed": [
+        "template.js#template"
+      ],
+      "behaviour": {
+        "before": "ReferenceError: assignWith is not defined",
+        "after": "hello x"
+      },
+      "note": "Same release as above, second function."
+    },
+    {
+      "id": "lodash-untouched",
+      "package": "lodash",
+      "from": "4.18.0",
+      "to": "4.18.1",
+      "expected": "unchanged",
+      "actual": "unchanged",
+      "correct": true,
+      "problems": [],
+      "changed": [],
+      "behaviour": null,
+      "note": "Neither file loads a changed module, so nothing that the code loads differs."
+    },
+    {
+      "id": "lodash-main",
+      "package": "lodash",
+      "from": "4.18.0",
+      "to": "4.18.1",
+      "expected": "no_path",
+      "actual": "no_path",
+      "correct": true,
+      "problems": [],
+      "changed": [
+        "lodash.js#VERSION"
+      ],
+      "behaviour": null,
+      "note": "In the single file build only the VERSION constant differs. It is copied to lodash.VERSION at module level, which defines a property. Reading it reaches the change, loading the module does not."
+    },
+    {
+      "id": "jsonwebtoken-jws",
+      "package": "jsonwebtoken",
+      "from": "9.0.2",
+      "to": "9.0.3",
+      "expected": "reaches",
+      "actual": "reaches",
+      "correct": true,
+      "problems": [],
+      "changed": [
+        "lib/sign-stream.js#SignStream",
+        "lib/verify-stream.js#VerifyStream"
+      ],
+      "behaviour": {
+        "before": "object",
+        "after": "TypeError: secret must be a string or buffer or a KeyObject"
+      },
+      "note": "No JavaScript file changed in jsonwebtoken. Its range for jws moved from ^3.2.2 to ^4.0.1. The behaviour script calls jws directly, because jsonwebtoken rejects an empty secret itself. With jws 3.2.3 in the old lockfile the code of jws is the same on both sides, so the pin matters."
+    },
+    {
+      "id": "semver-satisfies",
+      "package": "semver",
+      "from": "7.8.5",
+      "to": "7.8.6",
+      "expected": "reaches",
+      "actual": "reaches",
+      "correct": true,
+      "problems": [],
+      "changed": [
+        "classes/range.js#Range.parseRange"
+      ],
+      "behaviour": {
+        "before": "true null",
+        "after": "true null"
+      },
+      "note": "parseRange trims comparators with a function instead of a regular expression. No difference in output was found, so the script records the same value twice."
+    },
+    {
+      "id": "bytes-nan",
+      "package": "bytes",
+      "from": "3.1.1",
+      "to": "3.1.2",
+      "expected": "reaches",
+      "actual": "reaches",
+      "correct": true,
+      "problems": [],
+      "changed": [
+        "index.js#parse"
+      ],
+      "behaviour": {
+        "before": "NaN",
+        "after": "null"
+      },
+      "note": "Patch release. An unreadable size used to give NaN."
+    },
+    {
+      "id": "jsonpointer-null",
+      "package": "jsonpointer",
+      "from": "5.0.0",
+      "to": "5.0.1",
+      "expected": "reaches",
+      "actual": "reaches",
+      "correct": true,
+      "problems": [],
+      "changed": [
+        "jsonpointer.js#get"
+      ],
+      "behaviour": {
+        "before": "TypeError: Cannot read properties of null (reading 'b')",
+        "after": "undefined"
+      },
+      "note": "Patch release. compile holds methods named get and set, so a graph by name alone also reports set."
+    },
+    {
+      "id": "cookie-serialize",
+      "package": "cookie",
+      "from": "1.1.0",
+      "to": "1.1.1",
+      "expected": "reaches",
+      "actual": "reaches",
+      "correct": true,
+      "problems": [],
+      "changed": [
+        "dist/index.js#stringifySetCookie"
+      ],
+      "behaviour": {
+        "before": "evil=x",
+        "after": "a=b"
+      },
+      "note": "Compiled TypeScript. Options could override the name and value."
+    },
+    {
+      "id": "postcss-value-parser-stringify",
+      "package": "postcss-value-parser",
+      "from": "4.0.3",
+      "to": "4.1.0",
+      "expected": "reaches",
+      "actual": "reaches",
+      "correct": true,
+      "problems": [],
+      "changed": [
+        "lib/stringify.js#stringifyNode"
+      ],
+      "behaviour": {
+        "before": "a(b,c)",
+        "after": "a(B,C)"
+      },
+      "note": "Function objects with properties set across files."
+    },
+    {
+      "id": "ini-parse",
+      "package": "ini",
+      "from": "4.1.2",
+      "to": "4.1.3",
+      "expected": "reaches",
+      "actual": "reaches",
+      "correct": true,
+      "problems": [],
+      "changed": [
+        "lib/ini.js#decode"
+      ],
+      "behaviour": {
+        "before": "{\"a\":\"1\",\"\":[\"2\"]}",
+        "after": "{\"a\":[\"1\",\"2\"]}"
+      },
+      "note": "Exports rename the functions: parse is decode and stringify is encode."
+    },
+    {
+      "id": "query-string-fragment",
+      "package": "query-string",
+      "from": "9.5.0",
+      "to": "9.5.1",
+      "expected": "reaches",
+      "actual": "reaches",
+      "correct": true,
+      "problems": [],
+      "changed": [
+        "base.js#stringifyUrl"
+      ],
+      "behaviour": {
+        "before": "TypeError: Invalid URL",
+        "after": "https://a.b:port/x#top"
+      },
+      "note": "ES modules. The default export is a namespace import of another file."
+    },
+    {
+      "id": "immer-map-nan",
+      "package": "immer",
+      "from": "11.2.22",
+      "to": "11.2.23",
+      "expected": "may_reach",
+      "actual": "may_reach",
+      "correct": true,
+      "problems": [],
+      "changed": [
+        "dist/immer.mjs#enableMapSet>DraftMap.set"
+      ],
+      "behaviour": {
+        "before": "false",
+        "after": "true"
+      },
+      "note": "Bundled output. The changed function is a method of a class inside a function. It runs when user code calls set on a draft, which no import shows, so only a path by name exists. A result of reaches would also be accepted with a written reason."
+    },
+    {
+      "id": "ms-format-only",
+      "package": "ms",
+      "from": "2.1.2",
+      "to": "2.1.3",
+      "expected": "unchanged",
+      "actual": "unchanged",
+      "correct": true,
+      "problems": [],
+      "changed": [],
+      "behaviour": null,
+      "note": "Only white space and the licence file differ."
+    },
+    {
+      "id": "yup-new-export",
+      "package": "yup",
+      "from": "1.5.0",
+      "to": "1.6.0",
+      "expected": "unchanged",
+      "actual": "unchanged",
+      "correct": true,
+      "problems": [],
+      "changed": [],
+      "behaviour": null,
+      "note": "The only difference is one more exported name."
+    },
+    {
+      "id": "lru-cache-default",
+      "package": "lru-cache",
+      "from": "8.0.5",
+      "to": "9.0.0",
+      "expected": "broken_import",
+      "actual": "broken_import",
+      "correct": true,
+      "problems": [],
+      "changed": [],
+      "behaviour": {
+        "before": "function",
+        "after": "undefined"
+      },
+      "note": "Major release that removed the default export."
+    },
+    {
+      "id": "dotenv-minified",
+      "package": "dotenv",
+      "from": "18.0.8",
+      "to": "18.0.9",
+      "expected": "cannot_read",
+      "actual": "cannot_read",
+      "correct": true,
+      "problems": [],
+      "changed": [],
+      "behaviour": null,
+      "note": "The published main file is minified. The reason must be minified."
+    },
+    {
+      "id": "mime-all-extensions",
+      "package": "mime",
+      "from": "4.1.0",
+      "to": "4.1.1",
+      "expected": "may_reach",
+      "actual": "reaches",
+      "correct": false,
+      "problems": [
+        "expected may_reach, got reaches",
+        "line 2: expected name, got exact"
+      ],
+      "changed": [
+        "dist/src/Mime.js#Mime.getAllExtensions"
+      ],
+      "behaviour": {
+        "before": "null",
+        "after": "html,htm,shtml"
+      },
+      "note": "Compiled TypeScript with private fields. The default export is an instance of a class in another file, so its methods are entered by name. A result of reaches would also be accepted with a written reason."
+    },
+    {
+      "id": "commander-negative-number",
+      "package": "commander",
+      "from": "14.0.1",
+      "to": "14.0.2",
+      "expected": "may_reach",
+      "actual": "reaches",
+      "correct": false,
+      "problems": [
+        "expected may_reach, got reaches",
+        "line 3: expected name, got exact",
+        "line 4: expected none, got name"
+      ],
+      "changed": [
+        "lib/command.js#Command.parseOptions>negativeNumberArg"
+      ],
+      "behaviour": null,
+      "note": "A function inside a class method. Its regular expression was rewritten so that it cannot take quadratic time. Both forms accept the same text, so there is no other output to record."
+    },
+    {
+      "id": "micromatch-braces",
+      "package": "micromatch",
+      "from": "4.0.7",
+      "to": "4.0.8",
+      "expected": "reaches",
+      "actual": "reaches",
+      "correct": true,
+      "problems": [],
+      "changed": [
+        "index.js#micromatch.braces"
+      ],
+      "behaviour": {
+        "before": "[\"{a,\\nb}\"]",
+        "after": "[\"a\",\"\\nb\"]"
+      },
+      "note": "Security release of a package with its own dependencies. A regular expression became a new function. The parameter of isEmptyString was renamed, which is not a change."
+    },
+    {
+      "id": "set-value-unsafe-key",
+      "package": "set-value",
+      "from": "4.0.0",
+      "to": "4.0.1",
+      "expected": "reaches",
+      "actual": "reaches",
+      "correct": true,
+      "problems": [],
+      "changed": [
+        "index.js#validateKey"
+      ],
+      "behaviour": {
+        "before": "yes",
+        "after": "Error: Cannot set unsafe key: \"__proto__\""
+      },
+      "note": "Security release. A key given as an array could change the prototype of every object."
+    },
+    {
+      "id": "url-parse-control-characters",
+      "package": "url-parse",
+      "from": "1.5.8",
+      "to": "1.5.9",
+      "expected": "reaches",
+      "actual": "reaches",
+      "correct": true,
+      "problems": [],
+      "changed": [
+        "index.js#whitespace"
+      ],
+      "behaviour": {
+        "before": "\"\"",
+        "after": "\"example.com\""
+      },
+      "note": "Security release. Only a regular expression at module level changed. The constructor is a function, and its prototype is an object literal."
+    },
+    {
+      "id": "hoek-shallow-defaults",
+      "package": "@hapi/hoek",
+      "from": "11.0.7",
+      "to": "11.0.8",
+      "expected": "reaches",
+      "actual": "reaches",
+      "correct": true,
+      "problems": [],
+      "changed": [
+        "lib/applyToDefaults.js#internals.applyToDefaultsWithShallow"
+      ],
+      "behaviour": {
+        "before": "{\"yes\":true}",
+        "after": "undefined"
+      },
+      "note": "Security release of a scoped package. The function is a property of an object that only its own file sees."
+    }
+  ]
+}

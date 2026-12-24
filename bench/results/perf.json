@@ -1,0 +1,616 @@
+{
+  "stamp": {
+    "date": "2026-12-23",
+    "machine": "AMD Ryzen 7 7840HS w/ Radeon 780M Graphics, 6 logical cores, Linux 6.6.87.2-microsoft-standard-WSL2 x64",
+    "node": "v26.14.0"
+  },
+  "runs": 5,
+  "ratio": {
+    "median": 4.8022,
+    "min": 2.6802,
+    "max": 5.9361
+  },
+  "packages": [
+    {
+      "package": "inherits",
+      "from": "2.0.3",
+      "to": "2.0.4",
+      "files": 4,
+      "kilobytes": 2,
+      "result": "reaches",
+      "timings": {
+        "fetch": {
+          "median": 417.7824,
+          "min": 340.7637,
+          "max": 635.9305
+        },
+        "unpack": {
+          "median": 38.4987,
+          "min": 30.6024,
+          "max": 62.4713
+        },
+        "parse": {
+          "median": 52.1165,
+          "min": 39.9458,
+          "max": 58.962
+        },
+        "read": {
+          "median": 138.9878,
+          "min": 114.1893,
+          "max": 186.567
+        },
+        "hash": {
+          "median": 8.4427,
+          "min": 5.1799,
+          "max": 21.0871
+        },
+        "graph": {
+          "median": 8.9549,
+          "min": 5.5004,
+          "max": 15.3695
+        },
+        "walk": {
+          "median": 0.2178,
+          "min": 0.0564,
+          "max": 0.3562
+        },
+        "analysisCpu": {
+          "median": 116.252,
+          "min": 100.184,
+          "max": 137.906
+        },
+        "parseCpu": {
+          "median": 28.662,
+          "min": 26.663,
+          "max": 31.036
+        }
+      },
+      "ratio": {
+        "median": 4.056,
+        "min": 3.6465,
+        "max": 4.4434
+      }
+    },
+    {
+      "package": "statuses",
+      "from": "2.0.1",
+      "to": "2.0.2",
+      "files": 4,
+      "kilobytes": 9,
+      "result": "unchanged",
+      "timings": {
+        "fetch": {
+          "median": 344.9543,
+          "min": 260.8868,
+          "max": 473.6069
+        },
+        "unpack": {
+          "median": 37.1599,
+          "min": 21.2412,
+          "max": 48.0702
+        },
+        "parse": {
+          "median": 55.6924,
+          "min": 28.0361,
+          "max": 77.3623
+        },
+        "read": {
+          "median": 201.1454,
+          "min": 134.1355,
+          "max": 274.716
+        },
+        "hash": {
+          "median": 31.1132,
+          "min": 15.2075,
+          "max": 52.2247
+        },
+        "graph": {
+          "median": 18.3211,
+          "min": 10.961,
+          "max": 29.8993
+        },
+        "walk": {
+          "median": 0.4351,
+          "min": 0.2085,
+          "max": 2.1201
+        },
+        "analysisCpu": {
+          "median": 189.961,
+          "min": 160.063,
+          "max": 225.16
+        },
+        "parseCpu": {
+          "median": 38.188,
+          "min": 35.172,
+          "max": 51.241
+        }
+      },
+      "ratio": {
+        "median": 4.8901,
+        "min": 4.3941,
+        "max": 5.7949
+      }
+    },
+    {
+      "package": "on-finished",
+      "from": "2.4.1",
+      "to": "2.4.2",
+      "files": 2,
+      "kilobytes": 9,
+      "result": "reaches",
+      "timings": {
+        "fetch": {
+          "median": 250.499,
+          "min": 191.4049,
+          "max": 283.017
+        },
+        "unpack": {
+          "median": 29.9958,
+          "min": 22.9809,
+          "max": 35.7965
+        },
+        "parse": {
+          "median": 38.1711,
+          "min": 24.348,
+          "max": 48.7388
+        },
+        "read": {
+          "median": 189.6136,
+          "min": 121.3559,
+          "max": 232.4282
+        },
+        "hash": {
+          "median": 6.8104,
+          "min": 4.628,
+          "max": 8.2181
+        },
+        "graph": {
+          "median": 6.5852,
+          "min": 5.149,
+          "max": 6.9806
+        },
+        "walk": {
+          "median": 0.1079,
+          "min": 0.0732,
+          "max": 0.1865
+        },
+        "analysisCpu": {
+          "median": 181.883,
+          "min": 160.294,
+          "max": 197.58
+        },
+        "parseCpu": {
+          "median": 47.031,
+          "min": 38.041,
+          "max": 53.253
+        }
+      },
+      "ratio": {
+        "median": 4.028,
+        "min": 3.01,
+        "max": 4.6547
+      }
+    },
+    {
+      "package": "fast-deep-equal",
+      "from": "3.1.1",
+      "to": "3.1.3",
+      "files": 2,
+      "kilobytes": 2,
+      "result": "unchanged",
+      "timings": {
+        "fetch": {
+          "median": 223.8771,
+          "min": 217.2349,
+          "max": 270.9616
+        },
+        "unpack": {
+          "median": 25.1662,
+          "min": 15.4088,
+          "max": 42.6011
+        },
+        "parse": {
+          "median": 33.1834,
+          "min": 22.5693,
+          "max": 38.7901
+        },
+        "read": {
+          "median": 69.8688,
+          "min": 48.6946,
+          "max": 76.8364
+        },
+        "hash": {
+          "median": 5.4481,
+          "min": 3.5155,
+          "max": 7.3903
+        },
+        "graph": {
+          "median": 3.6473,
+          "min": 2.8401,
+          "max": 4.2934
+        },
+        "walk": {
+          "median": 0.0852,
+          "min": 0.0558,
+          "max": 0.1836
+        },
+        "analysisCpu": {
+          "median": 78.238,
+          "min": 71.769,
+          "max": 86.115
+        },
+        "parseCpu": {
+          "median": 29.604,
+          "min": 29.191,
+          "max": 30.454
+        }
+      },
+      "ratio": {
+        "median": 2.6802,
+        "min": 2.387,
+        "max": 2.8277
+      }
+    },
+    {
+      "package": "micromatch",
+      "from": "4.0.7",
+      "to": "4.0.8",
+      "files": 2,
+      "kilobytes": 28,
+      "result": "reaches",
+      "timings": {
+        "fetch": {
+          "median": 246.2432,
+          "min": 191.7203,
+          "max": 294.3917
+        },
+        "unpack": {
+          "median": 28.6506,
+          "min": 22.7891,
+          "max": 37.6445
+        },
+        "parse": {
+          "median": 64.4519,
+          "min": 43.7142,
+          "max": 68.0128
+        },
+        "read": {
+          "median": 258.2423,
+          "min": 226.994,
+          "max": 273.9152
+        },
+        "hash": {
+          "median": 13.311,
+          "min": 12.3606,
+          "max": 16.3346
+        },
+        "graph": {
+          "median": 11.5897,
+          "min": 10.3602,
+          "max": 14.7807
+        },
+        "walk": {
+          "median": 0.0847,
+          "min": 0.0822,
+          "max": 0.1575
+        },
+        "analysisCpu": {
+          "median": 296.697,
+          "min": 292.968,
+          "max": 318.958
+        },
+        "parseCpu": {
+          "median": 67.659,
+          "min": 56.046,
+          "max": 68.845
+        }
+      },
+      "ratio": {
+        "median": 4.7142,
+        "min": 4.2574,
+        "max": 5.2273
+      }
+    },
+    {
+      "package": "chalk",
+      "from": "6.0.0",
+      "to": "6.0.1",
+      "files": 8,
+      "kilobytes": 42,
+      "result": "may_reach",
+      "timings": {
+        "fetch": {
+          "median": 211.5788,
+          "min": 189.3674,
+          "max": 222.1538
+        },
+        "unpack": {
+          "median": 22.0589,
+          "min": 16.5478,
+          "max": 25.2199
+        },
+        "parse": {
+          "median": 67.4074,
+          "min": 53.8063,
+          "max": 112.9344
+        },
+        "read": {
+          "median": 404.7218,
+          "min": 342.5076,
+          "max": 514.7727
+        },
+        "hash": {
+          "median": 20.8924,
+          "min": 18.3448,
+          "max": 53.8629
+        },
+        "graph": {
+          "median": 17.117,
+          "min": 13.393,
+          "max": 34.736
+        },
+        "walk": {
+          "median": 0.4666,
+          "min": 0.3649,
+          "max": 0.5324
+        },
+        "analysisCpu": {
+          "median": 580.068,
+          "min": 556.648,
+          "max": 633.232
+        },
+        "parseCpu": {
+          "median": 107.569,
+          "min": 91.457,
+          "max": 127.764
+        }
+      },
+      "ratio": {
+        "median": 5.1748,
+        "min": 4.9563,
+        "max": 6.3425
+      }
+    },
+    {
+      "package": "fs-extra",
+      "from": "11.4.0",
+      "to": "11.4.1",
+      "files": 56,
+      "kilobytes": 87,
+      "result": "reaches",
+      "timings": {
+        "fetch": {
+          "median": 216.133,
+          "min": 181.8015,
+          "max": 462.4223
+        },
+        "unpack": {
+          "median": 24.0227,
+          "min": 17.5453,
+          "max": 31.53
+        },
+        "parse": {
+          "median": 95.8624,
+          "min": 79.0998,
+          "max": 102.8675
+        },
+        "read": {
+          "median": 483.2831,
+          "min": 431.0127,
+          "max": 504.2993
+        },
+        "hash": {
+          "median": 52.6511,
+          "min": 51.8004,
+          "max": 68.0018
+        },
+        "graph": {
+          "median": 28.2096,
+          "min": 21.3699,
+          "max": 34.6059
+        },
+        "walk": {
+          "median": 0.4207,
+          "min": 0.3564,
+          "max": 0.5563
+        },
+        "analysisCpu": {
+          "median": 869.03,
+          "min": 822.363,
+          "max": 878.424
+        },
+        "parseCpu": {
+          "median": 157.645,
+          "min": 139.295,
+          "max": 174.462
+        }
+      },
+      "ratio": {
+        "median": 5.5722,
+        "min": 5.0179,
+        "max": 6.0023
+      }
+    },
+    {
+      "package": "semver",
+      "from": "7.8.5",
+      "to": "7.8.6",
+      "files": 93,
+      "kilobytes": 152,
+      "result": "reaches",
+      "timings": {
+        "fetch": {
+          "median": 212.8688,
+          "min": 191.8921,
+          "max": 232.5902
+        },
+        "unpack": {
+          "median": 34.2638,
+          "min": 25.2995,
+          "max": 41.8585
+        },
+        "parse": {
+          "median": 113.1588,
+          "min": 95.6524,
+          "max": 126.3655
+        },
+        "read": {
+          "median": 660.7485,
+          "min": 637.6031,
+          "max": 765.445
+        },
+        "hash": {
+          "median": 30.0473,
+          "min": 26.7884,
+          "max": 37.2712
+        },
+        "graph": {
+          "median": 21.111,
+          "min": 16.1666,
+          "max": 29.3787
+        },
+        "walk": {
+          "median": 0.4209,
+          "min": 0.3289,
+          "max": 0.5222
+        },
+        "analysisCpu": {
+          "median": 1091.729,
+          "min": 1047.755,
+          "max": 1171.791
+        },
+        "parseCpu": {
+          "median": 216.891,
+          "min": 197.421,
+          "max": 225.844
+        }
+      },
+      "ratio": {
+        "median": 5.2226,
+        "min": 4.8308,
+        "max": 5.53
+      }
+    },
+    {
+      "package": "react",
+      "from": "19.3.0",
+      "to": "19.3.1",
+      "files": 4,
+      "kilobytes": 99,
+      "result": "reaches",
+      "timings": {
+        "fetch": {
+          "median": 402.5946,
+          "min": 365.1315,
+          "max": 524.7357
+        },
+        "unpack": {
+          "median": 27.2659,
+          "min": 26.6934,
+          "max": 37.3452
+        },
+        "parse": {
+          "median": 130.2209,
+          "min": 83.0747,
+          "max": 195.3834
+        },
+        "read": {
+          "median": 742.4214,
+          "min": 518.8503,
+          "max": 921.6218
+        },
+        "hash": {
+          "median": 25.0256,
+          "min": 18.927,
+          "max": 35.6675
+        },
+        "graph": {
+          "median": 21.9571,
+          "min": 18.9857,
+          "max": 33.2649
+        },
+        "walk": {
+          "median": 0.5269,
+          "min": 0.3449,
+          "max": 0.9446
+        },
+        "analysisCpu": {
+          "median": 1066.39,
+          "min": 944.428,
+          "max": 1078.939
+        },
+        "parseCpu": {
+          "median": 161.669,
+          "min": 142.622,
+          "max": 187.617
+        }
+      },
+      "ratio": {
+        "median": 5.9361,
+        "min": 5.7508,
+        "max": 7.5598
+      }
+    },
+    {
+      "package": "qs",
+      "from": "6.17.1",
+      "to": "6.17.2",
+      "files": 10,
+      "kilobytes": 117,
+      "result": "reaches",
+      "timings": {
+        "fetch": {
+          "median": 237.9615,
+          "min": 184.5977,
+          "max": 281.9037
+        },
+        "unpack": {
+          "median": 59.3133,
+          "min": 44.1772,
+          "max": 76.0784
+        },
+        "parse": {
+          "median": 106.8132,
+          "min": 95.1305,
+          "max": 117.9143
+        },
+        "read": {
+          "median": 500.7067,
+          "min": 411.9225,
+          "max": 642.9347
+        },
+        "hash": {
+          "median": 9.1717,
+          "min": 5.8694,
+          "max": 12.3568
+        },
+        "graph": {
+          "median": 10.4862,
+          "min": 7.4537,
+          "max": 18.8372
+        },
+        "walk": {
+          "median": 0.4254,
+          "min": 0.3656,
+          "max": 3.8877
+        },
+        "analysisCpu": {
+          "median": 808.164,
+          "min": 773.538,
+          "max": 887.271
+        },
+        "parseCpu": {
+          "median": 180.609,
+          "min": 166.63,
+          "max": 216.583
+        }
+      },
+      "ratio": {
+        "median": 4.4124,
+        "min": 3.8158,
+        "max": 5.3248
+      }
+    }
+  ],
+  "failed": []
+}
