@@ -8,7 +8,7 @@ Try it in the browser at https://shash-cy.github.io/underfoot/. New here? Begin 
 
 ## Why
 
-A patch release can change what your code does without changing any name or type. picomatch 4.0.7 is one: `picomatch('test(/utils/**)')('test/utils')` returns `false` in 4.0.6 and `true` in 4.0.7. Only the body of one inner function is different. Underfoot finds that function and shows which of your calls run it, and by which path.
+A patch release can change what your code does without changing any name or type. picomatch 4.0.7 is one: `picomatch('test(/utils/**)')('test/utils')` returns `false` in 4.0.6 and `true` in 4.0.7. Only the body of one inner function is different. Underfoot finds that function and shows which of your calls can reach it, and by which path.
 
 Use it to see the path to a change. Do not use it to decide which upgrades to skip: when no path was found, that does not mean that none exists. The table below says how often one is missed.
 
@@ -75,11 +75,11 @@ Add `--json` for the whole result, and `--fail-on reaches` for an exit code. A p
 <!-- numbers: summary -->
 | What was measured | Result |
 | --- | --- |
-| Small packages built with one known change | 825 of 852 answers right |
+| Small packages built with one known change | 827 of 852 answers right |
 | Published releases, with the expected result written down first | 22 of 24 as expected |
 | Functions that ran in 48 real packages, and that the graph reaches | 5,042 of 5,498, or 91.7% |
 | The same, counting only functions that ran because the script called something | 4,292 of 4,441, or 96.6% |
-| Exports of 281 release pairs (of 300 in the list) with no path found, or unchanged | 26.7% of 2,531 |
+| Exports of 285 release pairs (of 300 in the list) with no path found, or unchanged | 24.4% of 2,767 |
 <!-- end -->
 
 Every case that came out wrong is listed on [the evidence page](https://shash-cy.github.io/underfoot/evidence/), and the ones we cannot fix yet are in [docs/LIMITS.md](docs/LIMITS.md). [docs/EVIDENCE.md](docs/EVIDENCE.md) says how each number was measured and how to repeat it.

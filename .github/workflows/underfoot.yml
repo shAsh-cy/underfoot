@@ -1,0 +1,28 @@
+name: Underfoot
+# The Action on this repository, from the bundle that the commit holds. A push has no pull request
+# to look at. It only shows that the bundle starts on a machine of GitHub.
+on:
+  push:
+    branches: [main]
+    paths: [action.yml, dist/action.js, .github/workflows/underfoot.yml]
+  pull_request:
+    paths: ["**/package-lock.json", "**/pnpm-lock.yaml", "**/package.json"]
+permissions: {}
+concurrency:
+  group: underfoot-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  underfoot:
+    name: Compare the upgrades
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      # The newer form with $/ is not known to actionlint yet.
+      - uses: ./ # zizmor: ignore[self-repository]

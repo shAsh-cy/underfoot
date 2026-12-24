@@ -5,11 +5,11 @@ Each number comes from a file in `bench/results`, and each file comes from one c
 <!-- numbers: summary -->
 | What was measured | Result |
 | --- | --- |
-| Small packages built with one known change | 825 of 852 answers right |
+| Small packages built with one known change | 827 of 852 answers right |
 | Published releases, with the expected result written down first | 22 of 24 as expected |
 | Functions that ran in 48 real packages, and that the graph reaches | 5,042 of 5,498, or 91.7% |
 | The same, counting only functions that ran because the script called something | 4,292 of 4,441, or 96.6% |
-| Exports of 281 release pairs (of 300 in the list) with no path found, or unchanged | 26.7% of 2,531 |
+| Exports of 285 release pairs (of 300 in the list) with no path found, or unchanged | 24.4% of 2,767 |
 <!-- end -->
 
 ## Planted pairs: is the answer right when we know it?
@@ -41,7 +41,7 @@ The kinds that begin with "found" or "lost", and the "changes not seen", are pro
 | found in classes | 47 | 47 | 0 | 0 |
 | lost in user code | 66 | 66 | 0 | 0 |
 | lost in packages | 34 | 34 | 0 | 0 |
-| changes not seen | 74 | 65 | 9 | 0 |
+| changes not seen | 74 | 67 | 7 | 0 |
 | found too certain | 3 | 3 | 0 | 0 |
 <!-- end -->
 
@@ -54,7 +54,7 @@ The kinds that begin with "found" or "lost", and the "changes not seen", are pro
 | esbuild bundle | 79 | 76 | 0 | 0 |
 | Rollup bundle | 79 | 76 | 0 | 0 |
 | UMD | 79 | 76 | 0 | 0 |
-| written by hand | 378 | 369 | 9 | 0 |
+| written by hand | 378 | 371 | 7 | 0 |
 <!-- end -->
 
 ## Reality check: does the graph reach what really runs?
@@ -75,22 +75,21 @@ For each release the expected result was written down before the engine ran on i
 
 `node bench/t4/run.ts` writes `t4.json`.
 
-Pairs of neighbouring releases of popular packages are compared, and each export counts as if it were the only one in use. The target was that at least 25% come out unchanged or without a path. The table above has the real share.
+Pairs of neighbouring releases of popular packages are compared, and each export counts as if it were the only one in use. The target was that at least 25% come out unchanged or without a path. It was missed by a little: the table above has the real share.
 
 Read it with care. Pairs that could not be compared are in no share:
 
 <!-- numbers: uncompared -->
-The list has 300 pairs. 281 gave an answer, and 19 could not be compared.
+The list has 300 pairs. 285 gave an answer, and 15 could not be compared.
 
 | Why | Release pairs |
 | --- | --- |
 | The code is minified | `lru-cache 11.6.3 to 11.6.4`, `dotenv 18.0.9 to 18.0.10`, `minimatch 11.0.21 to 11.0.22`, `glob 15.0.9 to 15.0.10`, `isexe 3.1.3 to 3.1.4`, `lru-cache 11.6.4 to 11.6.6`, `dotenv 18.0.8 to 18.0.9`, `isexe 3.1.4 to 3.1.5`, `minimatch 11.0.20 to 11.0.21`, `glob 15.0.8 to 15.0.9` |
-| It took too long to read | `undici 8.14.0 to 8.14.1`, `vite 8.4.3 to 8.4.4`, `undici 8.13.1 to 8.14.0`, `vite 8.4.4 to 8.4.5` |
 | No export was found | `tslib 2.8.0 to 2.8.1`, `tslib 2.8.1 to 2.9.1` |
 | No file was found for the import | `ajv-formats 3.0.0 to 3.0.1`, `math-intrinsics 1.0.0 to 1.1.0`, `dunder-proto 1.0.0 to 1.0.1` |
 <!-- end -->
 
-The ones that ran out of time did so on a busy machine. zod alone has 260 exports, and in an earlier sample of 60 pairs all of them reached a change. With zod in it, that sample gave 16%. And no path is no proof: see the recall above. That is why this project says "see the path to a change" and not "see what you can skip".
+The share depends on which packages are in it. On a slower machine undici and vite ran out of time, and without them it was 26.7%. zod alone has 260 exports, and in an earlier sample of 60 pairs all of them reached a change. With zod in it, that sample gave 16%. And no path is no proof: see the recall above. That is why this project says "see the path to a change" and not "see what you can skip".
 
 ## Performance
 

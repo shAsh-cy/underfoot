@@ -1,7 +1,7 @@
 [
   {
     "name": "action",
-    "bytes": 604657,
+    "bytes": 606020,
     "most": 409600,
     "gzip": false,
     "why": "The parser alone is 243 KB after minifying, without the part for Flow types that we leave out. The rest is our engine."
@@ -22,14 +22,14 @@
   },
   {
     "name": "engine",
-    "bytes": 161844,
+    "bytes": 162267,
     "most": 112640,
     "gzip": true,
     "why": "It holds the same parser. It loads in the background and does not hold up the page."
   },
   {
     "name": "first load",
-    "bytes": 28325,
+    "bytes": 28326,
     "most": 30720,
     "gzip": true,
     "why": null

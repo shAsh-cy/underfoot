@@ -3,39 +3,39 @@
 ## Time
 
 <!-- numbers: performance -->
-Milliseconds, as median (least to most) of 5 runs in fresh processes. Measured on 2026-12-23 with Node v26.14.0 on AMD Ryzen 7 7840HS w/ Radeon 780M Graphics, 6 logical cores, Linux 6.6.87.2-microsoft-standard-WSL2 x64.
+Milliseconds, as median (least to most) of 5 runs in fresh processes. Measured on 2026-12-24 with Node v24.24.0 on INTEL(R) XEON(R) PLATINUM 8573C, 4 logical cores, Linux 7.0.0-1024-azure x64.
 
 | Package | Files read | Parse | Compare | Graph and walk | Walk alone |
 | --- | --- | --- | --- | --- | --- |
-| inherits 2.0.3 to 2.0.4 | 4, 2 kB | 52 (40 to 59) | 8 (5 to 21) | 9 (6 to 15) | 0 (0 to 0) |
-| statuses 2.0.1 to 2.0.2 | 4, 9 kB | 56 (28 to 77) | 31 (15 to 52) | 18 (11 to 30) | 0 (0 to 2) |
-| on-finished 2.4.1 to 2.4.2 | 2, 9 kB | 38 (24 to 49) | 7 (5 to 8) | 7 (5 to 7) | 0 (0 to 0) |
-| fast-deep-equal 3.1.1 to 3.1.3 | 2, 2 kB | 33 (23 to 39) | 5 (4 to 7) | 4 (3 to 4) | 0 (0 to 0) |
-| micromatch 4.0.7 to 4.0.8 | 2, 28 kB | 64 (44 to 68) | 13 (12 to 16) | 12 (10 to 15) | 0 (0 to 0) |
-| chalk 6.0.0 to 6.0.1 | 8, 42 kB | 67 (54 to 113) | 21 (18 to 54) | 17 (13 to 35) | 0 (0 to 1) |
-| fs-extra 11.4.0 to 11.4.1 | 56, 87 kB | 96 (79 to 103) | 53 (52 to 68) | 28 (21 to 35) | 0 (0 to 1) |
-| semver 7.8.5 to 7.8.6 | 93, 152 kB | 113 (96 to 126) | 30 (27 to 37) | 21 (16 to 29) | 0 (0 to 1) |
-| react 19.3.0 to 19.3.1 | 4, 99 kB | 130 (83 to 195) | 25 (19 to 36) | 22 (19 to 33) | 1 (0 to 1) |
-| qs 6.17.1 to 6.17.2 | 10, 117 kB | 107 (95 to 118) | 9 (6 to 12) | 10 (7 to 19) | 0 (0 to 4) |
+| inherits 2.0.3 to 2.0.4 | 4, 2 kB | 10 (10 to 11) | 2 (2 to 2) | 2 (2 to 2) | 0 (0 to 0) |
+| statuses 2.0.1 to 2.0.2 | 4, 9 kB | 14 (14 to 14) | 6 (6 to 6) | 4 (4 to 4) | 0 (0 to 0) |
+| on-finished 2.4.1 to 2.4.2 | 2, 9 kB | 15 (15 to 16) | 3 (3 to 3) | 2 (2 to 3) | 0 (0 to 0) |
+| fast-deep-equal 3.1.1 to 3.1.3 | 2, 2 kB | 11 (10 to 11) | 2 (2 to 2) | 2 (2 to 2) | 0 (0 to 0) |
+| micromatch 4.0.7 to 4.0.8 | 2, 28 kB | 22 (21 to 22) | 5 (5 to 5) | 5 (5 to 5) | 0 (0 to 0) |
+| chalk 6.0.0 to 6.0.1 | 8, 42 kB | 37 (36 to 37) | 9 (8 to 9) | 9 (8 to 9) | 0 (0 to 0) |
+| fs-extra 11.4.0 to 11.4.1 | 56, 87 kB | 47 (46 to 48) | 20 (15 to 20) | 10 (9 to 10) | 0 (0 to 0) |
+| semver 7.8.5 to 7.8.6 | 93, 152 kB | 64 (63 to 64) | 14 (14 to 15) | 10 (9 to 10) | 0 (0 to 0) |
+| react 19.3.0 to 19.3.1 | 4, 99 kB | 44 (43 to 46) | 12 (11 to 13) | 12 (12 to 12) | 0 (0 to 0) |
+| qs 6.17.1 to 6.17.2 | 10, 117 kB | 51 (50 to 56) | 4 (4 to 4) | 5 (5 to 6) | 0 (0 to 0) |
 
-The whole analysis takes 4.8 times the processor time of the parser alone (2.7 to 5.9 over the packages).
+The whole analysis takes 3.9 times the processor time of the parser alone (2.8 to 5.6 over the packages).
 <!-- end -->
 
 "Compare" is the time for hashing and matching the units of both versions. "Graph and walk" builds the graph and follows it from the calls. Fetching is not shown, because it depends on the connection.
 
 The target is three times the processor time of the parser alone. The parser reads each file once and does nothing with it, so it is the least that any tool of this kind can take.
 
-Repeat the measurement with `make bench-perf`. Close other programs first. The numbers are from the machine named above, not from a GitHub runner. The workflow `Measurements` runs the same command there every week, and keeps its results as an artifact.
+Repeat the measurement with `make bench-perf`. Close other programs first. The numbers are from the machine named above, which GitHub gave to the workflow `Measurements`. It runs the same command every week, and keeps its results as an artifact.
 
 ## Size
 
 <!-- numbers: sizes -->
 | What | Size | Target | Met |
 | --- | --- | --- | --- |
-| action | 590.5 KB | 400.0 KB | No. The parser alone is 243 KB after minifying, without the part for Flow types that we leave out. The rest is our engine. |
+| action | 591.8 KB | 400.0 KB | No. The parser alone is 243 KB after minifying, without the part for Flow types that we leave out. The rest is our engine. |
 | fonts | 35.6 KB | 110.0 KB | Yes |
 | physics | 15.5 KB gzip | 30.0 KB | Yes |
-| engine | 158.1 KB gzip | 110.0 KB | No. It holds the same parser. It loads in the background and does not hold up the page. |
+| engine | 158.5 KB gzip | 110.0 KB | No. It holds the same parser. It loads in the background and does not hold up the page. |
 | first load | 27.7 KB gzip | 30.0 KB | Yes |
 <!-- end -->
 

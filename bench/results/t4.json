@@ -1,27 +1,27 @@
 {
   "stamp": {
-    "date": "2026-12-23",
-    "machine": "AMD Ryzen 7 7840HS w/ Radeon 780M Graphics, 6 logical cores, Linux 6.6.87.2-microsoft-standard-WSL2 x64",
-    "node": "v26.14.0"
+    "date": "2026-12-24",
+    "machine": "INTEL(R) XEON(R) PLATINUM 8573C, 4 logical cores, Linux 7.0.0-1024-azure x64",
+    "node": "v24.24.0"
   },
-  "exports": 2531,
+  "exports": 2767,
   "counts": {
     "broken_import": 0,
-    "reaches": 1636,
+    "reaches": 1872,
     "may_reach": 217,
     "no_path": 391,
     "unchanged": 286,
     "cannot_read": 1
   },
-  "quiet": 0.2675,
-  "baselineQuiet": 0.7598,
+  "quiet": 0.2447,
+  "baselineQuiet": 0.7329,
   "cold": 24,
   "wanted": 300,
   "baseline": {
     "broken_import": 0,
     "reaches": 0,
-    "may_reach": 608,
-    "no_path": 1336,
+    "may_reach": 739,
+    "no_path": 1441,
     "unchanged": 587,
     "cannot_read": 0
   },
@@ -1760,6 +1760,28 @@
         "reaches": 0,
         "may_reach": 2,
         "no_path": 1,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
+      "package": "undici",
+      "from": "8.14.0",
+      "to": "8.14.1",
+      "exports": 58,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 58,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 19,
+        "no_path": 39,
         "unchanged": 0,
         "cannot_read": 0
       }
@@ -3723,6 +3745,28 @@
       }
     },
     {
+      "package": "vite",
+      "from": "8.4.3",
+      "to": "8.4.4",
+      "exports": 60,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 60,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 47,
+        "no_path": 13,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
       "package": "ansi-regex",
       "from": "6.5.0",
       "to": "6.6.0",
@@ -5549,6 +5593,28 @@
       }
     },
     {
+      "package": "undici",
+      "from": "8.13.1",
+      "to": "8.14.0",
+      "exports": 58,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 58,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 19,
+        "no_path": 39,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
       "package": "react",
       "from": "19.3.0",
       "to": "19.3.1",
@@ -6055,6 +6121,28 @@
       }
     },
     {
+      "package": "vite",
+      "from": "8.4.4",
+      "to": "8.4.5",
+      "exports": 60,
+      "counts": {
+        "broken_import": 0,
+        "reaches": 60,
+        "may_reach": 0,
+        "no_path": 0,
+        "unchanged": 0,
+        "cannot_read": 0
+      },
+      "baseline": {
+        "broken_import": 0,
+        "reaches": 0,
+        "may_reach": 46,
+        "no_path": 14,
+        "unchanged": 0,
+        "cannot_read": 0
+      }
+    },
+    {
       "package": "strip-ansi",
       "from": "7.1.0",
       "to": "7.1.2",
@@ -6227,10 +6315,6 @@
       "why": "cannot_read: minified dist/esm/index.min.js"
     },
     {
-      "package": "undici 8.14.0 to 8.14.1",
-      "why": "cannot_read: out_of_time"
-    },
-    {
       "package": "isexe 3.1.3 to 3.1.4",
       "why": "cannot_read: minified dist/esm/index.min.js"
     },
@@ -6245,10 +6329,6 @@
     {
       "package": "ajv-formats 3.0.0 to 3.0.1",
       "why": "cannot_read: no_entry ajv-formats"
-    },
-    {
-      "package": "vite 8.4.3 to 8.4.4",
-      "why": "cannot_read: out_of_time"
     },
     {
       "package": "math-intrinsics 1.0.0 to 1.1.0",
@@ -6277,14 +6357,6 @@
     {
       "package": "glob 15.0.8 to 15.0.9",
       "why": "cannot_read: minified dist/esm/index.min.js"
-    },
-    {
-      "package": "undici 8.13.1 to 8.14.0",
-      "why": "cannot_read: out_of_time"
-    },
-    {
-      "package": "vite 8.4.4 to 8.4.5",
-      "why": "cannot_read: out_of_time"
     }
   ]
 }

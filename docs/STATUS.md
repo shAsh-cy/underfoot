@@ -11,32 +11,32 @@ What is done, what was measured and what was missed. Updated at every step, so t
 | Integration            | 23:52       | Done at 23:11 |
 | Docs, at the same time | 00:37       | Done at 00:05 |
 | One review round       | 01:22       | Reviewed until 23:15, fixes done at 00:03 |
-| Push                   | 01:37       | Ready at 00:12 |
-| Green and live         | 02:37       | Follows the push |
+| Push                   | 01:37       | Done at 00:13 |
+| Green and live         | 02:37       | Done at 00:16 |
 
 ## Decision point: the tool shows the path, it does not say what to skip
 
-The target was that at least 25 percent of exports end in `no_path` or `unchanged`. Two samples of 60 release pairs gave 14 and 16 percent, so the site and the README lead with showing the path. The whole list of 300 pairs came later and gives a little more than the target, as the table below says. The lead stays as it is: the share depends on which packages are in it, and finding no path is no proof.
+The target was that at least 25 percent of exports end in `no_path` or `unchanged`. Two samples of 60 release pairs gave 14 and 16 percent, so the site and the README lead with showing the path. The whole list of 300 pairs gives a little less than the target, as the table below says. On a slower machine undici and vite ran out of time, and without them the share was over the target. So the share depends on which packages are in it, and finding no path is no proof.
 
 ## Measured
 
 <!-- numbers: summary -->
 | What was measured | Result |
 | --- | --- |
-| Small packages built with one known change | 825 of 852 answers right |
+| Small packages built with one known change | 827 of 852 answers right |
 | Published releases, with the expected result written down first | 22 of 24 as expected |
 | Functions that ran in 48 real packages, and that the graph reaches | 5,042 of 5,498, or 91.7% |
 | The same, counting only functions that ran because the script called something | 4,292 of 4,441, or 96.6% |
-| Exports of 281 release pairs (of 300 in the list) with no path found, or unchanged | 26.7% of 2,531 |
+| Exports of 285 release pairs (of 300 in the list) with no path found, or unchanged | 24.4% of 2,767 |
 <!-- end -->
 
 <!-- numbers: sizes -->
 | What | Size | Target | Met |
 | --- | --- | --- | --- |
-| action | 590.5 KB | 400.0 KB | No. The parser alone is 243 KB after minifying, without the part for Flow types that we leave out. The rest is our engine. |
+| action | 591.8 KB | 400.0 KB | No. The parser alone is 243 KB after minifying, without the part for Flow types that we leave out. The rest is our engine. |
 | fonts | 35.6 KB | 110.0 KB | Yes |
 | physics | 15.5 KB gzip | 30.0 KB | Yes |
-| engine | 158.1 KB gzip | 110.0 KB | No. It holds the same parser. It loads in the background and does not hold up the page. |
+| engine | 158.5 KB gzip | 110.0 KB | No. It holds the same parser. It loads in the background and does not hold up the page. |
 | first load | 27.7 KB gzip | 30.0 KB | Yes |
 <!-- end -->
 
@@ -44,7 +44,7 @@ The target was that at least 25 percent of exports end in `no_path` or `unchange
 | --- | --- |
 | Every planted and every real release as expected | The cases that are still wrong are in `bench/known-failures.json` with the cause, and in [LIMITS.md](LIMITS.md) |
 | T2 recall of 95 percent | Met for functions that ran because the script called something. Missed for all functions, and published as missed. The causes are in [LIMITS.md](LIMITS.md) |
-| 25 percent of exports quiet | Met on the whole list, missed in two samples before. The project leads with the path all the same |
+| 25 percent of exports quiet | Missed by a little on the whole list, and by more in two samples before. The project leads with the path |
 | Action under 400 KB | Missed. The parser and the engine are both larger than planned |
 | Analysis in three times the time of the parser | Missed. The median is in [PERFORMANCE.md](PERFORMANCE.md) |
 | Engine for the site under 110 KB gzip | Missed. It loads in a worker after the page, so the page does not wait for it |
@@ -58,7 +58,7 @@ The target was that at least 25 percent of exports end in `no_path` or `unchange
 
 ## Which parts of `make full` ran
 
-`make full` did not run in one go. Its parts ran on their own, all on the final state of the code: `make check` in a fresh clone, all browser tests, the reality check, and the yield of the 300 release pairs. The fuzz tests ran with 5,000 rounds each. The speed was measured on a machine that was busy with other work.
+`make full` did not run in one go. Its parts ran on their own, all on the final state of the code: `make check` in a fresh clone, all browser tests, the reality check, and the yield of the 300 release pairs. The fuzz tests ran with 5,000 rounds each. The yield and the speed are from the measurement workflow on a machine of GitHub.
 
 ## Neighbouring tools
 
@@ -116,3 +116,12 @@ Drift and breakcheck do not compare function bodies or walk a call graph inside 
 - 00:08 All browser tests pass on the merged state: 157, and 8 are skipped because they do not fit the screen size. The command line, the Action and the page give the same bytes for picomatch, lodash, semver and jsonwebtoken.
 - 00:12 `make check` passes in a fresh clone, in 3 minutes: 2,912 tests, T1 825 of 852, T3 22 of 24, no new failure and no listed one that is right now.
 - 00:13 The fuzz tests pass with 5,000 rounds. The first try stopped at the time limit of a normal test, so `make fuzz` has a longer one now.
+- 00:13 Pushed: 15 commits.
+- 00:16 CI passes on Node 22 and 24, and the site is live. Every page, the 404 page, the preview tags and semver 7.8.5 to 7.8.6 were checked on it. The command of the README and the steps of START_HERE work from GitHub.
+- 05:01 The measurement workflow ran on GitHub for the first time, and all of it passes. T2 is the same there. T4 compares 285 pairs, because undici and vite end in time. The answers for the other 281 are the same, but nearly every export of undici and vite reaches a change. The share falls from 26.7 to 24.4 percent, under the target of 25. The published numbers are the ones from GitHub now.
+- 05:02 The analysis takes 3.9 times the processor time of the parser on that machine. The 4.8 from before came from a busy one.
+- 05:09 A second round of half an hour. Two more changes are seen now: other flags in `Object.defineProperty`, and static members in another order. T1 827 of 852, T3 22 of 24, 27 known failures.
+- 05:09 45 popular packages were tried with short programs. Nothing stopped with an error. Three sentences about changed names were untrue and are corrected. Two wrong paths, in fast-glob and in axios, are in ROADMAP.md.
+- 05:09 The site was opened in WebKit and Firefox for the first time. An iPhone would have zoomed into the code box, and Firefox drew a dark line along the hills. Both are fixed.
+- 05:09 The Action runs on the pull requests of this repository, and starts once for every push that changes it.
+- 05:13 The new checks add no noise: 158 release pairs give the same answers as before.

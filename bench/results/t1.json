@@ -1,17 +1,17 @@
 {
   "stamp": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "machine": "AMD Ryzen 7 7840HS w/ Radeon 780M Graphics, 6 logical cores, Linux 6.6.87.2-microsoft-standard-WSL2 x64",
     "node": "v26.14.0"
   },
   "total": {
     "name": "all",
     "cases": 852,
-    "correct": 825,
-    "missed": 9,
+    "correct": 827,
+    "missed": 7,
     "invented": 0,
     "precision": 1,
-    "recall": 0.9911
+    "recall": 0.9931
   },
   "byChange": [
     {
@@ -179,11 +179,11 @@
     {
       "name": "changes not seen",
       "cases": 74,
-      "correct": 65,
-      "missed": 9,
+      "correct": 67,
+      "missed": 7,
       "invented": 0,
       "precision": 1,
-      "recall": 0.8784
+      "recall": 0.9054
     },
     {
       "name": "found too certain",
@@ -253,11 +253,11 @@
     {
       "name": "written by hand",
       "cases": 378,
-      "correct": 369,
-      "missed": 9,
+      "correct": 371,
+      "missed": 7,
       "invented": 0,
       "precision": 1,
-      "recall": 0.976
+      "recall": 0.9813
     }
   ],
   "failures": [
@@ -350,15 +350,7 @@
       "why": "expected a path from any call site, got unchanged"
     },
     {
-      "id": "changes not seen: static members in another order that code lists",
-      "why": "expected a path from any call site, got unchanged"
-    },
-    {
       "id": "changes not seen: a setting that moves behind the file that reads it",
-      "why": "expected a path from any call site, got unchanged"
-    },
-    {
-      "id": "changes not seen: a member that is no longer listed",
       "why": "expected a path from any call site, got unchanged"
     },
     {
