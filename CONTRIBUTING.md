@@ -39,13 +39,15 @@ A new dependency needs a reason in `docs/decisions/`. Everything the command lin
 
 ## Commits
 
-A commit message states what works now. No co-author trailers and no tool credits. Run `git config core.hooksPath .githooks` once after cloning.
+A commit message states what works now. No co-author trailers and no tool credits.
+
+`make install` switches on two hooks. One refuses a message with a co-author line. The other stops a push that would publish an address that its owner keeps private. Commit under your own name and address: both hooks and `make check` allow it.
 
 ## Commands
 
 | Command           | What it does                                                                                                |
 | ----------------- | ----------------------------------------------------------------------------------------------------------- |
-| `make check-fast` | Types, lint, shape, text and unit tests, in under 30 seconds                                                |
+| `make check-fast` | Types, lint, shape, text and unit tests, in one to four minutes                                             |
 | `make check`      | Also coverage, planted pairs, real releases, duplication, sizes, the site build, accessibility and identity |
 | `make full`       | Also the reality check, the yield run, the browser tests on three viewports and the fuzz tests              |
 | `make site`       | Serves the site locally                                                                                     |
