@@ -158,6 +158,16 @@ a:hover {
     font-stretch: 72%;
   }
 }
+/* The font of the system cannot be narrowed, and it stands here until ours has come. */
+@media (max-width: 339.98px) {
+  .top,
+  .top nav {
+    gap: 8px;
+  }
+  .top nav a {
+    font-size: 0.875rem;
+  }
+}
 
 /* A thick lower edge makes it a block. It sinks under a press. */
 .button {

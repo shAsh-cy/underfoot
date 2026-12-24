@@ -23,6 +23,12 @@ const screen = (name: string, width: number, height: number, isPhone: boolean, t
   },
 });
 
+/**
+ * Two tests need Chromium. Only there can a test allow the clipboard, and WebKit counts a font twice
+ * that is asked for early.
+ */
+const NEEDS_CHROMIUM = /copies the workflow file|loads both fonts at once/;
+
 /** Firefox has no phone mode. There the phone is a narrow screen with touch. */
 const others = (['webkit', 'firefox'] as const).flatMap((browserName) => {
   const isWebkit = browserName === 'webkit';
@@ -30,8 +36,16 @@ const others = (['webkit', 'firefox'] as const).flatMap((browserName) => {
   const laptop = screen(`${browserName}-laptop`, 1366, 768, false, EVERYTHING);
   const phone = screen(`${browserName}-phone`, 390, 844, true, EVERYTHING);
   return [
-    { ...laptop, use: { ...laptop.use, browserName, launchOptions } },
-    { ...phone, use: { ...phone.use, browserName, launchOptions, isMobile: isWebkit } },
+    {
+      ...laptop,
+      grepInvert: NEEDS_CHROMIUM,
+      use: { ...laptop.use, browserName, launchOptions },
+    },
+    {
+      ...phone,
+      grepInvert: NEEDS_CHROMIUM,
+      use: { ...phone.use, browserName, launchOptions, isMobile: isWebkit },
+    },
   ];
 });
 

@@ -88,8 +88,10 @@ browser:
 	npx playwright test
 
 # The pages in WebKit and Firefox. Get them first: npx playwright install webkit firefox
+# `make browsers BROWSER=webkit` runs only one of them.
+BROWSER ?= *
 browsers:
-	UNDERFOOT_BROWSERS=all npx playwright test --project=webkit-* --project=firefox-* --timeout=60000
+	UNDERFOOT_BROWSERS=all npx playwright test --project="$(BROWSER)-*" --timeout=60000
 
 fuzz:
 	FUZZ_RUNS=5000 npx vitest run fuzz --testTimeout=300000

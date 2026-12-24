@@ -125,3 +125,4 @@ Drift and breakcheck do not compare function bodies or walk a call graph inside 
 - 05:09 The site was opened in WebKit and Firefox for the first time. An iPhone would have zoomed into the code box, and Firefox drew a dark line along the hills. Both are fixed.
 - 05:09 The Action runs on the pull requests of this repository, and starts once for every push that changes it.
 - 05:13 The new checks add no noise: 158 release pairs give the same answers as before.
+- 05:38 The page tests ran in WebKit in full, and in Firefox on the laptop screen. One fault was real: on a screen of 320 pixels the menu came too close to the edge until the fonts had loaded. It is fixed. The other failures came from two tests that need Chromium.

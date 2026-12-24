@@ -235,3 +235,15 @@ for (const [width, height] of SMALL) {
     expect.soft(await page.evaluate(layoutProblems), 'report').toEqual([]);
   });
 }
+
+test('fits the smallest phone when the fonts never come', async ({ page, isMobile }) => {
+  test.skip(isMobile, 'it chooses its own screens, so once is enough');
+  await page.route('**/*.woff2', (route) => route.abort());
+  await page.setViewportSize({ width: 320, height: 640 });
+  for (const path of PAGES) {
+    await page.goto(path);
+    await expect(page.getByText(REPORT.opening)).toBeHidden();
+    await settle(page);
+    expect.soft(await page.evaluate(layoutProblems), path).toEqual([]);
+  }
+});

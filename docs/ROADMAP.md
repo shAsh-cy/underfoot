@@ -15,7 +15,7 @@ What is not there yet, roughly in the order in which it would help.
 - **Deeper walks.** When the version range of a dependency changed, that dependency is compared too, one level deep. Changes further down are named, but not compared.
 - **New powers.** A list of what the new version can do that the old one could not: start programs, use the network, write files, read the environment, run a script on installation.
 - **A comparison with Drift and breakcheck** on the same releases, including the cases that they find and we do not.
-- **More browsers in every check.** `make browsers` runs the page tests in WebKit and Firefox. They are slow and were not run in full yet, and nobody has looked at the site on a real iPhone.
+- **More browsers in every check.** `make browsers` runs the page tests in WebKit and Firefox, but no workflow does it yet. Nobody has looked at the site on a real iPhone.
 - **A smaller bundle.** The parser is one module of about 240 KB, and our engine is larger than that. [PERFORMANCE.md](PERFORMANCE.md) has the sizes.
 
 ## Later
