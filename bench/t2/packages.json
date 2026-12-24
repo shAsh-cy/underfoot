@@ -1,0 +1,582 @@
+[
+  {
+    "name": "acorn",
+    "version": "8.19.2",
+    "integrity": "sha512-UlXz1bm+5jr58+6wbIbp2doUeFW8j+aQzLQjdP5o3jymYJ4GzQcYgqEKrMXG+4GSaQ3UB6pF6TmtxQwLmLq6gA==",
+    "script": "acorn.mjs",
+    "uses": ["Parser", "Parser.extend", "parse", "tokenizer", ".parse", ".body", ".type"]
+  },
+  {
+    "name": "ajv",
+    "version": "8.20.0",
+    "integrity": "sha512-Thbli+OlOj+iMPYFBVBfJ3OmCAnaSyNn4M1vz9T6Gka5Jt9ba/HIR56joy65tY6kx/FCF5VXNB819Y7/GUrBGA==",
+    "script": "ajv.cjs",
+    "uses": ["=", ".compile", ".errorsText", ".errors"]
+  },
+  {
+    "name": "bn.js",
+    "version": "5.2.5",
+    "integrity": "sha512-Vq886eXykuP5E6HcKSSStP3bJgrE6In5WKxVUvJ8XGpWWYs2xZHWqUwzCtGgEtBcxyd57KBFDPFoUfNzdaHCNg==",
+    "script": "bn.js.cjs",
+    "uses": [
+      "=",
+      ".add",
+      ".toString",
+      ".mul",
+      ".sub",
+      ".isNeg",
+      ".div",
+      ".toNumber",
+      ".mod",
+      ".pow",
+      ".bitLength",
+      "red",
+      ".toRed",
+      ".redInvm",
+      ".fromRed",
+      ".cmp",
+      ".shln",
+      ".toBuffer"
+    ]
+  },
+  {
+    "name": "chalk",
+    "version": "6.0.1",
+    "integrity": "sha512-/Ce6KNm3vIbWdMlNna6RVIZ/ICQxnJxCicet5LBKK9ZffBkqzDw0xh9EiKSljdRtiIQ1S1z4YgcscUUGzNCWrA==",
+    "script": "chalk.mjs",
+    "uses": [
+      "default",
+      "Chalk",
+      ".blue",
+      ".red",
+      ".bgRed",
+      ".bold",
+      ".hex",
+      ".underline",
+      ".rgb",
+      ".inverse",
+      ".green",
+      ".dim"
+    ]
+  },
+  {
+    "name": "commander",
+    "version": "15.1.0",
+    "integrity": "sha512-cgnQ88TRrWcC7pVq46RzJVRMktu3W2RcbnoidnfBsl1bmDCBwJS/udcIZpKoCrbAYYaCqsz1yZCVIgbIaU3ddQ==",
+    "script": "commander.cjs",
+    "uses": [
+      "Command",
+      "Option",
+      ".name",
+      ".description",
+      ".version",
+      ".command",
+      ".argument",
+      ".addOption",
+      ".default",
+      ".option",
+      ".action",
+      ".parse",
+      ".helpInformation"
+    ]
+  },
+  {
+    "name": "css-select",
+    "version": "7.0.0",
+    "integrity": "sha512-snmjEVXy+1LnwXdxhYvTMj1d9tOh4HxkA1YmoayVBeeyR2C14Pum7fcxJIm4SswYspVy866eYNwlH6xC3/VH5g==",
+    "script": "css-select.mjs",
+    "uses": ["is", "selectAll", "selectOne"]
+  },
+  {
+    "name": "date-fns",
+    "version": "4.4.0",
+    "integrity": "sha512-+1UMbeh68lH1SegH83CGWwpb6OHHbpSgr3+s5Eww5M4CAgswBpoWS0AjTOfEJ33HiYKz1hdj/KTFprzXHmq/6w==",
+    "script": "date-fns.mjs",
+    "uses": [
+      "addDays",
+      "compareAsc",
+      "differenceInMonths",
+      "format",
+      "formatDistance",
+      "parse",
+      "startOfWeek"
+    ]
+  },
+  {
+    "name": "decimal.js",
+    "version": "10.6.0",
+    "integrity": "sha512-YpgQiITW3JXGntzdUmyUR1V812Hn8T1YVXhCu+wO3OpS4eU9l4YdD3qjyiKdV6mvV29zapkMeD390UVEf2lkUg==",
+    "script": "decimal.js.mjs",
+    "uses": [
+      "Decimal",
+      "Decimal.sqrt",
+      "Decimal.sin",
+      ".plus",
+      ".equals",
+      ".times",
+      ".toString",
+      ".dividedBy",
+      ".toFixed",
+      ".pow",
+      ".toPrecision",
+      ".toNumber",
+      ".toHex",
+      ".ln"
+    ]
+  },
+  {
+    "name": "ejs",
+    "version": "7.0.2",
+    "integrity": "sha512-LcDSEP6Oclb9sTiSyG0MpG0RuKvLDRxCOOt+2sIk+kdk1rMkFU8SRnT0qaNt5zvU0LOV1YXXOvIoZL/sKwabvw==",
+    "script": "ejs.cjs",
+    "uses": ["render", "compile"]
+  },
+  {
+    "name": "eventemitter3",
+    "version": "5.0.4",
+    "integrity": "sha512-mlsTRyGaPBjPedk6Bvw+aqbsXDtoAyAzm5MO7JgU+yVRyMQ5O8bD4Kcci7BS85f93veegeCPkL8R4GLClnjLFw==",
+    "script": "eventemitter3.cjs",
+    "uses": [
+      "=",
+      ".on",
+      ".once",
+      ".emit",
+      ".listenerCount",
+      ".eventNames",
+      ".removeListener",
+      ".removeAllListeners"
+    ]
+  },
+  {
+    "name": "express",
+    "version": "5.3.0",
+    "integrity": "sha512-qCqy1xSoaugxOD4IVHb1ZWdkvCF2W3aE2okKouWj8VwJ+ztskSiXoBnCSJqfKT+cVPJhuJqe9YLbY425+Zh00g==",
+    "script": "express.cjs",
+    "uses": ["=", "json", "Router", ".use", ".get", ".json", ".params", ".type", ".send", ".query"]
+  },
+  {
+    "name": "fast-xml-parser",
+    "version": "5.12.1",
+    "integrity": "sha512-wR8dO/fx+z8C5exuem1e7BKOWvjsuzvjS/tvA/Xu3Z1zQqJGcXrPzXbcAiaMgp2KjreEROcTkmnnisrcmJ2hYQ==",
+    "script": "fast-xml-parser.cjs",
+    "uses": ["XMLBuilder", "XMLParser", "XMLValidator", "XMLValidator.validate", ".parse", ".build"]
+  },
+  {
+    "name": "handlebars",
+    "version": "4.7.10",
+    "integrity": "sha512-P5VJMVM7qgBn6vjXMw8WG9uVI+ncf2pi72j4de4yz5ZULLj2RGqLYaKOYGsgyrViQ0tePOVlN1tDCCXXtFqXKg==",
+    "script": "handlebars.cjs",
+    "uses": ["registerHelper", "registerPartial", "compile", "escapeExpression"]
+  },
+  {
+    "name": "htmlparser2",
+    "version": "12.0.0",
+    "integrity": "sha512-Tz7u1i95/g2x2jz81+x0FBVhBhY5aRTvD3tXXdFaljuNdzDLJ8UGNRrTcj2cgQvAg3iW/h77Fz15nLW0L0CrZw==",
+    "script": "htmlparser2.mjs",
+    "uses": [
+      "DomUtils.getElementById",
+      "DomUtils.textContent",
+      "Parser",
+      "parseDocument",
+      ".write",
+      ".end",
+      ".children"
+    ]
+  },
+  {
+    "name": "immer",
+    "version": "11.2.26",
+    "integrity": "sha512-NHZ1azJ8XTJY0eShnZuSFlvWY+jwtmpx1J69sXHssT9Fl9teTT1en/Majtd/2Ya6JlQwdlwBgKXECybMjgPdqw==",
+    "script": "immer.mjs",
+    "uses": ["createDraft", "enablePatches", "finishDraft", "produce", "produceWithPatches"]
+  },
+  {
+    "name": "immutable",
+    "version": "5.2.1",
+    "integrity": "sha512-CgXNM1BhKqpMjFHTyqQSk09OWqzHNJ/U4BdeBgXoBdR2DdgBdOSv131cO1/YMgzopqnka3B/i949UaMLEKUxOA==",
+    "script": "immutable.cjs",
+    "uses": [
+      "fromJS",
+      "List",
+      "Map",
+      "Record",
+      ".set",
+      ".get",
+      ".equals",
+      ".updateIn",
+      ".push",
+      ".toJS",
+      ".sort",
+      ".map",
+      ".filter",
+      ".toArray",
+      ".merge",
+      ".toString"
+    ]
+  },
+  {
+    "name": "js-yaml",
+    "version": "5.6.1",
+    "integrity": "sha512-4JvNA7WykflevZVCbqF7eXF6rlAf6MJnjaHtglP4ZL5IILblKtqDvlrQPoGZ9UayRXn+C8SRMCMj7YV7YJlPrw==",
+    "script": "js-yaml.mjs",
+    "uses": ["dump", "load"]
+  },
+  {
+    "name": "jsonwebtoken",
+    "version": "9.0.3",
+    "integrity": "sha512-MT/xP0CrubFRNLNKvxJ2BYfy53Zkm++5bX9dtuPbqAeQpTVe0MQTFhao8+Cp//EmJp244xt6Drw/GVEGCUj40g==",
+    "script": "jsonwebtoken.cjs",
+    "uses": ["sign", "verify", "decode", "JsonWebTokenError"]
+  },
+  {
+    "name": "lodash-es",
+    "version": "4.18.1",
+    "integrity": "sha512-J8xewKD/Gk22OZbhpOVSwcs60zhd95ESDwezOFuA3/099925PdHJ7OFHNTGtajL3AlZkykD32HykiMo+BIBI8A==",
+    "script": "lodash-es.mjs",
+    "uses": ["camelCase", "isEqual", "orderBy", "pick", "uniqBy"]
+  },
+  {
+    "name": "lodash",
+    "version": "4.18.1",
+    "integrity": "sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q==",
+    "script": "lodash.cjs",
+    "uses": [
+      "lodash/chunk =",
+      "lodash/debounce =",
+      ".cancel",
+      "lodash/get =",
+      "lodash/groupBy =",
+      "lodash/merge =",
+      "lodash/template ="
+    ]
+  },
+  {
+    "name": "luxon",
+    "version": "3.7.2",
+    "integrity": "sha512-vtEhXh/gNjI9Yg1u4jX/0YVPMvxzHuGgCm6tC5kZyb08yjGWGnqAjGJvcXbqQR2P3MyMEFnRbpcdFS6PBcLqew==",
+    "script": "luxon.mjs",
+    "uses": [
+      "DateTime.fromISO",
+      "DateTime.DATETIME_MED",
+      "DateTime.fromFormat",
+      "DateTime.local",
+      "Duration.fromObject",
+      "Interval.fromDateTimes",
+      ".toFormat",
+      ".plus",
+      ".startOf",
+      ".toISO",
+      ".setZone",
+      ".toLocaleString",
+      ".weekNumber",
+      ".shiftTo",
+      ".splitBy",
+      ".diff",
+      ".days"
+    ]
+  },
+  {
+    "name": "magic-string",
+    "version": "1.5.3",
+    "integrity": "sha512-0sEF9Kk18C0lziFk/Dkn8b3q4pCSNp19gNJeWY1FfjMFAjIgq/PgGCq9qzwoTRSVNRkR+lNG0lM7wnsncgmB1w==",
+    "script": "magic-string.mjs",
+    "uses": [
+      "default",
+      "Bundle",
+      ".update",
+      ".overwrite",
+      ".prepend",
+      ".append",
+      ".indent",
+      ".toString",
+      ".hasChanged",
+      ".generateMap",
+      ".addSource"
+    ]
+  },
+  {
+    "name": "markdown-it",
+    "version": "15.2.1",
+    "integrity": "sha512-PCYTS+RkUhupN3irJZ6xM2abuE0cBdG+Ppyxf+UTOd6t5m4zCS+iBcy2tkOSPmSxcpYRR7VvdIKP1HIf23GbrQ==",
+    "script": "markdown-it.mjs",
+    "uses": ["default", ".render", ".renderInline", ".parse"]
+  },
+  {
+    "name": "micromark",
+    "version": "4.0.3",
+    "integrity": "sha512-oGYfQzHSG5dOMovQcJ3fyTmZlWAWpi0XA0sJwJs+i6OT88o1+Jtw/8z0CmdowSLxGhhFK89rQ/oXph/wN02PNw==",
+    "script": "micromark.mjs",
+    "uses": ["micromark"]
+  },
+  {
+    "name": "micromatch",
+    "version": "4.0.8",
+    "integrity": "sha512-PXwfBhYu0hBCPw8Dn0E+WDYb7af3dSLVWKi3HGv84IdF4TyFoC0ysxFd0Goxw7nSv4T/PzEJQxsYsEiFCKo2BA==",
+    "script": "micromatch.cjs",
+    "uses": ["=", "isMatch", "not", "braces", "capture", "matchKeys"]
+  },
+  {
+    "name": "mime-types",
+    "version": "3.0.2",
+    "integrity": "sha512-Lbgzdk0h4juoQ9fCKXW4by0UJqj+nOOrI9MJ1sSj4nI8aI2eo1qmvQEie4VD1glsS250n15LsWsYtCugiStS5A==",
+    "script": "mime-types.cjs",
+    "uses": ["lookup", "contentType", "extension", "charset", "types", "extensions"]
+  },
+  {
+    "name": "minimist",
+    "version": "1.2.8",
+    "integrity": "sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA==",
+    "script": "minimist.cjs",
+    "uses": ["="]
+  },
+  {
+    "name": "moment",
+    "version": "2.31.0",
+    "integrity": "sha512-0acOTfMiWOheYS4eoWb80yYMb/JLvVv9SHbs2PehaDzfUG0Bw855SKyk0IKTnPGa5+U2bmi3W68l1+sGLX/pvw==",
+    "script": "moment.cjs",
+    "uses": [
+      "=",
+      "duration",
+      ".format",
+      ".isValid",
+      ".clone",
+      ".add",
+      ".subtract",
+      ".startOf",
+      ".toISOString",
+      ".humanize",
+      ".from",
+      ".isBefore",
+      ".diff"
+    ]
+  },
+  {
+    "name": "mustache",
+    "version": "4.2.0",
+    "integrity": "sha512-71ippSywq5Yb7/tVYyGbkBggbU8H3u5Rz56fH60jGFgr8uHwxs+aSKeqmluIVzM0m0kB7xQjKS6qPfd0b2ZoqQ==",
+    "script": "mustache.cjs",
+    "uses": ["render"]
+  },
+  {
+    "name": "object-inspect",
+    "version": "1.14.0",
+    "integrity": "sha512-IVgHNlp/jwQX271+Xzoq9LZNTWXxZK+cEOrGBOBxXNbn7fapnZ+Ts6TVMgNOuAezwG2wdtnMX97tTPK6VEnuOQ==",
+    "script": "object-inspect.cjs",
+    "uses": ["="]
+  },
+  {
+    "name": "p-queue",
+    "version": "10.0.0",
+    "integrity": "sha512-P2wrCri3bhGLPo3kX7qYVXbo/5GvaVATU0DpO24CbeT53Y4z35t8JUWku04ERpXHUYB5rPMi3TkWE3fmJgx5rA==",
+    "script": "p-queue.mjs",
+    "uses": ["default", ".addEventListener", ".size", ".pending", ".add", ".addAll", ".onIdle"]
+  },
+  {
+    "name": "path-to-regexp",
+    "version": "9.0.1",
+    "integrity": "sha512-chr6hUVY0v3a2i2VfLvSNuMYXG31fKOc/eTay7y1JqemLvtnHhCY7l6VoF83Q6OZOHajiEOD+P68nn5myU0R7g==",
+    "script": "path-to-regexp.cjs",
+    "uses": ["compile", "match", "parse", "pathToRegexp", "stringify", ".keys"]
+  },
+  {
+    "name": "picomatch",
+    "version": "4.0.7",
+    "integrity": "sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==",
+    "script": "picomatch.cjs",
+    "uses": ["=", "isMatch", "scan", "makeRe", "parse", ".glob", ".output"]
+  },
+  {
+    "name": "postcss-selector-parser",
+    "version": "7.2.1",
+    "integrity": "sha512-GwxlMgTTXwIom+ebC7an3k6RaJDwklRQQnfiXsLPGicu8FYV/k/+1/9YY2OU2+r938H2t4X0TDxoif+HP2rjzQ==",
+    "script": "postcss-selector-parser.cjs",
+    "uses": [
+      "=",
+      "id",
+      ".walkClasses",
+      ".replaceWith",
+      ".value",
+      ".processSync",
+      ".astSync",
+      ".walk",
+      ".type",
+      ".first",
+      ".nodes",
+      ".toString"
+    ]
+  },
+  {
+    "name": "postcss-value-parser",
+    "version": "4.2.0",
+    "integrity": "sha512-1NNCs6uurfkVbeXG4S8JFT9t19m45ICnif8zWLd5oPSZ50QnwMfK+H3jv408d4jw/7Bttv5axS5IiHoLaVNHeQ==",
+    "script": "postcss-value-parser.cjs",
+    "uses": ["=", "unit", "stringify", ".walk", ".toString", ".nodes"]
+  },
+  {
+    "name": "postcss",
+    "version": "8.5.35",
+    "integrity": "sha512-BcO2AITrmcLMT9E6ePMePF2b8zIO3bDQrwcojnCZFncJ0V5cdITS09TOST7mj1wm/lCCMPmwkYUX3kY5zdLifA==",
+    "script": "postcss.cjs",
+    "uses": ["=", "parse", ".process", ".css", ".warnings", ".walkRules", ".append", ".toString"]
+  },
+  {
+    "name": "qs",
+    "version": "6.17.2",
+    "integrity": "sha512-bvpC1/FAyCs9N4zOou5SfKHfyzEnDadNuspMmBKFU7enxU6Mx2DMtDhXavBs2G3SC1SpyDhJkOk5InIIMMEksw==",
+    "script": "qs.cjs",
+    "uses": ["parse", "stringify"]
+  },
+  {
+    "name": "query-string",
+    "version": "10.0.1",
+    "integrity": "sha512-DomU7H6OZqUL42OM7JgUAqeO6Mti6RkjukP0i2Q0Zq9n34QQoNiL+Whpzm/s3GXfCBkuXTFlvzczWMvhbeSdpw==",
+    "script": "query-string.mjs",
+    "uses": ["default.parse", "default.stringify", "default.parseUrl", "default.stringifyUrl"]
+  },
+  {
+    "name": "rxjs",
+    "version": "7.8.2",
+    "integrity": "sha512-dhKf903U/PQZY6boNNtAGdWbG85WAbjT/1xYoZIC7FAY0yWapOBQVsVrDl58W86//e1VpMNBtRV4MaXfdMySFA==",
+    "script": "rxjs.mjs",
+    "uses": [
+      "BehaviorSubject",
+      "combineLatest",
+      "from",
+      "interval",
+      "of",
+      "rxjs/operators catchError",
+      "rxjs/operators filter",
+      "rxjs/operators map",
+      "rxjs/operators mergeMap",
+      "rxjs/operators scan",
+      "rxjs/operators take",
+      "rxjs/operators toArray",
+      ".pipe",
+      ".subscribe",
+      ".next",
+      ".unsubscribe"
+    ]
+  },
+  {
+    "name": "semver",
+    "version": "7.8.6",
+    "integrity": "sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==",
+    "script": "semver.cjs",
+    "uses": [
+      "valid",
+      "satisfies",
+      "gt",
+      "inc",
+      "maxSatisfying",
+      "Range",
+      ".test",
+      ".intersects",
+      "coerce",
+      ".version",
+      "diff"
+    ]
+  },
+  {
+    "name": "superstruct",
+    "version": "2.0.2",
+    "integrity": "sha512-uV+TFRZdXsqXTL2pRvujROjdZQ4RAlBUS5BTh9IGm+jTqQntYThciG/qu57Gs69yjnVUSqdxF9YLmSnpupBW9A==",
+    "script": "superstruct.mjs",
+    "uses": [
+      "array",
+      "assert",
+      "create",
+      "defaulted",
+      "is",
+      "number",
+      "object",
+      "optional",
+      "size",
+      "string",
+      ".failures"
+    ]
+  },
+  {
+    "name": "uuid",
+    "version": "14.0.3",
+    "integrity": "sha512-Sc5u1VVln93y1Xnz4R+CunOZc7R9LUcTmhj7Rc7Eg3HVcf7rVn2FOoa812fe0W8p3jD7xeoGSYbfqCGGH2B6xw==",
+    "script": "uuid.mjs",
+    "uses": ["parse", "stringify", "v1", "v4", "v5", "v5.URL", "validate", "version"]
+  },
+  {
+    "name": "validator",
+    "version": "13.15.35",
+    "integrity": "sha512-TQ5pAGhd5whStmqWvYF4OjQROlmv9SMFVt37qoCBdqRffuuklWYQlCNnEs2ZaIBD1kZRNnikiZOS1eqgkar0iw==",
+    "script": "validator.cjs",
+    "uses": [
+      "isEmail",
+      "isURL",
+      "isUUID",
+      "isIP",
+      "escape",
+      "trim",
+      "toInt",
+      "isISO8601",
+      "isCreditCard"
+    ]
+  },
+  {
+    "name": "wrap-ansi",
+    "version": "11.0.0",
+    "integrity": "sha512-lhEX8rzE7NDwQTeWYNfmjkLjHboETVPTSwyILt8pJ6gYumUOGyTubEHoExHfM5tVd+WG34HYTeW2AGYdNdRkUQ==",
+    "script": "wrap-ansi.mjs",
+    "uses": ["default"]
+  },
+  {
+    "name": "xml2js",
+    "version": "0.6.2",
+    "integrity": "sha512-T4rieHaC1EXcES0Kxxj4JWgaUQHDk+qwHcYOCFHfiwKz7tOVPLq7Hjq9dM1WCMhylqMEfP7hMcOIChvotiZegA==",
+    "script": "xml2js.cjs",
+    "uses": ["Builder", "parseString", ".buildObject"]
+  },
+  {
+    "name": "yaml",
+    "version": "2.9.1",
+    "integrity": "sha512-3NxN8+78OdzbT7C/WjGsyfPAtJaN3FNDsWxv7Y7mcDsT/oOmgW8BpyQQFFBnvZE3j9Y2Sdz1ULFLezL7Eb2yFw==",
+    "script": "yaml.mjs",
+    "uses": ["parse", "parseDocument", "stringify", ".set", ".errors", ".toString"]
+  },
+  {
+    "name": "yargs-parser",
+    "version": "22.0.1",
+    "integrity": "sha512-gkUDz4TQOR0uDZku22nSnyeaCEpfoKlTKLGH1T5dpNU25rDX185GjC0y2xupfLAX0V+cxwjAoqREmh9XWqv5vQ==",
+    "script": "yargs-parser.mjs",
+    "uses": [
+      "default",
+      "default.detailed",
+      "default.camelCase",
+      "default.decamelize",
+      "default.looksLikeNumber",
+      ".argv",
+      ".aliases",
+      ".error"
+    ]
+  },
+  {
+    "name": "zod",
+    "version": "4.6.7",
+    "integrity": "sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==",
+    "script": "zod.mjs",
+    "uses": [
+      "object",
+      "string",
+      "number",
+      "union",
+      "array",
+      "enum",
+      ".min",
+      ".int",
+      ".optional",
+      ".parse",
+      ".safeParse",
+      ".success",
+      ".error",
+      ".issues",
+      ".transform"
+    ]
+  }
+]
