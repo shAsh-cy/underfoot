@@ -1,4 +1,4 @@
-import type { PairRequest } from '../acquire/contract.ts';
+import type { LockedVersions, PairRequest } from '../acquire/contract.ts';
 import type { PathAlias, SourceFile } from '../core/model.ts';
 import type { SkippedBump } from '../core/result.ts';
 
@@ -21,6 +21,13 @@ export type DiffLockfile = (
   before: string | null,
   after: string | null,
 ) => LockfileDiff;
+
+/** What the lockfile holds for one package, or a sentence that says why it was not read. */
+export type ReadLocked = (
+  path: string,
+  text: string,
+  name: string,
+) => { readonly versions: LockedVersions; readonly why: string | null };
 
 export interface Repository {
   readonly files: readonly SourceFile[];
