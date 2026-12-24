@@ -1,4 +1,4 @@
-import type { Manifest } from '../core/model.ts';
+import type { Manifest, PackageFiles } from '../core/model.ts';
 
 type Fields = Readonly<Record<string, unknown>>;
 
@@ -27,6 +27,18 @@ export function stringRecord(value: unknown): Record<string, string> {
   return record;
 }
 
+/** Conditions inside conditions. Real `exports` maps have two or three levels. */
+const MOST_LEVELS = 32;
+
+/** The map without what is nested too deep. Everybody who walks it calls itself for each level. */
+function shallow(value: unknown, level = 0): unknown {
+  if (typeof value !== 'object' || value === null) return value;
+  if (level > MOST_LEVELS) return null;
+  if (Array.isArray(value)) return value.map((one: unknown) => shallow(one, level + 1));
+  const inner = Object.entries(value).map(([key, one]) => [key, shallow(one, level + 1)]);
+  return Object.fromEntries(inner);
+}
+
 /** Reads `package.json`. Anything malformed becomes the empty value for its field. */
 export function readManifest(text: string, name: string, version: string): Manifest {
   const fields = parseFields(text);
@@ -36,9 +48,18 @@ export function readManifest(text: string, name: string, version: string): Manif
     main: textOrNull(fields.main),
     module: textOrNull(fields.module),
     type: fields.type === 'module' ? 'module' : 'commonjs',
-    exports: fields.exports ?? null,
+    exports: shallow(fields.exports) ?? null,
     types: textOrNull(fields.types) ?? textOrNull(fields.typings),
     dependencies: stringRecord(fields.dependencies),
     scripts: stringRecord(fields.scripts),
   };
+}
+
+/**
+ * Dependencies that an installation may leave out, with their ranges. npm moves them out of the
+ * plain dependencies. They are mostly binaries for one platform.
+ */
+export function optionalNames({ files }: PackageFiles): ReadonlyMap<string, string> {
+  const fields = parseFields(files.get('package.json') ?? '');
+  return new Map(Object.entries(stringRecord(fields.optionalDependencies)));
 }

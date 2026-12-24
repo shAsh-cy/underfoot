@@ -71,6 +71,15 @@ describe('unpack', () => {
     });
   });
 
+  it('tells whether two files that are no scripts are the same', async () => {
+    const digestOf = async (text: string): Promise<string | undefined> => {
+      const bytes = tarball([{ path: 'package/page.html', text }]);
+      return (await unpack('sample', '1.0.0', bytes, LIMITS)).digests?.get('page.html');
+    };
+    expect(await digestOf('one')).toBe(await digestOf('one'));
+    expect(await digestOf('one')).not.toBe(await digestOf('two'));
+  });
+
   it('sets a script over the size limit aside', async () => {
     const bytes = tarball([{ path: 'package/a.js', text: 'x'.repeat(100) }]);
     const files = await unpack('sample', '1.0.0', bytes, { ...LIMITS, parsedFileBytes: 10 });

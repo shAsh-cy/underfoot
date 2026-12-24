@@ -1,105 +1,88 @@
 import type { Limits } from '../product.ts';
 import { AcquireError } from './error.ts';
+import { createClaims, safePath } from './paths.ts';
+import { MOST_META_BYTES, type PaxFields, readPax } from './pax.ts';
+import { BLOCK, readHeader, type TarHeader, textOf } from './tar-header.ts';
 
 export interface TarEntry {
   readonly path: string;
   readonly bytes: Uint8Array;
 }
 
-const BLOCK = 512;
-const decoder = new TextDecoder();
-
-function textField(header: Uint8Array, offset: number, length: number): string {
-  const field = header.subarray(offset, offset + length);
-  const end = field.indexOf(0);
-  return decoder.decode(end === -1 ? field : field.subarray(0, end));
-}
-
-function sizeField(header: Uint8Array): number {
-  const text = textField(header, 124, 12).trim();
-  if (!/^[0-7]*$/.test(text)) throw new AcquireError('archive', 'size field');
-  return text === '' ? 0 : Number.parseInt(text, 8);
-}
-
-/** The path of a pax record, or null when the record does not set one. */
-function paxPath(body: Uint8Array): string | null {
-  let offset = 0;
-  let path: string | null = null;
-  while (offset < body.length) {
-    const space = body.indexOf(32, offset);
-    const length = Number(decoder.decode(body.subarray(offset, space)));
-    if (space === -1 || !Number.isInteger(length) || length <= 0) break;
-    const record = decoder.decode(body.subarray(space + 1, offset + length - 1));
-    if (record.startsWith('path=')) path = record.slice(5);
-    offset += length;
-  }
-  return path;
-}
-
-/** Relative path without the first folder. Throws on anything that could leave the package. */
-export function safePath(raw: string): string {
-  if (raw.startsWith('/') || raw.includes('\\') || raw.includes('\0')) {
-    throw new AcquireError('archive', raw);
-  }
-  const parts = raw.split('/').filter((part) => part !== '' && part !== '.');
-  if (parts.includes('..')) throw new AcquireError('archive', raw);
-  return parts.slice(1).join('/');
-}
-
-interface Record {
-  readonly type: string;
-  readonly name: string;
+interface TarRecord extends TarHeader {
   readonly body: Uint8Array;
 }
 
+const NOTHING: PaxFields = { path: null, size: null };
+const META_TYPES = new Set(['x', 'g', 'L']);
+
+const broken = (what: string): AcquireError => new AcquireError('archive', what);
+
 /** Splits the archive into headers and bodies without interpreting them. */
-function* records(archive: Uint8Array): Generator<Record> {
+function* records(archive: Uint8Array): Generator<TarRecord> {
   let offset = 0;
   while (offset + BLOCK <= archive.length && archive[offset] !== 0) {
-    const header = archive.subarray(offset, offset + BLOCK);
-    const size = sizeField(header);
-    const body = archive.subarray(offset + BLOCK, offset + BLOCK + size);
-    if (body.length !== size) throw new AcquireError('archive', 'truncated');
-    const prefix = textField(header, 345, 155);
-    const name = textField(header, 0, 100);
-    yield {
-      type: String.fromCharCode(header[156] ?? 0),
-      name: prefix === '' ? name : `${prefix}/${name}`,
-      body,
-    };
-    offset += BLOCK + Math.ceil(size / BLOCK) * BLOCK;
+    const header = readHeader(archive.subarray(offset, offset + BLOCK));
+    const start = offset + BLOCK;
+    if (header.size > archive.length - start) throw broken('truncated');
+    yield { ...header, body: archive.subarray(start, start + header.size) };
+    offset = start + Math.ceil(header.size / BLOCK) * BLOCK;
   }
+  // Some installers stop at the first empty block, some at the second and some never.
+  if (archive.subarray(offset).some((byte) => byte !== 0)) throw broken('data after the end');
 }
 
-const FILE_TYPES = new Set(['0', '\0']);
-const IGNORED_TYPES = new Set(['5', 'g']);
-
-/** The path that a record gives to the next file, or null when it gives none. */
-function nextPath({ type, body }: Record): string | null {
-  if (type === 'x') return paxPath(body);
-  return type === 'L' ? decoder.decode(body).replace(/\0+$/, '') : null;
+/** A long name without the NULs behind it. A pattern would start again at every NUL inside it. */
+function longName(body: Uint8Array): string {
+  let end = body.length;
+  while (body[end - 1] === 0) end -= 1;
+  return textOf(body.subarray(0, end));
 }
 
-/** Records a path once. A second file with the same path is an attack, not a mistake. */
-function claim(seen: Set<string>, path: string, limits: Limits): void {
-  if (seen.has(path)) throw new AcquireError('archive', `duplicate ${path}`);
-  seen.add(path);
-  if (seen.size > limits.files) throw new AcquireError('over_limit', 'files');
+/** What an extended header says about the next file. */
+function readMeta({ type, body }: TarRecord): PaxFields {
+  if (body.length > MOST_META_BYTES) throw broken('extended header');
+  if (type === 'L') return { path: longName(body), size: null };
+  const fields = readPax(body);
+  if (type === 'x') return fields;
+  if (fields.path !== null || fields.size !== null) throw broken('global header');
+  return NOTHING;
 }
 
-/** Reads the regular files of an unpacked npm tarball. */
+function combine(first: PaxFields, second: PaxFields): PaxFields {
+  if (first.path !== null && second.path !== null) throw broken('two long names');
+  return { path: first.path ?? second.path, size: first.size ?? second.size };
+}
+
+/** Size and place of one file or folder, after its extended header. */
+function placeOf(record: TarRecord, meta: PaxFields): { path: string; isFolder: boolean } {
+  if (record.type !== '0' && record.type !== '5') throw broken(`type ${record.type}`);
+  if (meta.size !== null && meta.size !== record.size) throw broken('two sizes');
+  const raw = meta.path ?? record.name;
+  const isFolder = record.type === '5' || raw.endsWith('/');
+  if (isFolder && record.size !== 0) throw broken('folder with content');
+  return { path: safePath(raw), isFolder };
+}
+
+/**
+ * Reads the regular files of an unpacked npm tarball. An archive that two installers could read
+ * in two ways is refused as a whole: then nobody can know which files the user would run.
+ */
 export function* readTar(archive: Uint8Array, limits: Limits): Generator<TarEntry> {
-  const seen = new Set<string>();
-  let longPath: string | null = null;
+  const claims = createClaims(limits);
+  let meta = NOTHING;
   for (const record of records(archive)) {
-    if (record.type === 'x' || record.type === 'L') longPath = nextPath(record) ?? longPath;
-    else if (FILE_TYPES.has(record.type)) {
-      const path = safePath(longPath ?? record.name);
-      longPath = null;
-      claim(seen, path, limits);
-      yield { path, bytes: record.body };
-    } else if (!IGNORED_TYPES.has(record.type)) {
-      throw new AcquireError('archive', `type ${record.type}`);
+    if (META_TYPES.has(record.type)) {
+      meta = combine(meta, readMeta(record));
+      continue;
     }
+    const { path, isFolder } = placeOf(record, meta);
+    meta = NOTHING;
+    if (isFolder) {
+      claims.folder(path);
+      continue;
+    }
+    claims.file(path);
+    yield { path, bytes: record.body };
   }
 }

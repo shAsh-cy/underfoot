@@ -1,5 +1,5 @@
 import type { PackageFiles } from '../core/model.ts';
-import { type Limits, REGISTRY_ORIGIN } from '../product.ts';
+import { LIMITS, type Limits, REGISTRY_ORIGIN } from '../product.ts';
 import type {
   Bytes,
   FetchLike,
@@ -10,49 +10,29 @@ import type {
   VersionEntry,
 } from './contract.ts';
 import { AcquireError } from './error.ts';
+import { acceptedHashes, hashOf } from './integrity.ts';
 import { stringRecord } from './manifest.ts';
+import { isPackageName } from './names.ts';
+import { downloadBytes, type Transport, untilAborted } from './request.ts';
 import { unpack } from './unpack.ts';
 
-const PACKAGE_NAME = /^(?:@[a-z0-9~-][a-z0-9._~-]*\/)?[A-Za-z0-9~-][A-Za-z0-9._~-]*$/;
 const ABBREVIATED = 'application/vnd.npm.install-v1+json';
 
 export interface RegistryParts {
   readonly fetch: FetchLike;
   readonly cache: TarballCache | null;
   readonly limits: Limits;
+  /** Pause between two tries. Only tests set it. */
+  readonly wait?: Transport['wait'];
+  readonly timeoutMs?: number;
 }
 
-async function request(
-  { fetch }: RegistryParts,
-  url: string,
-  headers: Readonly<Record<string, string>>,
-  signal: AbortSignal | undefined,
-): Promise<Response> {
-  try {
-    const base = { headers, redirect: 'error', credentials: 'omit' } as const;
-    return await fetch(url, signal === undefined ? base : { ...base, signal });
-  } catch {
-    throw new AcquireError(signal?.aborted === true ? 'cancelled' : 'offline', url);
-  }
-}
+type Parts = Transport & Pick<RegistryParts, 'cache' | 'limits'>;
 
-/** Reads a body and stops at the limit, whatever `content-length` claims. */
-async function readBody(response: Response, limit: number, subject: string): Promise<Bytes> {
-  const chunks: Bytes[] = [];
-  let total = 0;
-  const reader = response.body?.getReader();
-  while (reader !== undefined) {
-    const { done, value } = await reader.read();
-    if (done) break;
-    total += value.length;
-    if (total > limit) {
-      await reader.cancel();
-      throw new AcquireError('over_limit', subject);
-    }
-    chunks.push(value);
-  }
-  return new Uint8Array(await new Blob(chunks).arrayBuffer());
-}
+const sleep: Transport['wait'] = (milliseconds) =>
+  new Promise((resolve) => {
+    setTimeout(resolve, milliseconds);
+  });
 
 function readEntry(version: string, value: unknown): VersionEntry | null {
   const fields = value as { dist?: Record<string, unknown>; dependencies?: unknown } | null;
@@ -82,65 +62,95 @@ function readIndex(name: string, body: Bytes): PackageIndex {
 }
 
 async function fetchIndex(
-  parts: RegistryParts,
+  parts: Parts,
   name: string,
   signal: AbortSignal | undefined,
 ): Promise<PackageIndex> {
-  if (!PACKAGE_NAME.test(name)) throw new AcquireError('bad_name', name);
-  const url = `${REGISTRY_ORIGIN}/${name.replace('/', '%2f')}`;
-  const response = await request(parts, url, { accept: ABBREVIATED }, signal);
-  if (response.status === 404) throw new AcquireError('unknown_package', name);
-  if (!response.ok) throw new AcquireError('registry', String(response.status));
+  if (!isPackageName(name)) throw new AcquireError('bad_name', name);
+  const body = await downloadBytes(parts, {
+    url: `${REGISTRY_ORIGIN}/${name.replace('/', '%2f')}`,
+    headers: { accept: ABBREVIATED },
+    mostBytes: parts.limits.metadataBytes,
+    subject: name,
+    signal,
+  }).catch((error: unknown) => {
+    const missing = error instanceof AcquireError && error.subject === '404';
+    throw missing ? new AcquireError('unknown_package', name) : error;
+  });
   try {
-    return readIndex(name, await readBody(response, parts.limits.metadataBytes, name));
-  } catch (error) {
-    throw error instanceof AcquireError ? error : new AcquireError('registry', name);
+    return readIndex(name, body);
+  } catch {
+    throw new AcquireError('registry', name);
   }
 }
 
-/** Verifies a SHA-512 subresource integrity value. */
-export async function verify(bytes: Bytes, integrity: string): Promise<boolean> {
-  const digest = await crypto.subtle.digest('SHA-512', bytes);
-  const actual = `sha512-${btoa(String.fromCharCode(...new Uint8Array(digest)))}`;
-  return integrity.split(/\s+/).includes(actual);
+async function fromCache(parts: Parts, hashes: readonly string[]): Promise<Bytes | null> {
+  for (const hash of hashes) {
+    const bytes = (await parts.cache?.get(hash)) ?? null;
+    if (bytes !== null && (await hashOf(bytes)) === hash) return bytes;
+  }
+  return null;
 }
 
 async function fetchTarball(
-  parts: RegistryParts,
-  entry: VersionEntry,
-  integrity: string,
+  parts: Parts,
+  { tarball }: VersionEntry,
+  hashes: readonly string[],
   signal: AbortSignal | undefined,
 ): Promise<Bytes> {
-  const cached = await parts.cache?.get(integrity);
-  if (cached && (await verify(cached, integrity))) return cached;
-  if (!entry.tarball.startsWith(`${REGISTRY_ORIGIN}/`)) {
-    throw new AcquireError('registry', entry.tarball);
-  }
-  const response = await request(parts, entry.tarball, {}, signal);
-  if (!response.ok) throw new AcquireError('registry', String(response.status));
-  const bytes = await readBody(response, parts.limits.compressedBytes, 'compressed');
-  if (!(await verify(bytes, integrity))) throw new AcquireError('integrity', entry.tarball);
-  await parts.cache?.put(integrity, bytes);
+  const cached = await untilAborted(fromCache(parts, hashes), signal);
+  if (cached !== null) return cached;
+  if (!tarball.startsWith(`${REGISTRY_ORIGIN}/`)) throw new AcquireError('registry', tarball);
+  const bytes = await downloadBytes(parts, {
+    url: tarball,
+    headers: {},
+    mostBytes: parts.limits.compressedBytes,
+    subject: 'compressed',
+    signal,
+  });
+  const hash = await hashOf(bytes);
+  if (!hashes.includes(hash)) throw new AcquireError('integrity', tarball);
+  await parts.cache?.put(hash, bytes);
   return bytes;
 }
 
-export function createRegistry(parts: RegistryParts): Registry {
-  const indexes = new Map<string, Promise<PackageIndex>>();
-  const index = (name: string, signal?: AbortSignal): Promise<PackageIndex> => {
-    const known = indexes.get(name);
-    if (known !== undefined) return known;
+/**
+ * Remembers each index. Two callers share one request. When the one who started it gives up,
+ * the other starts again instead of failing with it.
+ */
+function createIndexes(parts: Parts): Registry['index'] {
+  const known = new Map<string, Promise<PackageIndex>>();
+  const start = (name: string, signal: AbortSignal | undefined): Promise<PackageIndex> => {
     const pending = fetchIndex(parts, name, signal);
-    indexes.set(name, pending);
-    pending.catch(() => indexes.delete(name));
+    known.set(name, pending);
+    pending.catch(() => known.delete(name));
     return pending;
   };
+  const index = async (name: string, signal?: AbortSignal): Promise<PackageIndex> => {
+    const shared = known.get(name);
+    if (shared === undefined) return start(name, signal);
+    try {
+      return await untilAborted(shared, signal);
+    } catch (error) {
+      const others = error instanceof AcquireError && error.code === 'cancelled';
+      if (others && signal?.aborted !== true) return index(name, signal);
+      throw error;
+    }
+  };
+  return index;
+}
+
+/** Reads packages from the npm registry and from nowhere else. */
+export function createRegistry(given: RegistryParts): Registry {
+  const parts: Parts = { wait: sleep, timeoutMs: LIMITS.requestMs, ...given };
+  const index = createIndexes(parts);
   const load = async (wanted: LoadRequest): Promise<PackageFiles> => {
     const { name, version, signal } = wanted;
     const entry = (await index(name, signal)).versions.get(version);
     if (entry === undefined) throw new AcquireError('unknown_version', `${name}@${version}`);
-    const integrity = wanted.integrity ?? entry.integrity;
-    if (integrity === null) throw new AcquireError('integrity', `${name}@${version}`);
-    const tarball = await fetchTarball(parts, entry, integrity, signal);
+    const hashes = acceptedHashes(wanted.integrity, entry.integrity);
+    if (hashes.length === 0) throw new AcquireError('integrity', `${name}@${version}`);
+    const tarball = await fetchTarball(parts, entry, hashes, signal);
     return unpack(name, version, tarball, parts.limits);
   };
   return { index, load };

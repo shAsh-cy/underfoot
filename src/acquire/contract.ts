@@ -66,6 +66,15 @@ export interface DependencyPin {
   readonly toIntegrity: string | null;
 }
 
+/** One version that a lockfile holds, with the hash of its content. */
+export interface LockedVersion {
+  readonly version: string;
+  readonly integrity: string | null;
+}
+
+/** What a lockfile holds for the dependencies of one package, by name. */
+export type LockedVersions = ReadonlyMap<string, LockedVersion>;
+
 export interface PairRequest {
   readonly name: string;
   readonly from: string;
@@ -74,9 +83,14 @@ export interface PairRequest {
   readonly toIntegrity: string | null;
   /**
    * Pins for direct dependencies. Null when there is no lockfile: then each changed range is
-   * resolved to the highest published version that satisfies it.
+   * resolved to the version that npm would install (docs/decisions/0022-version-choice.md).
    */
   readonly pins: readonly DependencyPin[] | null;
+  /**
+   * What is installed today. It only counts without pins, and only where it fits the range of a
+   * side, because an update keeps such a version.
+   */
+  readonly locked?: LockedVersions;
   readonly signal?: AbortSignal;
 }
 
