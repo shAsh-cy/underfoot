@@ -22,17 +22,22 @@ export function changedThings(units: readonly ChangedUnit[]): string {
 const RESOLUTION: ReadonlyMap<ChangeKind, string> = new Map<ChangeKind, string>([
   ['now_resolves', 'now defined'],
   ['no_longer_resolves', 'no longer defined'],
-  ['resolves_elsewhere', 'now defined in another place'],
+  ['resolves_elsewhere', 'different now'],
 ]);
 
-/** Same code around a name that means something else now. */
+/**
+ * Same code, but a name in it means something else now. The unit does not always use the name: a
+ * class can lose a method, and a file that the code reads can differ.
+ */
 function resolutionOf(unit: ChangedUnit): Phrase {
+  const what = RESOLUTION.get(unit.changes[0] ?? 'body') ?? 'different now';
+  const label = bareLabel(unit.label);
+  const [only, more] = unit.names;
+  if (only === label && more === undefined) return [code(only), ` is ${what}`];
+  const where = unit.kind === 'load' ? 'code that runs on import' : code(label);
+  if (only === undefined) return ['in ', where, ', a name is ', what];
   const names = unit.names.map((name) => [code(name)]);
-  const what = RESOLUTION.get(unit.changes[0] ?? 'body') ?? 'different';
-  const verb = plural(names.length, 'is', 'are');
-  const where = unit.kind === 'load' ? 'code that runs on import' : code(bareLabel(unit.label));
-  if (names.length === 0) return [where, ' uses a name that is ', what];
-  return [where, ' uses ', ...listed(names), `, which ${verb} ${what}`];
+  return ['in ', where, ', ', ...listed(names), ` ${plural(names.length, 'is', 'are')} ${what}`];
 }
 
 function unitPhrase(unit: ChangedUnit): Phrase {

@@ -133,20 +133,8 @@
   },
   {
     "measurement": "t1",
-    "id": "changes not seen: static members in another order that code lists",
-    "cause": "The order of members that are assigned to a class is not compared. Object literals and exports are.",
-    "problems": ["expected a path from any call site, got unchanged"]
-  },
-  {
-    "measurement": "t1",
     "id": "changes not seen: a setting that moves behind the file that reads it",
     "cause": "The place of a statement between two loaded files is only compared for plain imports, and not for a statement that also sets something.",
-    "problems": ["expected a path from any call site, got unchanged"]
-  },
-  {
-    "measurement": "t1",
-    "id": "changes not seen: a member that is no longer listed",
-    "cause": "The flags that Object.defineProperty gives a member (enumerable, writable, configurable) are not compared.",
     "problems": ["expected a path from any call site, got unchanged"]
   },
   {

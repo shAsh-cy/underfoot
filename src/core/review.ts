@@ -16,6 +16,7 @@ import { type FileUnit, isUnparsed } from './program.ts';
 import { compareReadFiles } from './readfiles.ts';
 import { compareClassNames } from './renamed.ts';
 import { Sameness, type Sides } from './same.ts';
+import { compareStatics } from './statics.ts';
 import { compareTables } from './tables.ts';
 import { declaredLater } from './undeclared.ts';
 
@@ -100,5 +101,6 @@ export function addTables(review: Review): void {
   const { whole } = after.charging;
   for (const one of compareTables(sides, sameness, whole)) add(review, one);
   for (const one of compareTaken(sides, whole)) add(review, one);
+  for (const one of compareStatics(sides, whole)) add(review, one);
   linkChanged(after);
 }

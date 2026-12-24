@@ -224,6 +224,8 @@ export interface Write {
   readonly isChosen?: boolean;
   /** A getter gives the value, so it is always the present one. */
   readonly isLive?: boolean;
+  /** The literal that `Object.defineProperty` got, with the flags of the member. */
+  readonly description?: AstNode | undefined;
 }
 
 /** All members of `source` become members of `target`, or `source` becomes its prototype. */

@@ -15,6 +15,8 @@ export interface Definition {
   readonly isChosen?: boolean;
   /** A getter gives the value, so it is always the present one. */
   readonly isLive?: boolean;
+  /** The literal that `Object.defineProperty` got, with the flags of the member. */
+  readonly description?: AstNode | undefined;
   /** The expression of the name, when the name is not written down as it is. */
   readonly key?: AstNode | null;
 }

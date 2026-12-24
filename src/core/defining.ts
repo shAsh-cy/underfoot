@@ -6,6 +6,8 @@ export interface DefinedMember {
   readonly key: AstNode | string | null;
   readonly value: AstNode;
   readonly accessor: 'get' | 'set' | null;
+  /** The literal `{ value: a, enumerable: true }` that says how the member behaves. */
+  readonly description?: AstNode;
 }
 
 export interface DefinedCopy {
@@ -43,8 +45,9 @@ function fromDescriptor(
     const value = nodeAt(property, 'value');
     const name = staticKey(property, 'key');
     if (value === null) return [];
-    if (name === 'value') return [{ target, key, value, accessor: null }];
-    return name === 'get' || name === 'set' ? [{ target, key, value, accessor: name }] : [];
+    const member = { target, key, value, description: descriptor };
+    if (name === 'value') return [{ ...member, accessor: null }];
+    return name === 'get' || name === 'set' ? [{ ...member, accessor: name }] : [];
   });
 }
 

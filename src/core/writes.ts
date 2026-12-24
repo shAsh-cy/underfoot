@@ -50,6 +50,7 @@ export function recordMember(
     readonly accessor: 'get' | 'set' | null;
     readonly isChosen?: boolean;
     readonly isLive?: boolean;
+    readonly description?: AstNode | undefined;
   },
   by: FileUnit,
   unit: FileUnit | null,

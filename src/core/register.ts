@@ -34,6 +34,7 @@ const definitionOf = (write: Write): Definition => ({
   key: typeof write.key === 'string' ? null : write.key,
   isChosen: write.isChosen ?? false,
   isLive: write.isLive ?? false,
+  description: write.description,
 });
 
 /** `helper = function () {}` without a declaration, which makes a global. */

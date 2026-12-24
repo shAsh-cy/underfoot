@@ -32,7 +32,7 @@ const makersIn = ({ world }: Linked): readonly FileUnit[] =>
   [...world.holders.values()].filter(isMaker).flatMap((holder) => unitOfMaker(holder) ?? []);
 
 /** Finds the class or function of a unit, also when nothing in this version asked for it. */
-function holders({ world }: Linked): (unit: FileUnit) => Holder | null {
+export function holders({ world }: Linked): (unit: FileUnit) => Holder | null {
   const classes = new Map([...world.classes].map(([node, { unit }]) => [unit, node]));
   return (unit) => {
     const node = unit.info?.node ?? classes.get(unit);

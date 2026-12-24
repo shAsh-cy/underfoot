@@ -94,11 +94,15 @@ Read 6 files with 41 functions in the new version.
       of({ kind, changes: ['no_longer_resolves'], names: ['a', 'b'] }),
       of({ kind: 'load', changes: ['resolves_elsewhere'], names: [] }),
       of({ kind: 'load', changes: ['body'] }),
+      of({ kind, changes: ['resolves_elsewhere'], names: ['locales/be.json'] }),
+      of({ kind, changes: ['resolves_elsewhere'], names: ['VERSION'] }),
     ]).toEqual([
-      '  VERSION uses Buffer, which is now defined, lodash.js:15',
-      '  VERSION uses a and b, which are no longer defined, lodash.js:15',
-      '  code that runs on import uses a name that is now defined in another place, lodash.js:15',
+      '  in VERSION, Buffer is now defined, lodash.js:15',
+      '  in VERSION, a and b are no longer defined, lodash.js:15',
+      '  in code that runs on import, a name is different now, lodash.js:15',
       '  code that runs on import, lodash.js:15',
+      '  in VERSION, locales/be.json is different now, lodash.js:15',
+      '  VERSION is different now, lodash.js:15',
     ]);
   });
 

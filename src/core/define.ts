@@ -253,7 +253,8 @@ function defineMember(builder: Builder, frame: Frame, member: DefinedMember): vo
   const live = liveValue(member);
   const value = live ?? member.value;
   const accessor = live === null ? member.accessor : null;
-  const kind = { isChosen: frame.isChosen, isLive: live !== null };
+  const { description } = member;
+  const kind = { isChosen: frame.isChosen, isLive: live !== null, description };
   const plain = { target: member.target, key, value, accessor, ...kind };
   const target = targetName(member.target) ?? '[value]';
   const suffix = member.accessor === 'set' ? '=' : '';

@@ -1,6 +1,7 @@
 import { type AstNode, nodeAt, nodesAt, staticKey } from './ast.ts';
 import { canonicalOf } from './canonical.ts';
 import { bodyChange, compareLinks, type Difference } from './compare.ts';
+import { hasOtherFlags } from './flags.ts';
 import { type Definition, type Holder, isHolder } from './holders.ts';
 import type { Linked } from './link.ts';
 import { namesOf } from './lost.ts';
@@ -121,7 +122,7 @@ function otherMember(table: Table): Place | null {
   for (const name of new Set(names)) {
     const old = membersOf(worlds[0], holders[0], name).definitions;
     const now = membersOf(worlds[1], holders[1], name).definitions;
-    if (isSameValue(table, old, now)) continue;
+    if (isSameValue(table, old, now) && !hasOtherFlags(old, now)) continue;
     const place = { before: old[0]?.value ?? null, after: now[0]?.value ?? null };
     return old.length === 0 || now.length === 0 ? place : { ...place, name };
   }
