@@ -1,0 +1,180 @@
+[
+  {
+    "measurement": "t1",
+    "id": "getter 1, ESM, direct",
+    "cause": "The label asks for a match by name. The engine knows the class of the object, so it says exact.",
+    "problems": ["expected may_reach, got reaches", "line 3: expected name, got exact"]
+  },
+  {
+    "measurement": "t1",
+    "id": "getter 1, CommonJS, direct",
+    "cause": "The label asks for a match by name. The engine knows the class of the object, so it says exact.",
+    "problems": ["expected may_reach, got reaches", "line 3: expected name, got exact"]
+  },
+  {
+    "measurement": "t1",
+    "id": "getter 1, TypeScript output, direct",
+    "cause": "The label asks for a match by name. The engine knows the class of the object, so it says exact.",
+    "problems": ["expected may_reach, got reaches", "line 3: expected name, got exact"]
+  },
+  {
+    "measurement": "t1",
+    "id": "getter 1, esbuild bundle, direct",
+    "cause": "The label asks for a match by name. The engine knows the class of the object, so it says exact.",
+    "problems": ["expected may_reach, got reaches", "line 3: expected name, got exact"]
+  },
+  {
+    "measurement": "t1",
+    "id": "getter 1, Rollup bundle, direct",
+    "cause": "The label asks for a match by name. The engine knows the class of the object, so it says exact.",
+    "problems": ["expected may_reach, got reaches", "line 3: expected name, got exact"]
+  },
+  {
+    "measurement": "t1",
+    "id": "getter 1, UMD, direct",
+    "cause": "The label asks for a match by name. The engine knows the class of the object, so it says exact.",
+    "problems": ["expected may_reach, got reaches", "line 3: expected name, got exact"]
+  },
+  {
+    "measurement": "t1",
+    "id": "class method 1, ESM, direct",
+    "cause": "The label asks for a match by name. The engine knows the class of the object, so it says exact.",
+    "problems": ["expected may_reach, got reaches", "line 3: expected name, got exact"]
+  },
+  {
+    "measurement": "t1",
+    "id": "class method 1, CommonJS, direct",
+    "cause": "The label asks for a match by name. The engine knows the class of the object, so it says exact.",
+    "problems": ["expected may_reach, got reaches", "line 3: expected name, got exact"]
+  },
+  {
+    "measurement": "t1",
+    "id": "class method 1, TypeScript output, direct",
+    "cause": "The label asks for a match by name. The engine knows the class of the object, so it says exact.",
+    "problems": ["expected may_reach, got reaches", "line 3: expected name, got exact"]
+  },
+  {
+    "measurement": "t1",
+    "id": "class method 1, esbuild bundle, direct",
+    "cause": "The label asks for a match by name. The engine knows the class of the object, so it says exact.",
+    "problems": ["expected may_reach, got reaches", "line 3: expected name, got exact"]
+  },
+  {
+    "measurement": "t1",
+    "id": "class method 1, Rollup bundle, direct",
+    "cause": "The label asks for a match by name. The engine knows the class of the object, so it says exact.",
+    "problems": ["expected may_reach, got reaches", "line 3: expected name, got exact"]
+  },
+  {
+    "measurement": "t1",
+    "id": "class method 1, UMD, direct",
+    "cause": "The label asks for a match by name. The engine knows the class of the object, so it says exact.",
+    "problems": ["expected may_reach, got reaches", "line 3: expected name, got exact"]
+  },
+  {
+    "measurement": "t1",
+    "id": "base class method 1, ESM, direct",
+    "cause": "The label asks for a match by name. The engine knows the class of the object, so it says exact.",
+    "problems": ["expected may_reach, got reaches", "line 3: expected name, got exact"]
+  },
+  {
+    "measurement": "t1",
+    "id": "base class method 1, CommonJS, direct",
+    "cause": "The label asks for a match by name. The engine knows the class of the object, so it says exact.",
+    "problems": ["expected may_reach, got reaches", "line 3: expected name, got exact"]
+  },
+  {
+    "measurement": "t1",
+    "id": "base class method 1, TypeScript output, direct",
+    "cause": "The label asks for a match by name. The engine knows the class of the object, so it says exact.",
+    "problems": ["expected may_reach, got reaches", "line 3: expected name, got exact"]
+  },
+  {
+    "measurement": "t1",
+    "id": "base class method 1, esbuild bundle, direct",
+    "cause": "The label asks for a match by name. The engine knows the class of the object, so it says exact.",
+    "problems": ["expected may_reach, got reaches", "line 3: expected name, got exact"]
+  },
+  {
+    "measurement": "t1",
+    "id": "base class method 1, Rollup bundle, direct",
+    "cause": "The label asks for a match by name. The engine knows the class of the object, so it says exact.",
+    "problems": ["expected may_reach, got reaches", "line 3: expected name, got exact"]
+  },
+  {
+    "measurement": "t1",
+    "id": "base class method 1, UMD, direct",
+    "cause": "The label asks for a match by name. The engine knows the class of the object, so it says exact.",
+    "problems": ["expected may_reach, got reaches", "line 3: expected name, got exact"]
+  },
+  {
+    "measurement": "t1",
+    "id": "changes not seen: a constant that moves behind the variable that it reads",
+    "cause": "The order of variables at the top of a file is not compared, so a constant that a call works out can move past a variable that the call reads.",
+    "problems": ["expected a path from any call site, got unchanged"]
+  },
+  {
+    "measurement": "t1",
+    "id": "changes not seen: an exported object that is frozen",
+    "cause": "Object.freeze on an object of the package counts as doing nothing, so adding it is not seen as a change.",
+    "problems": ["expected a path from any call site, got unchanged"]
+  },
+  {
+    "measurement": "t1",
+    "id": "changes not seen: strict mode that makes a write to a frozen object fail",
+    "cause": "Strict mode only counts for functions that ask what this is or fill a name without a declaration. Whether a write goes to a frozen object is not known.",
+    "problems": ["expected a path from any call site, got unchanged"]
+  },
+  {
+    "measurement": "t1",
+    "id": "changes not seen: a function with another name that is a key by its name",
+    "cause": "A new name of a function only counts when the package reads constructor.name or new.target.name. The name of a plain function cannot be told from a field with that name.",
+    "problems": ["expected a path from any call site, got unchanged"]
+  },
+  {
+    "measurement": "t1",
+    "id": "changes not seen: static members in another order that code lists",
+    "cause": "The order of members that are assigned to a class is not compared. Object literals and exports are.",
+    "problems": ["expected a path from any call site, got unchanged"]
+  },
+  {
+    "measurement": "t1",
+    "id": "changes not seen: a setting that moves behind the file that reads it",
+    "cause": "The place of a statement between two loaded files is only compared for plain imports, and not for a statement that also sets something.",
+    "problems": ["expected a path from any call site, got unchanged"]
+  },
+  {
+    "measurement": "t1",
+    "id": "changes not seen: a member that is no longer listed",
+    "cause": "The flags that Object.defineProperty gives a member (enumerable, writable, configurable) are not compared.",
+    "problems": ["expected a path from any call site, got unchanged"]
+  },
+  {
+    "measurement": "t1",
+    "id": "changes not seen: strict mode in an old constructor that is called without new",
+    "cause": "A function that writes to this looks like an old constructor. Counting strict mode for all of them would flag every rebuild that adds it, so it is left out.",
+    "problems": ["expected a path from any call site, got unchanged"]
+  },
+  {
+    "measurement": "t1",
+    "id": "changes not seen: a new file that only an unknown name loads",
+    "cause": "A file that is added or removed, and that only a name put together while the code runs can load, is not seen as a change. A file that differs is.",
+    "problems": ["expected a path from any call site, got unchanged"]
+  },
+  {
+    "measurement": "t3",
+    "id": "mime-all-extensions",
+    "cause": "The label asks for a match by name. The engine knows the class of the object, so it says exact.",
+    "problems": ["expected may_reach, got reaches", "line 2: expected name, got exact"]
+  },
+  {
+    "measurement": "t3",
+    "id": "commander-negative-number",
+    "cause": "The engine knows the class of the program, so it says exact where the label asks for a match by name. A member that is read by a computed name also matches one method by name, so one line too many may reach the change.",
+    "problems": [
+      "expected may_reach, got reaches",
+      "line 3: expected name, got exact",
+      "line 4: expected none, got name"
+    ]
+  }
+]

@@ -49,6 +49,8 @@ export interface RealityResults {
   readonly stamp: Stamp;
   readonly recall: number;
   readonly tightness: number;
+  /** Only functions that ran because of a call, without those that ran on import. */
+  readonly byCalls: { readonly executed: number; readonly hit: number; readonly recall: number };
   readonly packages: readonly RealityRow[];
 }
 
@@ -94,6 +96,25 @@ export interface YieldResults {
   /** The same share for the graph that joins functions by name only. */
   readonly baselineQuiet: number;
   readonly baseline: KindCounts;
+  /**
+   * Exports in `may_reach` without any path, because the way ends in calls that nobody can follow
+   * or because nothing is known to call the change.
+   */
+  readonly cold: number;
+  /** Pairs in the whole list. `pairs` and `failed` hold those that fitted into the time. */
+  readonly wanted: number;
   readonly pairs: readonly YieldRow[];
   readonly failed: readonly { readonly package: string; readonly why: string }[];
+}
+
+/** Which list of cases a known failure belongs to. */
+export type Measurement = 't1' | 't3' | 'parity';
+
+/** `bench/known-failures.json`: cases that come out wrong, each with the reason. */
+export interface KnownFailure {
+  readonly measurement: Measurement;
+  readonly id: string;
+  /** Why it fails, in a sentence for readers. */
+  readonly cause: string;
+  readonly problems: readonly string[];
 }

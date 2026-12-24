@@ -1,0 +1,5 @@
+{
+  "lodash-from-pairs": { "change": "now_resolves" },
+  "lodash-template": { "change": "now_resolves" },
+  "dotenv-minified": { "reason": "minified" }
+}

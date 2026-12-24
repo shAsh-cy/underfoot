@@ -541,5 +541,204 @@
     },
     "behaviour": null,
     "note": "The published main file is minified. The reason must be minified."
+  },
+  {
+    "id": "mime-all-extensions",
+    "package": "mime",
+    "from": "4.1.0",
+    "to": "4.1.1",
+    "pins": [],
+    "consumer": {
+      "path": "app.mjs",
+      "text": "import mime from 'mime';\nmime.getAllExtensions('text/html; charset=utf-8');\nmime.getType('a.txt');\n"
+    },
+    "expect": {
+      "kind": "may_reach",
+      "callSites": [
+        {
+          "line": 2,
+          "reach": "name",
+          "changed": "dist/src/Mime.js#Mime.getAllExtensions"
+        },
+        {
+          "line": 3,
+          "reach": "none",
+          "changed": null
+        }
+      ],
+      "changed": ["dist/src/Mime.js#Mime.getAllExtensions"]
+    },
+    "behaviour": {
+      "script": "mime.mjs",
+      "before": "null",
+      "after": "html,htm,shtml"
+    },
+    "note": "Compiled TypeScript with private fields. The default export is an instance of a class in another file, so its methods are entered by name. A result of reaches would also be accepted with a written reason."
+  },
+  {
+    "id": "commander-negative-number",
+    "package": "commander",
+    "from": "14.0.1",
+    "to": "14.0.2",
+    "pins": [],
+    "consumer": {
+      "path": "app.js",
+      "text": "const { Command } = require('commander');\nconst program = new Command();\nprogram.parse(['-1.5.2'], { from: 'user' });\nprogram.getOptionValue('x');\n"
+    },
+    "expect": {
+      "kind": "may_reach",
+      "callSites": [
+        {
+          "line": 2,
+          "reach": "none",
+          "changed": null
+        },
+        {
+          "line": 3,
+          "reach": "name",
+          "changed": "lib/command.js#Command.parseOptions>negativeNumberArg"
+        },
+        {
+          "line": 4,
+          "reach": "none",
+          "changed": null
+        }
+      ],
+      "changed": ["lib/command.js#Command.parseOptions>negativeNumberArg"]
+    },
+    "behaviour": null,
+    "note": "A function inside a class method. Its regular expression was rewritten so that it cannot take quadratic time. Both forms accept the same text, so there is no other output to record."
+  },
+  {
+    "id": "micromatch-braces",
+    "package": "micromatch",
+    "from": "4.0.7",
+    "to": "4.0.8",
+    "pins": [],
+    "consumer": {
+      "path": "app.js",
+      "text": "const micromatch = require('micromatch');\nmicromatch.braces('{a,b}', { expand: true });\nmicromatch.isMatch('a.js', '*.js');\n"
+    },
+    "expect": {
+      "kind": "reaches",
+      "callSites": [
+        {
+          "line": 2,
+          "reach": "exact",
+          "changed": "index.js#micromatch.braces"
+        },
+        {
+          "line": 3,
+          "reach": "none",
+          "changed": null
+        }
+      ],
+      "changed": ["index.js#micromatch.braces"]
+    },
+    "behaviour": {
+      "script": "micromatch.cjs",
+      "before": "[\"{a,\\nb}\"]",
+      "after": "[\"a\",\"\\nb\"]"
+    },
+    "note": "Security release of a package with its own dependencies. A regular expression became a new function. The parameter of isEmptyString was renamed, which is not a change."
+  },
+  {
+    "id": "set-value-unsafe-key",
+    "package": "set-value",
+    "from": "4.0.0",
+    "to": "4.0.1",
+    "pins": [],
+    "consumer": {
+      "path": "app.js",
+      "text": "const set = require('set-value');\nset({}, [['__proto__'], 'polluted'], 'yes');\nset.clear();\n"
+    },
+    "expect": {
+      "kind": "reaches",
+      "callSites": [
+        {
+          "line": 2,
+          "reach": "exact",
+          "changed": "index.js#validateKey"
+        },
+        {
+          "line": 3,
+          "reach": "none",
+          "changed": null
+        }
+      ],
+      "changed": ["index.js#validateKey"]
+    },
+    "behaviour": {
+      "script": "set-value.cjs",
+      "before": "yes",
+      "after": "Error: Cannot set unsafe key: \"__proto__\""
+    },
+    "note": "Security release. A key given as an array could change the prototype of every object."
+  },
+  {
+    "id": "url-parse-control-characters",
+    "package": "url-parse",
+    "from": "1.5.8",
+    "to": "1.5.9",
+    "pins": [],
+    "consumer": {
+      "path": "app.js",
+      "text": "const Url = require('url-parse');\nconst url = new Url(address);\nurl.toString();\n"
+    },
+    "expect": {
+      "kind": "reaches",
+      "callSites": [
+        {
+          "line": 2,
+          "reach": "exact",
+          "changed": "index.js#whitespace"
+        },
+        {
+          "line": 3,
+          "reach": "none",
+          "changed": null
+        }
+      ],
+      "changed": ["index.js#whitespace"]
+    },
+    "behaviour": {
+      "script": "url-parse.cjs",
+      "before": "\"\"",
+      "after": "\"example.com\""
+    },
+    "note": "Security release. Only a regular expression at module level changed. The constructor is a function, and its prototype is an object literal."
+  },
+  {
+    "id": "hoek-shallow-defaults",
+    "package": "@hapi/hoek",
+    "from": "11.0.7",
+    "to": "11.0.8",
+    "pins": [],
+    "consumer": {
+      "path": "app.js",
+      "text": "const Hoek = require('@hapi/hoek');\nHoek.applyToDefaults({ a: 1 }, source, { shallow: ['b'] });\nHoek.escapeHtml('<a>');\n"
+    },
+    "expect": {
+      "kind": "reaches",
+      "callSites": [
+        {
+          "line": 2,
+          "reach": "exact",
+          "changed": "lib/applyToDefaults.js#internals.applyToDefaultsWithShallow"
+        },
+        {
+          "line": 3,
+          "reach": "none",
+          "changed": null
+        }
+      ],
+      "changed": ["lib/applyToDefaults.js#internals.applyToDefaultsWithShallow"]
+    },
+    "behaviour": {
+      "script": "hoek.cjs",
+      "before": "{\"yes\":true}",
+      "after": "undefined"
+    },
+    "note": "Security release of a scoped package. The function is a property of an object that only its own file sees."
   }
 ]
