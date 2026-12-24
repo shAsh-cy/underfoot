@@ -1,0 +1,62 @@
+/* Only for development: the start page in outline, so that the scene can be judged in place. */
+body {
+  margin: 0;
+  background: var(--turf);
+  color: var(--ink);
+  font: 400 var(--size-body) / 1.5 var(--text);
+}
+.yard {
+  display: grid;
+  grid-template-columns: minmax(0, 40fr) minmax(0, 60fr);
+  height: 100vh;
+}
+.copy {
+  align-self: center;
+  z-index: 3;
+  padding: 0 0 var(--scene-turf) var(--gap);
+}
+h1 {
+  margin: 0;
+  font-size: var(--size-title);
+  line-height: 0.95;
+  letter-spacing: -0.025em;
+}
+h1 span {
+  display: block;
+  font-stretch: 128%;
+  font-weight: 560;
+}
+h1 span:nth-child(2) {
+  font-stretch: 104%;
+  font-weight: 720;
+}
+h1 span:nth-child(3) {
+  font-stretch: 80%;
+  font-weight: 900;
+}
+#say {
+  max-width: 34ch;
+  min-height: 4.5em;
+}
+#pull {
+  padding: 14px 22px 18px;
+  border: 0;
+  border-radius: 11px;
+  background: var(--rupture);
+  box-shadow: inset 0 -5px 0 var(--rupture-edge);
+  color: var(--on-rupture);
+  font: 740 19px var(--text);
+}
+select {
+  max-width: 45%;
+}
+@media (max-width: 639.98px) {
+  .yard {
+    grid-template: auto 430px / minmax(0, 1fr);
+    align-content: end;
+  }
+  .copy {
+    align-self: start;
+    padding: 12px var(--gap) 0;
+  }
+}

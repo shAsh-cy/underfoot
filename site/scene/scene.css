@@ -1,1 +1,412 @@
-/* Styles of the blocks. The scene owns this file. */
+/* The scene: the yard it stands in, and the blocks. Every colour comes from `tokens.css`. */
+@import "./poster.css";
+
+:root {
+  /* Height of the strip of turf. The scene reads it, and blocks that are pulled out land on it. */
+  --scene-turf: 112px;
+}
+@media (max-width: 639.98px) {
+  :root {
+    --scene-turf: 76px;
+  }
+}
+@media (min-width: 640px) and (min-height: 960px) {
+  :root {
+    --scene-turf: 144px;
+  }
+}
+
+/* The yard holds the text and the scene, so that sky and turf run under both. */
+.yard {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  background: var(--sky-fill);
+}
+.yard::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: auto 0 calc(var(--scene-turf) - 1px);
+  height: 132px;
+  background:
+    radial-gradient(82% 210% at 86% 210%, var(--hill) 99.7%, transparent),
+    radial-gradient(
+      74% 170% at 12% 212%,
+      color-mix(in oklch, var(--hill) 72%, var(--sky-low)) 99.2%,
+      transparent
+    );
+  opacity: 0.55;
+}
+.scene-turf {
+  position: absolute;
+  z-index: -1;
+  inset: auto 0 0;
+  height: var(--scene-turf);
+  background:
+    conic-gradient(from 168deg at 50% 0, var(--turf-edge) 0 24deg, transparent 0) 31px 38px / 173px
+    11px repeat-x,
+    conic-gradient(from 150deg at 50% 0, var(--turf-edge) 0 22deg, transparent 0) 37px 41px / 173px
+    8px repeat-x,
+    conic-gradient(from 172deg at 50% 0, var(--turf-edge) 0 24deg, transparent 0) 104px 64px / 241px
+    11px repeat-x,
+    conic-gradient(from 188deg at 50% 0, var(--turf-edge) 0 22deg, transparent 0) 98px 67px / 241px
+    8px repeat-x,
+    linear-gradient(var(--turf-light) 0 7px, transparent 7px),
+    var(--turf);
+}
+/* Blades of grass in front of the lowest blocks, so that they stand in the turf and not on it. */
+.yard::after {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  inset: auto 0 calc(var(--scene-turf) - 2px);
+  height: 13px;
+  pointer-events: none;
+  background:
+    conic-gradient(from 158deg at 50% 0, var(--turf-light) 0 26deg, transparent 0) 10px 100% / 127px
+    9px repeat-x,
+    conic-gradient(from 168deg at 50% 0, var(--turf-light) 0 24deg, transparent 0) 15px 100% / 127px
+    13px repeat-x,
+    conic-gradient(from 177deg at 50% 0, var(--turf-light) 0 26deg, transparent 0) 21px 100% / 127px
+    8px repeat-x,
+    conic-gradient(from 162deg at 50% 0, var(--turf-light) 0 24deg, transparent 0) 74px 100% / 211px
+    11px repeat-x,
+    conic-gradient(from 175deg at 50% 0, var(--turf-light) 0 26deg, transparent 0) 80px 100% / 211px
+    8px repeat-x,
+    conic-gradient(from 157deg at 50% 0, var(--turf-light) 0 26deg, transparent 0) 187px 100% /
+    337px 7px repeat-x,
+    conic-gradient(from 166deg at 50% 0, var(--turf-light) 0 24deg, transparent 0) 192px 100% /
+    337px 12px repeat-x,
+    conic-gradient(from 175deg at 50% 0, var(--turf-light) 0 24deg, transparent 0) 198px 100% /
+    337px 10px repeat-x;
+}
+
+.scene {
+  position: relative;
+  min-width: 0;
+}
+.scene-blocks {
+  position: absolute;
+  inset: 0;
+  --thick: clamp(5px, calc(var(--row) * 0.1), 10px);
+}
+
+.block {
+  position: absolute;
+  inset: 0 auto auto 0;
+  z-index: 1;
+  border-radius: var(--corner);
+  box-shadow: 0 8px 14px -6px var(--shade);
+  user-select: text;
+}
+.face {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  isolation: isolate;
+  padding: 2px 4px calc(var(--thick) + 1px);
+  overflow: hidden;
+  border-radius: var(--corner);
+  background: var(--fill);
+  box-shadow:
+    inset 0 calc(var(--thick) * -1) 0 var(--rim),
+    inset 0 2.5px 0 color-mix(in oklch, var(--file) 42%, transparent);
+  color: var(--on);
+  transform-origin: 50% 100%;
+  transition: background-color var(--short) var(--ease-out);
+}
+.label {
+  font: 400 var(--font) / 1.15 var(--code);
+  white-space: nowrap;
+}
+.note {
+  font: 640 max(13px, calc(var(--font) * 0.78)) / 1.2 var(--text);
+  font-stretch: 88%;
+  white-space: nowrap;
+}
+
+/* Each kind has a quiet surface at its edges, where no label can be. */
+.face::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 var(--thick);
+}
+
+/* Your code: a sheet with a folded corner. */
+.file {
+  --fill: var(--file);
+  --rim: var(--file-edge);
+  --shade: var(--file-shadow);
+  --on: var(--on-file);
+  --fold: clamp(11px, calc(var(--unit) * 0.26), 20px);
+}
+.file > .face {
+  clip-path: polygon(0 0, calc(100% - var(--fold)) 0, 100% var(--fold), 100% 100%, 0 100%);
+}
+.file > .face::before {
+  inset: 0 0 auto auto;
+  width: var(--fold);
+  height: var(--fold);
+  border-bottom-left-radius: 5px;
+  background: linear-gradient(
+    to top right,
+    var(--rim),
+    color-mix(in oklch, var(--rim) 55%, var(--fill)) 50%
+  );
+}
+
+/* What you import: joined from pieces, with a seam near each end that stops beside the name. */
+.import {
+  --fill: var(--lime);
+  --rim: var(--lime-edge);
+  --shade: var(--lime-shadow);
+  --on: var(--on-lime);
+  --seam: color-mix(in oklch, var(--lime-edge) 55%, transparent);
+  --rivet: radial-gradient(circle at 50% 50%, var(--seam) 1.6px, transparent 2.1px);
+}
+.import > .face::before {
+  inset-inline: calc(var(--unit) * 0.1);
+  border-inline: 1.5px solid var(--seam);
+  background:
+    var(--rivet) -4px 13% / 8px 8px no-repeat,
+    var(--rivet) -4px 87% / 8px 8px no-repeat,
+    var(--rivet) calc(100% + 4px) 13% / 8px 8px no-repeat,
+    var(--rivet) calc(100% + 4px) 87% / 8px 8px no-repeat;
+  mask-image: linear-gradient(var(--ink) 24%, transparent 32%, transparent 68%, var(--ink) 76%);
+}
+
+/* Inside the package: a fine grain that fades out before it reaches the name. */
+.inside {
+  --fill: var(--shale);
+  --rim: var(--shale-edge);
+  --shade: var(--shale-shadow);
+  --on: var(--on-shale);
+  --grain: color-mix(in oklch, var(--shale-edge) 27%, transparent);
+}
+.inside > .face::before {
+  background:
+    linear-gradient(
+      90deg,
+      transparent 6%,
+      var(--grain) 6% 34%,
+      transparent 34% 58%,
+      var(--grain) 58% 93%,
+      transparent 93%
+    )
+    0 6% / 100% 1.5px no-repeat,
+    linear-gradient(
+      90deg,
+      var(--grain) 0 17%,
+      transparent 17% 41%,
+      var(--grain) 41% 76%,
+      transparent 76%
+    )
+    0 12% / 100% 1.5px no-repeat,
+    linear-gradient(
+      90deg,
+      transparent 12%,
+      var(--grain) 12% 27%,
+      transparent 27% 81%,
+      var(--grain) 81%
+    )
+    0 18% / 100% 1px no-repeat,
+    linear-gradient(
+      90deg,
+      var(--grain) 0 9%,
+      transparent 9% 66%,
+      var(--grain) 66% 88%,
+      transparent 88%
+    )
+    0 84% / 100% 1px no-repeat,
+    linear-gradient(
+      90deg,
+      transparent 19%,
+      var(--grain) 19% 52%,
+      transparent 52% 71%,
+      var(--grain) 71%
+    )
+    0 92% / 100% 1.5px no-repeat;
+}
+
+/* Shared foundations: old stone with worn corners. */
+.base {
+  --fill: var(--deep);
+  --rim: var(--deep-edge);
+  --shade: var(--deep-shadow);
+  --on: var(--on-deep);
+  --wear: color-mix(in oklch, var(--shale) 17%, var(--deep));
+}
+.base > .face::before {
+  background:
+    radial-gradient(22px 9px at 7% 0, var(--wear) 96%, transparent) no-repeat,
+    radial-gradient(13px 6px at 11% 0, var(--wear) 94%, transparent) no-repeat,
+    radial-gradient(28px 7px at 71% 0, var(--wear) 96%, transparent) no-repeat,
+    radial-gradient(10px 14px at 100% 24%, var(--wear) 95%, transparent) no-repeat,
+    radial-gradient(9px 12px at 0 78%, var(--wear) 95%, transparent) no-repeat,
+    radial-gradient(3px 2px at 16% 24%, var(--wear) 90%, transparent) no-repeat,
+    radial-gradient(3px 2px at 84% 78%, var(--wear) 90%, transparent) no-repeat,
+    radial-gradient(2px 2px at 91% 56%, var(--wear) 90%, transparent) no-repeat;
+}
+
+/* What changed. The face is a step darker than the token, so that small text on it is readable. */
+.changed {
+  --fill: color-mix(in oklch, var(--rupture) 74%, var(--rupture-edge));
+  --rim: var(--rupture-edge);
+  --shade: var(--rupture-shadow);
+  --on: var(--on-rupture);
+  z-index: 3;
+  cursor: grab;
+  touch-action: none;
+}
+
+/* A package that cannot be read: a closed crate with a plate on it. */
+.crate {
+  --fill: var(--lime);
+  --rim: var(--lime-edge);
+  --shade: var(--lime-shadow);
+  --on: var(--on-file);
+  --board: color-mix(in oklch, var(--lime) 66%, var(--lime-edge));
+  --joint: color-mix(in oklch, var(--lime-edge) 82%, var(--lime));
+  --rail: clamp(14px, calc(var(--unit) * 0.3), 28px);
+}
+/* Planks, and one board across them from corner to corner. */
+.crate > .face::before {
+  outline: 2px solid var(--joint);
+  inset: var(--rail) var(--rail) calc(var(--thick) + var(--rail));
+  background:
+    linear-gradient(
+      to top right,
+      transparent calc(50% - var(--rail) * 0.62),
+      var(--joint) calc(50% - var(--rail) * 0.62) calc(50% - var(--rail) * 0.55),
+      var(--board) calc(50% - var(--rail) * 0.55) calc(50% + var(--rail) * 0.55),
+      var(--joint) calc(50% + var(--rail) * 0.55) calc(50% + var(--rail) * 0.62),
+      transparent calc(50% + var(--rail) * 0.62)
+    ),
+    repeating-linear-gradient(
+      transparent 0 calc(25% - 2px),
+      color-mix(in oklch, var(--joint) 60%, transparent) calc(25% - 2px) 25%
+    );
+}
+/* The frame, nailed shut at every corner. */
+.crate > .face::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 var(--thick);
+  --nail: radial-gradient(circle, var(--lime-edge) 2.6px, transparent 3.2px);
+  --beam: linear-gradient(var(--board) 0 0);
+  background:
+    var(--nail) 0 0 / var(--rail) var(--rail) no-repeat,
+    var(--nail) 100% 0 / var(--rail) var(--rail) no-repeat,
+    var(--nail) 0 100% / var(--rail) var(--rail) no-repeat,
+    var(--nail) 100% 100% / var(--rail) var(--rail) no-repeat,
+    var(--beam) 0 0 / 100% var(--rail) no-repeat,
+    var(--beam) 0 100% / 100% var(--rail) no-repeat,
+    var(--beam) 0 0 / var(--rail) 100% no-repeat,
+    var(--beam) 100% 0 / var(--rail) 100% no-repeat;
+}
+/* The reason is on a plate, so that it stands on one plain colour. */
+.crate .label,
+.crate .note {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px 18px 2px;
+  background: var(--file);
+  text-align: center;
+}
+.crate .label {
+  border-radius: 6px 6px 0 0;
+}
+.crate .note {
+  padding: 2px 18px 11px;
+  border-radius: 0 0 6px 6px;
+  box-shadow: 0 3px 0 var(--file-edge);
+}
+
+/* A name that is gone: only its outline is left. */
+.gap {
+  --on: var(--ink);
+  z-index: 0;
+  box-shadow: none;
+}
+.gap > .face,
+.ghost {
+  border: 2px dashed var(--lime-edge);
+  background: color-mix(in oklch, var(--lime) 16%, transparent);
+  box-shadow: none;
+}
+.gap > .face > * {
+  transition: opacity var(--short) var(--ease-out);
+}
+.gap.is-covered > .face > * {
+  opacity: 0;
+}
+.ghost {
+  position: absolute;
+  inset: 0 auto auto 0;
+  z-index: 0;
+  box-sizing: border-box;
+  border-color: var(--rupture);
+  border-radius: var(--corner);
+  background: color-mix(in oklch, var(--file) 40%, transparent);
+}
+
+/* Stands over an uncertain link. */
+.is-uncertain > .face::after {
+  content: "";
+  position: absolute;
+  inset: 3px 3px calc(var(--thick) + 3px);
+  border: 2px dashed var(--rim);
+  border-radius: calc(var(--corner) - 3px);
+}
+
+.file.is-fallen {
+  --fill: var(--fallen);
+  --rim: var(--rupture);
+  --shade: var(--rupture-shadow);
+}
+.is-marked {
+  outline: 3px solid var(--ink);
+  outline-offset: 1px;
+}
+
+.is-saving .is-loose {
+  box-shadow: none;
+}
+.scene[data-phase="fallen"] .is-loose {
+  cursor: grab;
+  touch-action: none;
+}
+.is-dragging .block,
+.is-dragging {
+  cursor: grabbing;
+  user-select: none;
+}
+.scene[data-phase="falling"] .is-loose {
+  will-change: transform;
+}
+
+.puff {
+  position: absolute;
+  z-index: 2;
+  width: 15px;
+  height: 15px;
+  margin: -11px 0 0 -7px;
+  border-radius: 50%;
+  background: var(--turf-light);
+  pointer-events: none;
+}
+.scene-perf {
+  position: absolute;
+  z-index: 4;
+  inset: 8px 8px auto auto;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: var(--file);
+  color: var(--on-file);
+  font: 400 14px / 1.3 var(--code);
+}

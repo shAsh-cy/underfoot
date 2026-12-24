@@ -1,0 +1,150 @@
+/* The poster: the same sums as `geometry.ts`, in CSS, so that it fits any host without script. */
+.scene-poster {
+  position: absolute;
+  inset: 0;
+  container-type: size;
+  --cols: calc(
+    (
+      var(--c1, 0) +
+      var(--c2, 0) +
+      var(--c4, 0) +
+      var(--c8, 0) +
+      var(--c16, 0) +
+      var(--c32, 0) +
+      var(--c64, 0)
+    ) /
+    4
+  );
+  --rows: calc(var(--t1, 0) + var(--t2, 0) + var(--t4, 0) + var(--t8, 0));
+}
+.scene-poster .scene-blocks {
+  --unit: min(92px, calc((100cqw - 20px) / var(--cols)));
+  --row: min(
+    calc(var(--unit) * 1.36),
+    calc((100cqh - var(--scene-turf) - 14px) / var(--rows)),
+    calc(var(--scene-turf) - 16px)
+  );
+  --font: clamp(13px, min(var(--unit) * 0.3, var(--row) * 0.36), 26px);
+}
+.scene-poster .block {
+  --x: calc(
+    (var(--x1, 0) + var(--x2, 0) + var(--x4, 0) + var(--x8, 0) + var(--x16, 0) + var(--x32, 0)) /
+    4
+  );
+  --w: calc(
+    (
+      var(--w1, 0) +
+      var(--w2, 0) +
+      var(--w4, 0) +
+      var(--w8, 0) +
+      var(--w16, 0) +
+      var(--w32, 0) +
+      var(--w64, 0)
+    ) /
+    4
+  );
+  --r: calc(var(--r1, 0) + var(--r2, 0) + var(--r4, 0));
+  --h: calc(var(--h1, 0) + var(--h2, 0) + var(--h4, 0));
+  inset: auto auto calc(var(--scene-turf) + var(--r) * var(--row) + 1px)
+    calc((100cqw - var(--cols) * var(--unit)) / 2 + var(--x) * var(--unit) + 1.5px);
+  width: calc(var(--w) * var(--unit) - 3px);
+  height: calc(var(--h) * var(--row) - 2px);
+}
+/* A label that does not fit a very narrow host ends in dots. The live scene shortens it better. */
+.scene-poster .label {
+  overflow: hidden;
+  max-width: 100%;
+  text-overflow: ellipsis;
+}
+
+/* Binary digits of the numbers above. */
+.c1 {
+  --c1: 1;
+}
+.c2 {
+  --c2: 2;
+}
+.c4 {
+  --c4: 4;
+}
+.c8 {
+  --c8: 8;
+}
+.c16 {
+  --c16: 16;
+}
+.c32 {
+  --c32: 32;
+}
+.c64 {
+  --c64: 64;
+}
+.t1 {
+  --t1: 1;
+}
+.t2 {
+  --t2: 2;
+}
+.t4 {
+  --t4: 4;
+}
+.t8 {
+  --t8: 8;
+}
+.x1 {
+  --x1: 1;
+}
+.x2 {
+  --x2: 2;
+}
+.x4 {
+  --x4: 4;
+}
+.x8 {
+  --x8: 8;
+}
+.x16 {
+  --x16: 16;
+}
+.x32 {
+  --x32: 32;
+}
+.w1 {
+  --w1: 1;
+}
+.w2 {
+  --w2: 2;
+}
+.w4 {
+  --w4: 4;
+}
+.w8 {
+  --w8: 8;
+}
+.w16 {
+  --w16: 16;
+}
+.w32 {
+  --w32: 32;
+}
+.w64 {
+  --w64: 64;
+}
+.r1 {
+  --r1: 1;
+}
+.r2 {
+  --r2: 2;
+}
+.r4 {
+  --r4: 4;
+}
+.h1 {
+  --h1: 1;
+}
+.h2 {
+  --h2: 2;
+}
+.h4 {
+  --h4: 4;
+}

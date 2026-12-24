@@ -49,10 +49,16 @@ export type BuildStructure = (result: PackageResult, options: LayoutOptions) => 
 
 export type ScenePhase = 'building' | 'standing' | 'falling' | 'fallen' | 'returning';
 
+export const isPulled = (phase: ScenePhase | null): boolean =>
+  phase === 'falling' || phase === 'fallen';
+
 /** The pages know the scene only through this interface. */
 export interface Scene {
-  /** Shows a new result. The structure lands row by row unless motion is reduced. */
-  readonly show: (structure: Structure) => void;
+  /**
+   * Shows a new result. The structure lands row by row unless motion is reduced. With `isDown` it
+   * lies at once as after the fall, because the reader has already seen it.
+   */
+  readonly show: (structure: Structure, isDown?: boolean) => void;
   /** Builds up as real stages finish, before there is a result. */
   readonly stage: (stage: 'fetched' | 'read' | 'compared' | 'walked') => void;
   readonly pull: () => void;

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Scene demo</title>
+    <link rel="stylesheet" href="../../tokens.css" />
+    <link rel="stylesheet" href="../scene.css" />
+    <link rel="stylesheet" href="./demo.css" />
+  </head>
+  <body>
+    <main class="yard">
+      <div class="scene-turf"></div>
+      <div class="copy">
+        <h1><span>See what</span><span>moved under</span><span>your code</span></h1>
+        <p id="say"></p>
+        <p><button type="button" id="pull">Pull it out</button> <button type="button" id="gravity" aria-pressed="true">Gravity</button></p>
+        <p><select id="result" aria-label="Result"></select> <select id="site" aria-label="Call site"></select></p>
+      </div>
+      <div id="scene"></div>
+    </main>
+    <script type="module" src="./demo.js"></script>
+  </body>
+</html>
