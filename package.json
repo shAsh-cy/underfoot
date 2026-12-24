@@ -1,7 +1,7 @@
 {
   "name": "underfoot",
   "version": "0.1.0",
-  "description": "Shows which lines of a dependency changed in an upgrade, and whether your code can reach them.",
+  "description": "Compares two versions of an npm package and shows the path from your calls to the functions that changed.",
   "license": "MIT",
   "author": "shAsh-cy",
   "type": "module",

@@ -10,7 +10,9 @@
       "!bench/t2/scripts",
       "!bench/t3/scripts",
       "!test/fixtures",
-      "!package-lock.json"
+      "!package-lock.json",
+      "!README.md",
+      "!docs/*.md"
     ]
   },
   "formatter": { "indentStyle": "space", "indentWidth": 2, "lineWidth": 100 },
@@ -19,6 +21,7 @@
     "rules": {
       "preset": "recommended",
       "suspicious": { "noExplicitAny": "error" },
+      "nursery": { "noFloatingPromises": "error" },
       "style": {
         "noNonNullAssertion": "error",
         "noDefaultExport": "error",

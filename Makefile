@@ -3,8 +3,9 @@
 MAKEFLAGS += --no-print-directory
 NODE := node
 
-.PHONY: check-fast check full site bench install build types lint shape text unit coverage \
-        duplication dist-fresh sizes site-build identity workflows planted releases
+.PHONY: check-fast check full site bench install build types lint shape text numbers unit coverage \
+        duplication dist-fresh sizes site-build identity workflows planted releases \
+        accessibility browser fuzz bench-planted bench-reality bench-releases bench-yield bench-perf
 
 install:
 	npm ci --ignore-scripts --no-audit --no-fund
@@ -18,8 +19,13 @@ check:
 	@$(MAKE) -j2 --output-sync=target coverage site-build
 	@$(MAKE) -j2 --output-sync=target planted releases
 	@$(MAKE) --output-sync=target dist-fresh sizes
+	@$(MAKE) accessibility
 
+# Adds what needs minutes: the browser on three screens, longer fuzzing, and T2 and T4.
 full: check
+	@$(MAKE) browser
+	@$(MAKE) -j2 --output-sync=target fuzz bench-reality
+	@$(MAKE) bench-yield
 
 types:
 	npx tsc -p tsconfig.json
@@ -33,6 +39,11 @@ shape:
 
 text:
 	$(NODE) scripts/check-text.ts
+	$(NODE) scripts/numbers.ts --check
+
+# Fills the measured numbers of the documents from bench/results.
+numbers:
+	$(NODE) scripts/numbers.ts
 
 unit:
 	npx vitest run
@@ -64,13 +75,38 @@ site-build:
 	npx vite build
 
 planted:
-	@if [ -f bench/t1/run.ts ]; then $(NODE) bench/t1/run.ts --check; else echo "planted pairs: not built yet"; fi
+	$(NODE) bench/t1/run.ts --check
 
 releases:
-	@if [ -f bench/t3/run.ts ]; then $(NODE) bench/t3/run.ts --check; else echo "real releases: not built yet"; fi
+	$(NODE) bench/t3/run.ts --check
+
+# Every state of the pages on one screen, each read by axe. Also the same answer everywhere.
+accessibility:
+	npx playwright test --project=laptop --project=others
+
+browser:
+	npx playwright test
+
+fuzz:
+	FUZZ_RUNS=5000 npx vitest run fuzz --testTimeout=300000
 
 site:
 	npx vite
 
-bench:
-	@echo "no measurements yet"
+# Writes bench/results. One after the other, so that the timings mean something.
+bench: bench-planted bench-releases bench-reality bench-yield bench-perf
+
+bench-planted:
+	$(NODE) bench/t1/run.ts
+
+bench-releases:
+	$(NODE) bench/t3/run.ts
+
+bench-reality:
+	$(NODE) bench/t2/run.ts
+
+bench-yield:
+	$(NODE) bench/t4/run.ts
+
+bench-perf:
+	$(NODE) bench/perf/run.ts

@@ -1,2 +1,3 @@
 #!/bin/sh
-exec node scripts/check-identity.mjs --local
+# Git gives the name and the address of the place that the push goes to.
+exec node scripts/check-identity.mjs --local "$@"

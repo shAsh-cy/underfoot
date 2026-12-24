@@ -2,7 +2,7 @@
 import { report, trackedFiles } from './files.ts';
 
 const SKIPPED = /^(?:dist|bench\/results|test\/fixtures|site\/fonts|package-lock\.json)|\.svg$/;
-const DOCUMENT = /\.(?:md|html|yml)$|^site\/copy\.ts$/;
+const DOCUMENT = /\.(?:md|html|yml)$|^site\/(?:copy(?:-pages)?|scene\/(?:words|describe))\.ts$/;
 const DASH = /[\u2014\u2013]/;
 const EMOJI = /\p{Extended_Pictographic}/u;
 const MARKETING =

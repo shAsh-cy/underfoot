@@ -1,0 +1,50 @@
+/** Browser tests: the built site on three screens, and whatever else has to run in a browser. */
+import { defineConfig } from '@playwright/test';
+import { SITE_BASE } from './src/product.ts';
+
+const PORT = 5210;
+const STATES = /site-(?:home|report)\.spec\.ts$/;
+const EVERYTHING = /site-.*\.spec\.ts$/;
+
+const screen = (name: string, width: number, height: number, isPhone: boolean, tests: RegExp) => ({
+  name,
+  testMatch: tests,
+  use: {
+    viewport: { width, height },
+    isMobile: isPhone,
+    hasTouch: isPhone,
+    // Blocks come to rest at once. The tests about movement ask for it with `withMotion`.
+    contextOptions: { reducedMotion: 'reduce' as const },
+  },
+});
+
+export default defineConfig({
+  testDir: 'test/browser',
+  outputDir: 'node_modules/.playwright',
+  fullyParallel: true,
+  workers: 2,
+  timeout: 20_000,
+  expect: { timeout: 6_000 },
+  reporter: [['line']],
+  use: { browserName: 'chromium', baseURL: `http://localhost:${PORT}${SITE_BASE}` },
+  webServer: {
+    command: `npx vite build && npx vite preview --port ${PORT} --strictPort`,
+    url: `http://localhost:${PORT}${SITE_BASE}`,
+    reuseExistingServer: false,
+    timeout: 60_000,
+  },
+  projects: [
+    screen('laptop', 1366, 768, false, EVERYTHING),
+    screen('desktop', 1920, 1080, false, STATES),
+    screen('phone', 390, 844, true, EVERYTHING),
+    // These start their own servers and choose their own screens.
+    { name: 'scene', testMatch: /scene-.*\.spec\.ts$/ },
+    // One server for all tests of a file, so they stay in one worker.
+    {
+      name: 'others',
+      testMatch: /\.spec\.ts$/,
+      testIgnore: /(?:site|scene)-.*\.spec\.ts$/,
+      fullyParallel: false,
+    },
+  ],
+});
